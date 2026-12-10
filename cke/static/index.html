@@ -1,0 +1,1134 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Archimedev CKE — Cognitive Knowledge Engine</title>
+<script>
+// Theme set before the page paints (no flash of a light background in dark mode).
+try { var t = localStorage.getItem("archimedev.theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) { /* no localStorage */ }
+</script>
+<style>
+  /* ---------- Variables: typography, spacing, radii, colours (light) ---------- */
+  :root {
+    --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    --fs-xs: 12px; --fs-sm: 13px; --fs: 15px; --fs-lg: 17px; --lh: 1.55;
+    --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px;
+    --r-sm: 6px; --r: 10px; --r-lg: 16px;
+    --panel-w: 360px; --conv-w: 264px; --thread-w: 860px;
+
+    color-scheme: light;
+    --bg: #f6f6f3; --surface: #ffffff; --surface-2: #efefeb;
+    --fg: #1b1c1f; --muted: #5b5e66; --line: #e1e1da; --line-strong: #c9c9c0;
+    --accent: #3451c7; --accent-fg: #ffffff; --accent-soft: #e8ecfb;
+    --user-bg: #3451c7; --user-fg: #ffffff;
+    --exe: #1d7f46; --exe-soft: #eef8f1;
+    --sup: #a35f00; --sup-soft: #fff7e8;
+    --danger: #b3261e; --danger-soft: #fdeceb;
+    --ok: #1d7a3a; --ok-soft: #e6f4ea;
+    --warn: #8a5300; --warn-soft: #fff1d6;
+    --neutral-soft: #eeeeea;
+    --stop: #c62828; --stop-hover: #a91f1f;
+    --code-bg: #f5f5f1; --code-fg: #24262b;
+    --tok-kw: #7b2fd0; --tok-str: #0b7a3b; --tok-com: #6b6f76; --tok-num: #b04a00; --tok-var: #0a6aa6;
+    --shadow: 0 1px 2px rgb(0 0 0 / .06), 0 2px 8px rgb(0 0 0 / .04);
+    --flash: rgb(255 196 0 / .30);
+  }
+  /* ---------- Colours (dark): from the system or chosen with the toggle ---------- */
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --bg: #0f1115; --surface: #171a20; --surface-2: #1f232b;
+      --fg: #e6e7ea; --muted: #a0a5ae; --line: #2a2e36; --line-strong: #3b404a;
+      --accent: #8098ff; --accent-fg: #0f1115; --accent-soft: #1c2342;
+      --user-bg: #2c45b0; --user-fg: #ffffff;
+      --exe: #4cc584; --exe-soft: #13201a;
+      --sup: #f2a93b; --sup-soft: #221b10;
+      --danger: #ff8278; --danger-soft: #2b1514;
+      --ok: #5fd08a; --ok-soft: #12251a;
+      --warn: #f2b54f; --warn-soft: #2a2110;
+      --neutral-soft: #22252c;
+      --code-bg: #0b0d10; --code-fg: #dfe2e7;
+      --tok-kw: #c9a2ff; --tok-str: #8fdca6; --tok-com: #8d939d; --tok-num: #ffb072; --tok-var: #7cc4f5;
+      --shadow: 0 1px 2px rgb(0 0 0 / .45);
+      --flash: rgb(255 196 0 / .18);
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #0f1115; --surface: #171a20; --surface-2: #1f232b;
+    --fg: #e6e7ea; --muted: #a0a5ae; --line: #2a2e36; --line-strong: #3b404a;
+    --accent: #8098ff; --accent-fg: #0f1115; --accent-soft: #1c2342;
+    --user-bg: #2c45b0; --user-fg: #ffffff;
+    --exe: #4cc584; --exe-soft: #13201a;
+    --sup: #f2a93b; --sup-soft: #221b10;
+    --danger: #ff8278; --danger-soft: #2b1514;
+    --ok: #5fd08a; --ok-soft: #12251a;
+    --warn: #f2b54f; --warn-soft: #2a2110;
+    --neutral-soft: #22252c;
+    --code-bg: #0b0d10; --code-fg: #dfe2e7;
+    --tok-kw: #c9a2ff; --tok-str: #8fdca6; --tok-com: #8d939d; --tok-num: #ffb072; --tok-var: #7cc4f5;
+    --shadow: 0 1px 2px rgb(0 0 0 / .45);
+    --flash: rgb(255 196 0 / .18);
+  }
+
+  /* ---------- Skeleton ---------- */
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body { margin: 0; font: var(--fs)/var(--lh) var(--font); background: var(--bg); color: var(--fg);
+         display: grid; grid-template-rows: auto minmax(0, 1fr); height: 100vh; height: 100dvh;
+         -webkit-font-smoothing: antialiased; }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* ---------- Header ---------- */
+  .app-header { display: flex; align-items: center; gap: var(--s3); flex-wrap: wrap; min-height: 56px;
+                padding: var(--s2) var(--s4); background: var(--surface); border-bottom: 1px solid var(--line); }
+  .brand { display: flex; align-items: center; gap: var(--s2); margin: 0; font-size: var(--fs-lg); font-weight: 650; }
+  .brand-mark { width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; color: #fff;
+                font-size: 14px; background: linear-gradient(135deg, #3451c7, #1d7f46); }
+  .spacer { flex: 1; }
+  .icon-btn { display: inline-flex; align-items: center; gap: 6px; height: 34px; min-width: 34px; padding: 0 10px;
+              border: 1px solid var(--line); border-radius: 8px; background: var(--surface); cursor: pointer;
+              font-size: var(--fs-sm); justify-content: center; }
+  .icon-btn:hover { border-color: var(--line-strong); background: var(--surface-2); }
+  .top-nav { display:flex; align-items:center; gap:4px; }
+  .top-nav a { padding:7px 12px; border-radius:7px; color:var(--muted); text-decoration:none; font-size:13px; white-space:nowrap; }
+  .top-nav a:hover { background:var(--surface-2); color:var(--fg); }
+  .top-nav a[aria-current="page"] { background:var(--accent-soft); color:var(--accent); font-weight:600; }
+  .top-nav { min-width:0; overflow-x:auto; }
+  .cke { overflow-y:auto; min-height:0; min-width:0; background:var(--bg); }
+  .cke-inner { max-width:1040px; margin:auto; padding:28px 24px; }
+  .cke-heading { margin:0; font-size:25px; letter-spacing:-.03em; }
+  .cke-muted { color:var(--muted); font-size:var(--fs-sm); }
+  .cke-card { padding:20px; border:1px solid var(--line); border-radius:var(--r); background:var(--surface); margin:16px 0; overflow-wrap:anywhere; }
+  .cke-card h3 { margin:0 0 12px; font-size:17px; }
+  .cke-card h4 { margin:12px 0 6px; }
+  .cke-card p { margin:8px 0; }
+  .crawl-fields { display:grid; grid-template-columns:repeat(auto-fit,minmax(165px,1fr)); gap:12px; margin:12px 0; }
+  .cke label { display:grid; gap:5px; font-size:13px; }
+  .cke input, .cke select, .cke textarea { width:100%; min-width:0; padding:9px; border:1px solid var(--line-strong); border-radius:6px; background:var(--surface); color:var(--fg); font:inherit; }
+  .crawl-fields input, .crawl-fields select { height:42px; box-sizing:border-box; line-height:1.25; display:block; }
+  .crawl-fields label { min-width:0; align-content:start; }
+  .cke textarea { resize:vertical; min-height:125px; }
+  .crawl-domain-list { display:flex; flex-wrap:wrap; gap:6px; list-style:none; padding:0; margin:8px 0; }
+  .crawl-domain-list li { padding:5px 9px; border-radius:6px; background:var(--surface-2); font-size:12px; }
+  .cke-actions { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:14px; }
+  .crawl-tabs { display:flex; overflow-x:auto; gap:4px; border-bottom:1px solid var(--line); margin:18px 0 0; }
+  .crawl-tabs button { border:0; border-bottom:2px solid transparent; background:none; padding:10px 16px; color:var(--muted); cursor:pointer; }
+  .crawl-tabs button[aria-selected="true"] { border-bottom-color:var(--accent); color:var(--accent); }
+  .crawl-tabs button { white-space:nowrap; }
+  #crawl-coverage-plot { display:block; width:100%; height:clamp(240px,34vh,390px); }
+  #crawl-coverage-plot text { fill:var(--muted); font:11px var(--font); }
+  .coverage-legend { display:flex; flex-wrap:wrap; gap:6px 10px; margin-top:12px; }
+  .coverage-legend button { display:inline-flex; align-items:center; gap:7px; background:var(--surface); color:var(--fg); border:1px solid var(--line); border-radius:6px; font:inherit; font-size:12px; padding:5px 8px; cursor:pointer; }
+  .coverage-legend button[aria-pressed=false] { color:var(--muted); text-decoration:line-through; }
+  .coverage-swatch { width:16px; border-top:3px solid var(--series-color); }
+  .cke-actions button:disabled { cursor:default; opacity:.45; }
+  [data-crawl-panel][hidden] { display:none; }
+  .crawl-layout { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(220px,1fr); gap:16px; align-items:start; }
+  .crawl-metrics { display:flex; flex-wrap:wrap; gap:8px 20px; padding:10px 0; font-size:13px; color:var(--muted); }
+  .crawl-metrics b { color:var(--fg); }
+  .crawl-history a { display:block; padding:10px 0; color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); }
+  .crawl-history a[aria-current="true"] { font-weight:600; }
+  .session-cases { margin-top:18px; padding-top:16px; border-top:1px solid var(--line); }
+  .session-cases label { font-weight:600; }
+  .session-cases select { font-weight:400; text-overflow:ellipsis; }
+  .case-detail { margin-top:22px; line-height:1.5; }
+  .case-title { margin-bottom:10px; }
+  .case-path { font-size:var(--fs-sm); color:var(--muted); }
+  .case-attempt { margin-top:18px; border-top:1px solid var(--line); padding-top:8px; }
+  .case-question { margin:12px 0 18px; border-left:3px solid var(--accent); background:var(--accent-soft); padding:8px 16px; border-radius:4px; }
+  .case-question h4 { margin-top:3px; }
+  .case-procedure { margin:12px 0; padding:14px 16px; border:1px solid var(--line); border-radius:var(--r); }
+  .case-procedure-head { display:flex; align-items:baseline; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+  .case-procedure-head h4 { margin:0; font-size:16px; }
+  .case-disposition { font-size:12px; background:var(--surface-2); padding:2px 8px; border-radius:5px; }
+  .case-disposition[data-status=saved] { background:var(--ok-soft); color:var(--ok); }
+  .case-disposition[data-status=rejected] { background:var(--danger-soft); color:var(--danger); }
+  .case-outcome { color:var(--muted); }
+  .case-reference,.case-secondary { margin-top:12px; border-top:1px solid var(--line); padding-top:8px; }
+  .case-secondary summary { cursor:pointer; }
+  .case-secondary li { margin-bottom:8px; }
+  .case-secondary button { margin-left:6px; }
+  @media(min-width:850px) {
+    .cke-inner:has(:is(#crawl-tab-session,#crawl-tab-coverage)[aria-selected=true]) { max-width:1220px; }
+    .cke-inner:has(:is(#crawl-tab-session,#crawl-tab-coverage)[aria-selected=true]) .crawl-layout { grid-template-columns:minmax(0,1fr) minmax(210px,270px); }
+  }
+  .crawl-topic-state { flex:none; padding:2px 7px; border-radius:5px; background:var(--surface-2); color:var(--muted); font-size:11px; white-space:nowrap; }
+  .crawl-topic-state[data-state="done"], .crawl-topic-state[data-state="covered"] { background:var(--ok-soft); color:var(--ok); }
+  .crawl-topic-state[data-state="selected"] { background:var(--accent-soft); color:var(--accent); }
+  .crawl-log { min-height:180px; overflow:auto; }
+  .crawl-log details { border-top:1px solid var(--line); padding:10px 0; }
+  .crawl-log summary { cursor:pointer; font-size:13px; }
+  .knowledge-node { margin:8px 0; padding-left:12px; border-left:1px solid var(--line); }
+  .knowledge-node summary { cursor:pointer; padding:6px 0; }
+  .knowledge-leaf { margin:6px 0 6px 14px; }
+  .knowledge-count { color:var(--muted); font-size:12px; margin-left:8px; }
+  .knowledge-node > summary > .crawl-topic-state { display:inline-block; margin-left:8px; }
+  .crawl-log time { color:var(--muted); font-family:var(--mono); font-size:12px; }
+  .cke pre, .cke-card pre { white-space:pre-wrap; font-size:12px; max-height:360px; overflow:auto; }
+  #cke-message:empty { display:none; }
+  #cke-message { padding:12px; border-radius:6px; background:var(--accent-soft); margin:12px 0; }
+  #cke-message[data-error="true"] { background:var(--danger-soft); color:var(--danger); }
+  @media(max-width:700px) {
+    .app-header { gap:7px; padding:8px 12px; }
+    .top-nav { gap:0; }
+    .top-nav a { padding:8px 7px; font-size:12px; }
+    .cke-inner { padding:20px 12px; }
+    .cke-card { padding:15px; }
+    .crawl-layout { grid-template-columns:minmax(0,1fr); }
+  }
+  #procedure-notice { position:fixed; z-index:45; right:max(16px,env(safe-area-inset-right)); top:max(68px,env(safe-area-inset-top));
+    width:min(340px,calc(100vw - 32px)); pointer-events:none; }
+  .procedure-toast { display:flex; align-items:flex-start; gap:10px; padding:12px 16px; border:1px solid var(--line-strong); border-left:4px solid var(--ok);
+    border-radius:var(--r); background:var(--surface); color:var(--fg); box-shadow:var(--shadow);
+    opacity:0; transform:translateY(6px); transition:opacity .18s ease,transform .18s ease; }
+  .procedure-toast.visible { opacity:1; transform:translateY(0); }
+  .procedure-toast .check { flex:none; display:grid; place-items:center; width:24px; height:24px; border-radius:50%;
+    background:var(--ok-soft); color:var(--ok); font-weight:700; }
+  .procedure-toast strong { font-size:var(--fs-sm); }
+  .procedure-toast ul { list-style:none; padding:0; margin:3px 0 0; color:var(--muted); font-size:var(--fs-sm); overflow-wrap:anywhere; }
+  .btn { height: 38px; padding: 0 18px; border: 0; border-radius: 10px; font-weight: 650; cursor: pointer; flex: none; }
+  .btn-send { background: var(--accent); color: var(--accent-fg); }
+  .btn-send:disabled { opacity: .45; cursor: not-allowed; }
+  .lesson-action { border: 1px solid var(--line-strong); border-radius: var(--r-sm);
+    background: var(--surface); color: var(--accent); cursor: pointer; padding: 4px 8px; font-size: var(--fs-xs); }
+  .lesson-action:hover { background: var(--accent-soft); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<header class="app-header">
+  <h1 class="brand"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-name">Archimedev</span></h1>
+  <nav class="top-nav" aria-label="Main navigation">
+    <a id="cke-btn" href="#/cke" aria-current="page" title="Cognitive Knowledge Engine">CKE</a>
+  </nav>
+  <span class="spacer"></span>
+  <button class="icon-btn" id="theme" type="button" aria-label="theme: system">◐</button>
+</header>
+<div id="procedure-notice" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <main class="cke" id="cke" aria-labelledby="cke-title">
+    <div class="cke-inner">
+      <h2 class="cke-heading" id="cke-title">Cognitive Knowledge Engine</h2>
+      <p class="cke-muted">A model reviews the library, chooses a missing competence, extracts procedures and explores the next gaps.</p>
+      <div id="cke-message" role="status" aria-live="polite"></div>
+      <div id="crawl-automatic" class="cke-card" hidden>
+        <div id="crawl-auto-status" role="status" aria-live="polite"></div>
+        <p class="cke-muted">Sessions start automatically and continue pending topics after each session limit. Pause and Stop also prevent new sessions. Saved configuration applies to the next session.</p>
+        <div class="cke-actions" id="crawl-auto-controls"></div>
+      </div>
+      <nav class="crawl-tabs" role="tablist" aria-label="Crawl views">
+        <button id="crawl-tab-configuration" type="button" role="tab" aria-selected="true" aria-controls="crawl-configuration" data-crawl-tab="configuration">Configuration</button>
+        <button id="crawl-tab-session" type="button" role="tab" aria-selected="false" aria-controls="crawl-current" data-crawl-tab="session">Session</button>
+        <button id="crawl-tab-log" type="button" role="tab" aria-selected="false" aria-controls="crawl-log-panel" data-crawl-tab="log">Log</button>
+        <button id="crawl-tab-map" type="button" role="tab" aria-selected="false" aria-controls="crawl-map-panel" data-crawl-tab="map">Knowledge map</button>
+        <button id="crawl-tab-coverage" type="button" role="tab" aria-selected="false" aria-controls="crawl-coverage-panel" data-crawl-tab="coverage">Coverage</button>
+      </nav>
+      <div class="crawl-layout">
+        <div>
+        <section class="cke-card" id="crawl-configuration" data-crawl-panel="configuration" role="tabpanel" aria-labelledby="crawl-tab-configuration"><h3>Crawl configuration</h3>
+          <form id="crawl-form">
+            <div class="crawl-fields">
+              <label>Connection<select id="crawl-backend"><option value="codex">Codex</option><option value="claude">Claude</option><option value="opencode">OpenCode</option><option value="ollama">Ollama</option></select></label>
+              <label>Model<input id="crawl-model" maxlength="200" placeholder="Configured default" autocomplete="off"></label>
+            </div>
+            <div id="crawl-domains-label">Starting domains</div>
+            <ul id="crawl-domains" class="crawl-domain-list" aria-labelledby="crawl-domains-label" aria-describedby="crawl-domains-help"></ul>
+            <p class="cke-muted" id="crawl-domains-help">Fixed starting domains. The model chooses what to investigate and discovers further topics itself.</p>
+            <div class="crawl-limits"><h4>Limits</h4><div class="crawl-fields">
+              <label>Recursion depth<input id="crawl-depth" type="number" min="0" max="10" value="2" required></label>
+              <label>Maximum model requests<input id="crawl-calls" type="number" min="1" max="500" value="20" required></label>
+              <label>Time limit in seconds<input id="crawl-duration" type="number" min="1" max="86400" value="3600" required></label>
+              <label>Context budget<input id="crawl-context" type="number" min="2048" max="131072" value="16384" required></label>
+              <label>Output reserve<input id="crawl-output" type="number" min="256" max="16384" value="4096" required></label>
+            </div><p class="cke-muted">Planning, extraction and topic comparisons each use a model request. Large catalogues are reviewed in pages. Ollama uses the token settings directly; CLI connections use them to size prompts.</p></div>
+            <div class="cke-actions"><button class="lesson-action" id="crawl-save" type="button" disabled>Save configuration</button><span class="cke-muted" id="crawl-config-status" role="status"></span><button class="btn btn-send" id="crawl-start" type="submit" disabled>Start crawl</button><span class="cke-muted" id="crawl-model-hint"></span></div>
+          </form>
+        </section>
+        <section class="cke-card" id="crawl-current" data-crawl-panel="session" role="tabpanel" aria-labelledby="crawl-tab-session" hidden><p class="cke-muted">Start or choose a crawl session.</p></section>
+        <section class="cke-card" id="crawl-log-panel" data-crawl-panel="log" role="tabpanel" aria-labelledby="crawl-tab-log" hidden><p class="cke-muted">Start or choose a session to see its log.</p></section>
+        <section class="cke-card" id="crawl-map-panel" data-crawl-panel="map" role="tabpanel" aria-labelledby="crawl-tab-map" hidden>
+          <h3>Knowledge map</h3>
+          <div class="crawl-metrics" id="crawl-map-metrics" aria-label="Global knowledge totals"></div>
+          <p class="cke-muted">Coverage counts topics with at least one directly assigned procedure. Each starting domain and subtopic counts once across all sessions.</p>
+          <p class="cke-muted">Explored topics have completed extraction. Closed topics are those the model finished reviewing without finding a gap to explore. Branch totals include descendants.</p>
+          <div id="crawl-knowledge-tree"></div>
+        </section>
+
+        <section class="cke-card" id="crawl-coverage-panel" data-crawl-panel="coverage" role="tabpanel" aria-labelledby="crawl-tab-coverage" hidden>
+          <h3>Saved procedures over time</h3>
+          <p class="cke-muted" id="crawl-coverage-status" role="status"></p>
+          <svg id="crawl-coverage-plot" role="img" aria-label="Saved procedure count by domain over time"></svg>
+          <div class="coverage-legend" id="crawl-coverage-legend" role="group" aria-label="Domain lines and current counts"></div>
+        </section>
+        </div>
+        <aside class="cke-card"><h3>Sessions</h3><div class="crawl-history" id="crawl-sessions"><p class="cke-muted">Loading…</p></div></aside>
+      </div>
+
+    </div>
+  </main>
+
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+function store(key, value) { try { localStorage.setItem(key, value); } catch (e) { /* private mode */ } }
+function stored(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+const THEMES = ["auto", "light", "dark"];
+const THEME_UI = {auto: ["◐", "theme: system"], light: ["☀", "theme: light"], dark: ["☾", "theme: dark"]};
+function applyTheme(theme) {
+  if (!THEMES.includes(theme)) theme = "auto";
+  document.documentElement.dataset.theme = theme;
+  const btn = $("theme");
+  btn.textContent = THEME_UI[theme][0];
+  btn.title = THEME_UI[theme][1] + " (click to change)";
+  btn.setAttribute("aria-label", THEME_UI[theme][1]);
+}
+$("theme").addEventListener("click", () => {
+  const next = THEMES[(THEMES.indexOf(document.documentElement.dataset.theme) + 1) % THEMES.length];
+  store("archimedev.theme", next);
+  applyTheme(next);
+});
+applyTheme(stored("archimedev.theme"));
+const PAGE_VERSION = "0.13.0";  // = cke.__version__ (checked by tests/test_server.py)
+async function fetchJson(url, opts) {
+  const resp = await fetch(url, opts);
+  let data = null;
+  try { data = await resp.json(); } catch (e) { data = null; }
+  return {resp: resp, data: data || {}};
+}
+/* PURE:BEGIN — CKE deep links */
+function parseRoute(hash) {
+  let id = String(hash == null ? "" : hash).replace(/^#/, "");
+  try { id = decodeURIComponent(id); } catch (_) { id = ""; }
+  const crawlTab=id.match(/^\/cke\/(coverage|map|log)$/);
+  if(crawlTab) return {view:"cke",session:null,tab:crawlTab[1]};
+  const crawlMatch = id.match(/^\/cke(?:\/sessions\/([A-Za-z0-9_-]{1,64})(?:\/topics\/([A-Za-z0-9_-]{1,64}))?)?$/);
+  if (crawlMatch && crawlMatch[2]) return {view:"cke",session:crawlMatch[1],topic:crawlMatch[2]};
+  if (crawlMatch) return {view: "cke", session: crawlMatch[1] || null};
+  return {view:"cke", session:null};
+}
+function routeHash(route) {
+  return "#/cke" + (route.session ? "/sessions/" + route.session + (route.topic ? "/topics/" + route.topic : "") : route.tab ? "/" + route.tab : "");
+}
+/* PURE:END */
+function openRoute() {
+  const route = parseRoute(location.hash);
+  if (location.hash !== routeHash(route)) history.replaceState(null, "", routeHash(route));
+  showCke(route);
+}
+function navigateRoute(route) {
+  const hash = routeHash(route);
+  if (location.hash !== hash) history.pushState(null, "", hash);
+  openRoute();
+}
+window.addEventListener("hashchange", openRoute);
+let noticeCount=0, noticeNames=[], noticeTimer, noticeCleanup;
+const noticeKey = "archimedev.procedureCursor";
+let noticeCursor = null, checkingNotices = false, noticesRequested = false;
+try { noticeCursor = sessionStorage.getItem(noticeKey); } catch (_) {}
+
+async function checkProcedureNotices() {
+  noticesRequested = true;
+  if (checkingNotices || (document.hidden && noticeCursor !== null)) return;
+  checkingNotices = true;
+  try {
+    do {
+      noticesRequested = false;
+      const query = noticeCursor === null ? "" : "?after=" + encodeURIComponent(noticeCursor);
+      const res = await fetch("/api/cke/procedure-notices" + query);
+      if (!res.ok) return;
+      const update = await res.json();
+      if (document.hidden && noticeCursor !== null) return;
+      if (update.count) showProcedureNotice(update);
+      noticeCursor = String(update.cursor);
+      try { sessionStorage.setItem(noticeKey, noticeCursor); } catch (_) {}
+    } while (noticesRequested);
+  } catch (_) { /* Reconcile with SQLite on reconnect, focus or the next periodic check. */ }
+  finally { checkingNotices = false; }
+}
+
+function dismissProcedureNoticeLater(toast) {
+  clearTimeout(noticeTimer);
+  if (document.hidden) return;
+  noticeTimer=setTimeout(()=>{
+    toast.classList.remove("visible");
+    noticeCount=0; noticeNames=[];
+    noticeCleanup=setTimeout(()=>toast.remove(),200);
+  },10000);
+}
+
+function showProcedureNotice(change) {
+  noticeCount+=change.count;
+  noticeNames=change.names.concat(noticeNames).slice(0,3);
+  const region=$("procedure-notice");
+  const toast=region.firstElementChild || el("div","procedure-toast");
+  const check=el("span","check","✓"); check.setAttribute("aria-hidden","true");
+  const content=el("div"), names=el("ul");
+  for(const name of noticeNames) names.append(el("li",null,name));
+  if(noticeCount>noticeNames.length) names.append(el("li",null,"+"+(noticeCount-noticeNames.length)+" more"));
+  content.append(el("strong",null,noticeCount===1 ? "New procedure saved" : noticeCount+" new procedures saved"),names);
+  toast.replaceChildren(check,content);
+  if(!toast.isConnected) region.append(toast);
+  toast.classList.add("visible");
+  clearTimeout(noticeCleanup);
+  dismissProcedureNoticeLater(toast);
+}
+function subscribeChanges() {
+  checkProcedureNotices();
+  setInterval(checkProcedureNotices, 15000);
+  window.addEventListener("focus", checkProcedureNotices);
+  document.addEventListener("visibilitychange", () => {
+    const toast = $("procedure-notice").firstElementChild;
+    if (toast && noticeCount) dismissProcedureNoticeLater(toast);
+    if (!document.hidden) checkProcedureNotices();
+  });
+  if (typeof EventSource === "undefined") return;
+  const src = new EventSource("/api/changes");
+  src.addEventListener("open", checkProcedureNotices);
+  src.addEventListener("change", (e) => {
+    let c;
+    try { c = JSON.parse(e.data); } catch (err) { return; }
+    if (!c || c.kind === "shutdown") return;
+    if(c.kind==="reset") checkProcedureNotices();
+    if(c.kind==="cke_procedures_saved") {
+      checkProcedureNotices();
+      return;
+    }
+    if (c.kind === "reset" || c.kind === "cke_session") refreshCrawlAutomatic();
+  });
+}
+const crawlPage = {route: null, selected: null, source: null, gen: 0, detailGen: 0, timer: null, defaults: {}, initialized: false, tab: "configuration", ready: false, canArchive: false, preferences: {}, lastBackend: null, saveQueue: Promise.resolve(), saveSeq: 0, saveTimer: null, mapGen: 0, recipeCache: {}, sessions: [], automatic: false, auto: null, follow: true};
+let pendingCrawlControl=null, autoRefreshSeq=0, transitionTimer;
+function crawlControls(controls, allowed, submit) {
+  for(const [name,label] of [["pause","Pause"],["resume","Resume"],["stop","Stop"]]) {
+    controls.append(crawlAction(label,async()=>{
+      if(pendingCrawlControl) return;
+      pendingCrawlControl=name;
+      for(const b of controls.querySelectorAll("button")) b.disabled=true;
+      try {await submit(name);}
+      finally {
+        pendingCrawlControl=null;
+        if(crawlPage.automatic) await refreshCrawlAutomatic();
+        else if(crawlPage.selected) await loadCrawlSession(crawlPage.selected);
+      }
+    },!!pendingCrawlControl || !allowed.includes(name)));
+  }
+}
+function renderCrawlAutomatic(state) {
+  crawlPage.auto=state;
+  $("crawl-automatic").hidden=!state.enabled;
+  $("crawl-start").hidden=!!state.enabled;
+  if(!state.enabled) return;
+  const status=state.state==="retrying"
+    ? "Retry "+state.retry_attempt+" scheduled for "+new Date(state.retry_at*1000).toLocaleTimeString()
+    : state.state || state.mode;
+  $("crawl-auto-status").textContent="Automatic crawl · "+status+(state.reason ? " · "+state.reason : "");
+  const controls=$("crawl-auto-controls"); controls.replaceChildren();
+  const action=async name=>{
+    if(name==="resume") await saveCrawlConfiguration();
+    ++autoRefreshSeq;
+    renderCrawlAutomatic(await crawlRequest("autorun",{action:name,expected_state:state.state}));
+  };
+  crawlControls(controls,state.allowed_actions || [],action);
+  clearTimeout(transitionTimer);
+  if(["pausing","stopping"].includes(state.state)) transitionTimer=setTimeout(refreshCrawlAutomatic,300);
+  if(state.state==="retrying") transitionTimer=setTimeout(refreshCrawlAutomatic,Math.max(1000,state.retry_at*1000-Date.now()+300));
+  if(state.current && (!crawlPage.follow || state.current!==crawlPage.selected)) controls.append(crawlAction("Follow current session",async()=>{
+    crawlPage.follow=true; await refreshCrawlAutomatic();
+  }));
+}
+async function refreshCrawlAutomatic() {
+  if(!crawlPage.route || !crawlPage.automatic) return;
+  const gen=crawlPage.gen, seq=++autoRefreshSeq;
+  try {
+    const [state,sessions]=await Promise.all([crawlRequest("autorun"),crawlRequest("sessions")]);
+    if(gen!==crawlPage.gen || seq!==autoRefreshSeq || !crawlPage.route) return;
+    crawlPage.sessions=sessions.sessions;
+    if(!sessions.sessions.length && !state.current) clearCrawlSessionView();
+    const current=sessions.sessions.find(s=>s.id===state.current);
+    if(crawlPage.follow && state.current && state.current!==crawlPage.selected) {
+      if(crawlPage.source) {crawlPage.source.close();crawlPage.source=null;}
+      clearTimeout(crawlPage.timer);
+      crawlPage.selected=state.current;
+      await loadCrawlSession(state.current,true);
+    } else if(current && current.id===crawlPage.selected && (state.state==="retrying" ||
+      current.state!==crawlPage.sessionData?.state || (!crawlPage.source && ["queued","running"].includes(current.state)))) {
+      await loadCrawlSession(current.id,true);
+    }
+    if(seq===autoRefreshSeq) {renderCrawlSessions(); renderCrawlAutomatic(state);}
+  } catch(error) {if(gen===crawlPage.gen) crawlMessage(error.message,true);}
+}
+function clearCrawlSessionView() {
+  crawlPage.sessionData=null;
+  crawlPage.selected=null;
+  if(crawlPage.source) {crawlPage.source.close();crawlPage.source=null;}
+  clearTimeout(crawlPage.timer);
+  $("crawl-current").replaceChildren(el("p","cke-muted","No sessions. Resume automatic crawling when you are ready."));
+  $("crawl-log-panel").replaceChildren(el("h3",null,"Activity log · newest first"),el("p","cke-muted","No crawl activity yet."));
+  delete $("crawl-log-panel").dataset.sessionId;
+  if(crawlPage.tab==="map") loadCrawlMap();
+}
+async function crawlRequest(path, body) {
+  const options = body === undefined ? undefined : {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)};
+  const controller=new AbortController(), timer=setTimeout(()=>controller.abort(),10000);
+  try {
+    const {resp,data}=await fetchJson("/api/cke/"+path,{...(options || {}),signal:controller.signal});
+    if(!resp.ok) {
+      const version=resp.headers.get("X-CKE-Version");
+      if(resp.status===404 && version && version!==PAGE_VERSION) throw new Error("The server is running "+version+" but this page needs "+PAGE_VERSION+". Restart the server and reload this page.");
+      throw new Error(data.error || "HTTP "+resp.status);
+    }
+    return data;
+  } catch(error) {
+    if(error.name==="AbortError") throw new Error("CKE did not respond within 10 seconds. Check the server and try again.");
+    throw error;
+  } finally {clearTimeout(timer);}
+}
+function crawlMessage(message, error=false) {
+  $("cke-message").textContent = message;
+  $("cke-message").dataset.error = String(error);
+}
+function setCrawlTab(tab) {
+  crawlPage.tab=tab;
+  for(const button of document.querySelectorAll("[data-crawl-tab]")) button.setAttribute("aria-selected",String(button.dataset.crawlTab===tab));
+  for(const panel of document.querySelectorAll("[data-crawl-panel]")) panel.hidden=panel.dataset.crawlPanel!==tab;
+  if(tab==="session" && crawlPage.sessionData?.id===crawlPage.selected && crawlPage.route) showSessionCases(crawlPage.sessionData);
+  if(tab==="map" && crawlPage.ready) loadCrawlMap();
+  if(tab==="coverage" && crawlPage.ready) loadCoverage();
+  if(tab==="log") requestAnimationFrame(sizeCrawlLog);
+}
+function sizeCrawlLog() {
+  const log=$("crawl-log-panel").querySelector(".crawl-log");
+  if(!log || crawlPage.tab!=="log" || !crawlPage.route) return;
+  log.style.height=Math.max(180,window.innerHeight-log.getBoundingClientRect().top-24)+"px";
+}
+window.addEventListener("resize",sizeCrawlLog);
+for(const button of document.querySelectorAll("[data-crawl-tab]")) button.addEventListener("click",()=>{
+  const tab=button.dataset.crawlTab;
+  if(tab==="session" && crawlPage.selected && !crawlPage.route?.session) {
+    navigateRoute({view:"cke",session:crawlPage.selected});
+  } else if(tab==="coverage" || crawlPage.route?.tab) {
+    navigateRoute({view:"cke",session:null,tab:["configuration","session"].includes(tab) ? null : tab});
+  } else setCrawlTab(tab);
+});
+function showCke(route) {
+  crawlPage.sessionData=null;
+  crawlPage.gen++;
+  if (crawlPage.source) { crawlPage.source.close(); crawlPage.source=null; }
+  clearTimeout(crawlPage.timer);
+  crawlPage.route=route;
+  crawlPage.follow=!(route && route.session);
+  crawlPage.ready=false;
+  setCrawlTab(route?.tab || (route?.session ? "session" : "configuration"));
+  crawlMessage("");
+  loadCrawl();
+}
+function crawlBackendHint() {
+  const backend=$("crawl-backend").value;
+  $("crawl-model").required=backend === "ollama";
+  $("crawl-model").placeholder=backend === "ollama" ? "Installed Ollama model" : "Configured default";
+  $("crawl-model-hint").textContent=backend === "ollama" ? "Uses the local Ollama model." : "Uses your signed-in " + backend + " CLI.";
+}
+async function loadCrawl() {
+  const gen=++crawlPage.gen;
+  $("cke").setAttribute("aria-busy", "true");
+  crawlPage.ready=false; $("crawl-start").disabled=true;
+  try {
+    const [config, sessions]=await Promise.all([crawlRequest("config"),crawlRequest("sessions")]);
+    if (gen !== crawlPage.gen || !crawlPage.route) return;
+    if(!config.crawler || !Array.isArray(config.crawler.starting_domains)) throw new Error("This server does not support the current crawler. Restart the server and reload this page.");
+    crawlPage.defaults=config.crawler.models;
+    crawlPage.canArchive=!!config.crawler.can_archive;
+    crawlPage.automatic=!!config.crawler.automatic;
+    crawlPage.ready=true;
+    if(crawlPage.tab==="coverage") loadCoverage();
+    crawlPage.sessions=sessions.sessions;
+    if (!crawlPage.initialized) {
+      const saved=config.configuration || {backend:config.crawler.default_backend};
+      crawlPage.preferences=config.model_preferences || {};
+      $("crawl-backend").value=saved.backend;
+      $("crawl-model").value=saved.model ?? crawlPage.defaults[saved.backend] ?? "";
+      crawlPage.lastBackend=saved.backend;
+      for(const [field,key] of [["crawl-depth","max_depth"],["crawl-calls","max_calls"],["crawl-duration","max_duration_s"],["crawl-context","context_tokens"],["crawl-output","output_tokens"]]) if(saved[key]!==undefined) $(field).value=saved[key];
+      $("crawl-domains").replaceChildren(...config.crawler.starting_domains.map(name=>el("li",null,name)));
+      crawlPage.initialized=true;
+    }
+    $("crawl-save").disabled=false;
+    crawlBackendHint(); renderCrawlSessions();
+    crawlPage.selected=(crawlPage.sessions.length ? crawlPage.route.session : null) || config.autorun?.current || (crawlPage.sessions.find(s=>["queued","running","pausing","stopping"].includes(s.state)) || crawlPage.sessions[0] || {}).id || null;
+    renderCrawlAutomatic(config.autorun || {enabled:false});
+    if (crawlPage.selected) await loadCrawlSession(crawlPage.selected, true);
+    else clearCrawlSessionView();
+  } catch(error) { if(gen===crawlPage.gen) {
+    crawlPage.ready=false; $("crawl-start").disabled=true;
+    crawlMessage(error.message,true);
+    $("crawl-sessions").replaceChildren(el("p","cke-muted","Could not load sessions."),crawlAction("Retry",()=>loadCrawl()));
+  }}
+  finally { if(gen===crawlPage.gen) $("cke").setAttribute("aria-busy","false"); }
+}
+function renderCrawlSessions() {
+  const list=$("crawl-sessions"); list.replaceChildren();
+  if (!crawlPage.sessions.length) list.append(el("p","cke-muted","No crawls yet."));
+  for (const session of crawlPage.sessions) {
+    const date=new Date(session.created_at), pad=value=>String(value).padStart(2,"0");
+    const started=Number.isNaN(date.getTime()) ? "Unknown start time" :
+      date.getFullYear()+"-"+pad(date.getMonth()+1)+"-"+pad(date.getDate())+" "+pad(date.getHours())+":"+pad(date.getMinutes())+":"+pad(date.getSeconds());
+    const model=session.config.model || session.config.backend+" (default model)";
+    const link=el("a",null,started+" · "+model);
+    link.title="Started "+started+" · "+session.config.backend+" · "+model;
+    link.href="#/cke/sessions/"+session.id;
+    link.append(el("div","cke-muted",session.state.replaceAll("_"," ")+" · "+session.calls+" model requests · "+session.recipes_count+" saved procedures"));
+    if(session.id===crawlPage.selected) link.setAttribute("aria-current","true");
+    const row=el("div"); row.append(link);
+    if(crawlPage.canArchive) {
+      const active=["queued","running","pausing","stopping"].includes(session.state);
+      const remove=crawlAction("Delete session",async()=>{
+        await crawlRequest("sessions/"+session.id+"/archive",{});
+        navigateRoute({view:"cke",session:null});
+        crawlMessage("Session removed from history. Saved procedures were kept. ");
+        $("cke-message").append(crawlAction("Undo",async()=>{
+          await crawlRequest("sessions/"+session.id+"/archive",{archived:false});
+          await loadCrawl(); crawlMessage("Session restored.");
+        }));
+      },active);
+      remove.title=active ? "Stop or pause the crawl first" : "Remove from history; procedures are kept";
+      row.append(remove);
+    }
+    list.append(row);
+  }
+  $("crawl-start").disabled=!crawlPage.ready || crawlPage.sessions.some(s=>["queued","running","pausing","stopping"].includes(s.state));
+}
+function crawlRecipeEl(recipe) {
+  const card=el("details","cke-card"); card.append(el("summary",null,recipe.name));
+  return appendCrawlRecipeContent(card,recipe);
+}
+function appendCrawlRecipeContent(card,recipe) {
+  card.append(el("h4",null,"Purpose"),el("p",null,recipe.purpose));
+  card.append(el("h4",null,"When to use"),el("p",null,recipe.applicability.when.join(" ")));
+  if(recipe.applicability.unless.length) card.append(el("p","cke-muted","Except: "+recipe.applicability.unless.join(" ")));
+  const steps=el("ol"); for(const step of recipe.steps) steps.append(el("li",null,step)); card.append(el("h4",null,"Steps"),steps);
+  card.append(el("h4",null,"Verification"),el("p",null,recipe.verification.join(" ")));
+  if(recipe.example) {
+    card.append(el("h4",null,"Example"));
+    for(const [key,label] of [["situation","Situation"],["application","Application"],["result","Result"]]) {
+      const line=el("p"); line.append(el("strong",null,label+": "),document.createTextNode(recipe.example[key])); card.append(line);
+    }
+  }
+  if(recipe.limitations.length) card.append(el("p","cke-muted","Limits: "+recipe.limitations.join(" ")));
+  if(!recipe.provenance?.length) return card;
+  const origin=el("details"); origin.append(el("summary",null,"Source"),el("pre",null,JSON.stringify(recipe.provenance,null,2))); card.append(origin);
+  return card;
+}
+async function loadCrawlMap() {
+  const gen=++crawlPage.mapGen, target=$("crawl-knowledge-tree");
+  const expanded=new Set([...target.querySelectorAll("details[open]")].map(item=>item.dataset.treeKey));
+  if(!target.childNodes.length) target.append(el("p","cke-muted","Loading knowledge map…"));
+  try {
+    const data=await crawlRequest("tree");
+    if(gen!==crawlPage.mapGen || !crawlPage.route) return;
+    const metrics=$("crawl-map-metrics"); metrics.replaceChildren();
+    const percent=data.topic_count ? Math.round(100 * data.topics_with_procedures / data.topic_count) : 0;
+    const coverage=`${data.topics_with_procedures}/${data.topic_count} (${percent}%)`;
+    for(const [label,value] of [["Coverage",coverage],["Topics",data.topic_count],["Explored",data.explored_count],
+                              ["Closed topics",data.covered_count],["Unexplored",data.unexplored_count],["Saved procedures",data.procedure_count]]) {
+      const item=el("span",null,label+": "); item.append(el("b",null,String(value))); metrics.append(item);
+    }
+    function leaf(ref) {
+      const item=el("details","knowledge-leaf"), body=el("div"), key=ref.id+"@"+ref.revision;
+      item.dataset.treeKey=key; item.append(el("summary",null,ref.name),body);
+      let loading=false, loaded=false;
+      const load=async()=>{
+        if(!item.open || loading || loaded) return;
+        loading=true; body.replaceChildren(el("p","cke-muted","Loading procedure…"));
+        try {
+          const recipe=crawlPage.recipeCache[key] || await crawlRequest("recipes/"+encodeURIComponent(ref.id)+"?revision="+ref.revision);
+          crawlPage.recipeCache[key]=recipe; body.replaceChildren(); appendCrawlRecipeContent(body,recipe); loaded=true;
+        } catch(error) {body.replaceChildren(el("p",null,error.message),crawlAction("Retry",load));}
+        finally {loading=false;}
+      };
+      item.addEventListener("toggle",load);
+      if(expanded.has(key)) {item.open=true; load();}
+      return item;
+    }
+    function branch(node) {
+      const item=el("details","knowledge-node"), summary=el("summary",null,node.name);
+      item.dataset.treeKey="domain:"+node.id;
+      summary.append(el("span","knowledge-count",node.explored_count+" / "+node.topic_count+" explored · "+node.procedure_count+(node.procedure_count===1 ? " saved procedure" : " saved procedures")));
+      const state=el("span","crawl-topic-state",{explored:"Explored",covered:"Closed",unexplored:"Unexplored"}[node.crawl_state]);
+      state.dataset.state=node.crawl_state==="explored" ? "done" : node.crawl_state;
+      state.title="Status of this topic; branch totals include descendants."; summary.append(state); item.append(summary);
+      let built=false;
+      const build=()=>{
+        if(!item.open || built) return;
+        built=true;
+        for(const child of node.children) item.append(branch(child));
+        for(const ref of node.recipes) item.append(leaf(ref));
+        if(!node.children.length && !node.recipes.length) item.append(el("p","cke-muted","No procedures in this branch yet."));
+      };
+      item.addEventListener("toggle",build);
+      if(expanded.has(item.dataset.treeKey)) {item.open=true; build();}
+      return item;
+    }
+    target.replaceChildren(...data.domains.map(branch));
+  } catch(error) {if(gen===crawlPage.mapGen) target.replaceChildren(el("p",null,error.message),crawlAction("Retry",loadCrawlMap));}
+}
+const coverageView={data:null,loading:false,hidden:new Set()};
+const coverageColors=["var(--accent)","var(--tok-num)","var(--exe)","var(--tok-kw)","var(--danger)","var(--sup)","var(--tok-var)"];
+
+function drawCoverage() {
+  const svg=$("crawl-coverage-plot"), data=coverageView.data;
+  if(!data || crawlPage.tab!=="coverage" || !svg.clientWidth) return;
+  const w=svg.clientWidth, h=svg.clientHeight, left=32, right=w-8, top=14, bottom=h-40;
+  const start=Date.parse(data.start_at || data.as_of), end=Math.max(start+1000,Date.parse(data.as_of));
+  let peak=1;
+  for(const domain of data.domains) {
+    if(!coverageView.hidden.has(domain.id)) for(const [,count] of domain.points) peak=Math.max(peak,count);
+  }
+  const magnitude=10**Math.floor(Math.log10(peak/4));
+  const step=Math.max(1,[1,2,5,10].find(v=>v*magnitude>=peak/4)*magnitude);
+  const ceiling=step*Math.ceil(peak/step);
+  const x=t=>left+(right-left)*(t-start)/(end-start), y=n=>bottom-(bottom-top)*n/ceiling;
+  svg.setAttribute("viewBox","0 0 "+w+" "+h);
+  svg.replaceChildren();
+  function add(tag,attrs,content) {
+    const node=document.createElementNS("http://www.w3.org/2000/svg",tag);
+    for(const [k,v] of Object.entries(attrs)) node.setAttribute(k,v);
+    if(content!==undefined) node.textContent=content;
+    svg.append(node);
+    return node;
+  }
+  for(let n=0;n<=ceiling;n+=step) {
+    add("line",{x1:left,y1:y(n),x2:right,y2:y(n),stroke:"var(--line)"});
+    add("text",{x:left-7,y:y(n)+4,"text-anchor":"end"},n);
+  }
+  const ticks=w<490 ? 2 : w<750 ? 3 : 4;
+  const format=end-start<300000 ? {hour:"2-digit",minute:"2-digit",second:"2-digit"} :
+    {month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"};
+  const fmt=new Intl.DateTimeFormat(undefined,format);
+  for(let i=0;i<ticks;i++) {
+    const t=start+(end-start)*i/(ticks-1);
+    add("text",{x:x(t),y:bottom+23,"text-anchor":i===0 ? "start" : i===ticks-1 ? "end" : "middle"},fmt.format(t));
+  }
+  data.domains.forEach((domain,index)=>{
+    if(coverageView.hidden.has(domain.id)) return;
+    let path="M "+left+" "+y(0);
+    for(const [at,count] of domain.points) path+=" H "+x(Date.parse(at))+" V "+y(count);
+    const line=add("path",{d:path+" H "+right,fill:"none",stroke:coverageColors[index%coverageColors.length],
+      "stroke-width":2.3,"data-domain":domain.id});
+    const title=document.createElementNS(svg.namespaceURI,"title");
+    title.textContent=domain.name; line.append(title);
+  });
+}
+function renderCoverageLegend() {
+  const group=$("crawl-coverage-legend"), data=coverageView.data;
+  if(!data) return;
+  // Keep keyboard focus when live counts refresh.
+  for(const [i,domain] of data.domains.entries()) {
+    let button=group.children[i];
+    if(!button || button.dataset.domain!==domain.id) {
+      const replacement=el("button"); replacement.type="button"; replacement.dataset.domain=domain.id;
+      replacement.style.setProperty("--series-color",coverageColors[i%coverageColors.length]);
+      replacement.append(el("span","coverage-swatch"),el("span",null,domain.name),el("b"));
+      replacement.addEventListener("click",()=>{
+        if(coverageView.hidden.has(domain.id)) coverageView.hidden.delete(domain.id);
+        else coverageView.hidden.add(domain.id);
+        renderCoverageLegend(); drawCoverage();
+      });
+      if(button) button.replaceWith(replacement); else group.append(replacement);
+      button=replacement;
+    }
+    button.lastChild.textContent=domain.points.at(-1)?.[1] || 0;
+    button.setAttribute("aria-pressed",String(!coverageView.hidden.has(domain.id)));
+  }
+  while(group.children.length>data.domains.length) group.lastChild.remove();
+}
+async function loadCoverage() {
+  if(coverageView.loading || !crawlPage.route || crawlPage.tab!=="coverage") return;
+  coverageView.loading=true;
+  const status=$("crawl-coverage-status");
+  if(!coverageView.data) status.textContent="Loading coverage…";
+  try {
+    coverageView.data=await crawlRequest("coverage");
+    status.textContent=coverageView.data.domains.some(d=>d.points.length) ? "" : "No procedures saved yet.";
+    renderCoverageLegend(); drawCoverage();
+  } catch(error) {status.textContent=error.message;}
+  finally {coverageView.loading=false;}
+}
+new ResizeObserver(drawCoverage).observe($("crawl-coverage-plot"));
+setInterval(()=>{if(!document.hidden && crawlPage.ready && crawlPage.tab==="coverage") loadCoverage();},10000);
+
+function crawlAction(label, action, disabled=false) {
+  const button=el("button","lesson-action",label); button.type="button"; button.disabled=disabled;
+  button.addEventListener("click", async()=>{ button.disabled=true; try { await action(); } catch(error) { crawlMessage(error.message,true); button.disabled=false; } });
+  return button;
+}
+const caseActions={saved:"Saved",duplicate:"Duplicate",rejected:"Rejected",revising:"Correction awaiting review",awaiting_review:"Awaiting review",next_page:"Duplicate check pending",stale:"Repeating catalogue check"};
+function sessionTime(iso) {
+  return new Date(iso).toLocaleString(undefined,{dateStyle:"short",timeStyle:"medium"});
+}
+function caseSection(title,content,body) {
+  if(content) body.append(el("h4",null,title),el("p",null,content));
+}
+function caseRequestList(item) {
+  const details=el("details","case-secondary"), list=el("ol");
+  details.dataset.caseKey=item.id+"-requests";
+  details.append(el("summary",null,"Model requests ("+item.requests.length+")"),list);
+  for(const req of item.requests) {
+    const line=el("li"), phase={plan:"Choose gap",extract:"Extract procedures",procedure_review:"Review procedures",procedure_compare:"Compare skills",topic_review:"Classify topic",plan_example:"Add example"}[req.phase] || req.phase;
+    line.append(el("span",null,sessionTime(req.time)+" · "+phase+" · "+req.status));
+    if(req.error) line.append(el("p",null,req.error));
+    line.append(crawlAction("Show input and output",async()=>{
+      const op=await crawlRequest("sessions/"+req.session+"/operations/"+req.id);
+      line.append(el("pre",null,"INPUT\n"+op.prompt+"\n\nOUTPUT\n"+(op.response || "No response recorded.")));
+    })); list.append(line);
+  }
+  return details;
+}
+function caseProcedure(proposal,index,caseId,sessionId) {
+  const body=el("article","case-procedure"), head=el("div","case-procedure-head");
+  head.append(el("h4",null,proposal.name),el("span","case-disposition",caseActions[proposal.status] || proposal.status));
+  head.lastChild.dataset.status=proposal.status; body.append(head);
+  if(proposal.reason) body.append(el("p","case-outcome",proposal.reason));
+  if(proposal.decision_session && proposal.decision_session!==sessionId) {
+    const link=el("a",null,"Session that recorded this decision");link.href=routeHash({view:"cke",session:proposal.decision_session,topic:proposal.decision_topic});body.append(link);
+  }
+  const doc=proposal.document;
+  if(doc?.applicability && doc?.steps && doc?.verification) appendCrawlRecipeContent(body,doc);
+  if(proposal.reference) {
+    const ref=proposal.reference;
+    body.append(crawlAction(proposal.status==="duplicate" ? "View existing procedure · "+(proposal.canonical || proposal.name) : "View saved revision "+ref.revision,async()=>{
+      const recipe=await crawlRequest("recipes/"+ref.id+(ref.revision ? "?revision="+ref.revision : ""));
+      const saved=el("section","case-reference"); saved.append(el("h4",null,recipe.name)); appendCrawlRecipeContent(saved,recipe);body.append(saved);
+    }));
+  }
+  if(proposal.reviews.length) {
+    const evidence=el("details","case-secondary");
+    evidence.dataset.caseKey=caseId+"-"+index+"-checks";
+    evidence.append(el("summary",null,"Review evidence"));
+    for(const [i,review] of proposal.reviews.entries()) {
+      if(proposal.reviews.length>1) evidence.append(el("h4",null,"Review "+(i+1)));
+      if(review.example && proposal.reviews.length>1) {
+        for(const [key,label] of [["situation","Situation reviewed"],["application","Application"],["result","Result"]]) caseSection(label,review.example[key],evidence);
+      }
+      const checks=el("ol");
+      for(const [j,quote] of review.checks.entries()) {
+        const li=el("li");li.append(el("strong",null,review.steps[j] || "Step "+(j+1)),el("p",null,quote || "No supporting passage found in the example."));checks.append(li);
+      }
+      evidence.append(checks);
+      if(typeof review.supported==="boolean") evidence.append(el("p",null,review.supported ? "The reviewer found support for the conclusion." : "The reviewer found the conclusion unsupported."));
+      if(review.reason && review.reason!==proposal.reason) evidence.append(el("p",null,review.reason));
+      if(review.fix) {
+        const fix=el("details");fix.append(el("summary",null,"Proposed correction"),el("pre",null,JSON.stringify(review.fix,null,2)));evidence.append(fix);
+      }
+    }
+    body.append(evidence);
+  }
+  return body;
+}
+function renderTopicCase(data,session,host) {
+  const openKeys=new Set([...host.querySelectorAll("details[open][data-case-key]")].map(d=>d.dataset.caseKey));
+  const content=document.createDocumentFragment();
+  if(data.path.length>1) content.append(el("p","case-path",data.path.slice(0,-1).join(" › ")));
+  content.append(el("h3","case-title",data.topic.name));
+  if(!data.cases.length || !data.topic.focus.startsWith("Find missing transferable cognitive procedures in ")) caseSection("Topic focus",data.topic.focus,content);
+  for(const item of [...data.cases].reverse()) {
+    const article=el("article","case-attempt"), meta=el("p","cke-muted");
+    meta.append(document.createTextNode(sessionTime(item.time)));
+    if(item.session!==session.id) {
+      const link=el("a",null,"Earlier session"); link.href=routeHash({view:"cke",session:item.session,topic:item.topic});meta.append(document.createTextNode(" · "),link);
+    }
+    article.append(meta);
+    if(item.example) {
+      const example=el("section","case-question");caseSection("Case example",item.example,example);article.append(example);
+    }
+    caseSection("Chosen competence gap",item.gap,article);
+    caseSection("Why this topic",item.reason,article);
+    const lastRequest=item.requests.at(-1);
+    if(lastRequest?.error && ["failed","interrupted","cancelled"].includes(lastRequest.status)) {
+      caseSection("Last request "+lastRequest.status,lastRequest.error,article);
+    }
+    if(item.procedures.length) {
+      const counts=new Map();
+      for(const p of item.procedures) {const label=caseActions[p.status] || p.status;counts.set(label,(counts.get(label)||0)+1);}
+      article.append(el("h4","case-results-title","Procedures"),el("p","cke-muted",[...counts].map(([k,n])=>n+" "+k.toLowerCase()).join(" · ")));
+      item.procedures.forEach((p,i)=>article.append(caseProcedure(p,i,item.id,session.id)));
+    } else {
+      const extracted=item.requests.some(r=>r.phase==="extract" && r.status==="completed");
+      article.append(el("p","cke-muted",extracted ? "Extraction returned no procedures." : "No completed extraction yet."));
+    }
+    if(item.topics.length) {
+      const list=el("ul");article.append(el("h4",null,"Proposed subtopics"),list);
+      for(const t of item.topics) {
+        const li=el("li");li.append(el("strong",null,t.name),document.createTextNode(" · "+t.status+(t.canonical && t.canonical!==t.name ? " → "+t.canonical : "")));
+        if(t.focus) li.append(el("p",null,t.focus)); if(t.reason) li.append(el("p",null,t.reason));list.append(li);
+      }
+    }
+    article.append(caseRequestList(item));content.append(article);
+  }
+  for(const entry of data.coverage) caseSection("Why the model stopped here",entry.reason,content);
+  if(!data.cases.length && !data.coverage.length) content.append(el("p","cke-muted",data.topic.state==="queued"
+    ? "Queued for exploration. A case will appear when the model selects a gap." : "This session has no recorded investigation for this topic."));
+  for(const next of data.continuations) {
+    const link=el("a",null,"View continuation");link.href=routeHash({view:"cke",session:next.session,topic:next.topic});content.append(link);
+  }
+  host.replaceChildren(content);
+  for(const d of host.querySelectorAll("details[data-case-key]")) d.open=openKeys.has(d.dataset.caseKey);
+}
+function showSessionCases(session,refreshContinuation=false) {
+  const box=$("crawl-current");
+  let panel=box.querySelector(".session-cases");
+  if(!panel || panel.dataset.sessionId!==session.id) {
+    if(panel) panel.remove();
+    panel=el("section","session-cases");panel.dataset.sessionId=session.id;
+    const label=el("label",null,"Explore a topic"), select=el("select"), host=el("div","case-detail");
+    select.id="crawl-case-topic";label.htmlFor=select.id;label.append(select);panel.append(label,host);box.append(panel);
+    select.addEventListener("change",()=>navigateRoute({view:"cke",session:session.id,topic:select.value}));
+  }
+  const select=panel.querySelector("select"), host=panel.querySelector(".case-detail"), activity=session.topic_activity || {};
+  const topics=[...session.frontier].sort((a,b)=>(activity[b.id]?.last || 0)-(activity[a.id]?.last || 0));
+  const byId=new Map(topics.map(t=>[t.id,t]));
+  const choice=crawlPage.route?.topic || (panel.dataset.pinned==="true" && select.value) || session.plan?.topic_id || topics[0]?.id;
+  if(!byId.has(choice)) {delete panel.dataset.stamp;delete panel.dataset.choice;host.replaceChildren(el("p",null,"This topic is unavailable in this session."));return;}
+  const groups=new Map();
+  for(const topic of topics) {
+    const stats=activity[topic.id] || {};
+    const group=stats.requests || session.plan?.topic_id===topic.id ? "Worked in this session" : topic.state==="queued" ? "Pending topics" : "Covered or carried topics";
+    if(!groups.has(group)) groups.set(group,[]);
+    const outcome=stats.requests ? " · "+stats.saved+" saved" : "";
+    const context=stats.gap || (topic.parent_id ? byId.get(topic.parent_id)?.name : "");
+    groups.get(group).push([topic.id,topic.name+outcome+(context ? " — "+context : "")]);
+  }
+  const optionsKey=JSON.stringify([...groups]);
+  if(select.dataset.options!==optionsKey) {
+    select.replaceChildren();
+    for(const [name,items] of groups) {
+      const options=document.createElement("optgroup");options.label=name;
+      for(const [id,title] of items) {const option=el("option",null,title);option.value=id;options.append(option);}
+      select.append(options);
+    }
+    select.dataset.options=optionsKey;
+  }
+  select.value=choice;
+  panel.dataset.pinned=String(Boolean(activity[choice]?.requests || session.plan?.topic_id===choice));
+  const stamp=[choice,session.revision,session.log?.at(-1)?.seq].join("/");
+  if(panel.dataset.stamp===stamp && (!refreshContinuation || panel.caseLoading)) return;
+  panel.dataset.stamp=stamp;panel.caseLoading=true;
+  if(panel.dataset.choice!==choice) {
+    host.replaceChildren(el("p","cke-muted","Loading case…"));panel.caseContent="";panel.dataset.choice=choice;
+  }
+  crawlRequest("sessions/"+session.id+"/topics/"+choice).then(data=>{
+    if(!panel.isConnected || panel.dataset.stamp!==stamp) return;
+    panel.hasPendingCase=data.cases.some(c=>c.procedures.some(p=>!["saved","rejected","duplicate"].includes(p.status))
+      || c.topics.some(t=>t.status==="proposed") || !c.requests.some(r=>r.phase==="extract" && r.status==="completed"));
+    const content=JSON.stringify(data);
+    if(panel.caseContent!==content) {renderTopicCase(data,session,host);panel.caseContent=content;}
+  }).catch(error=>{
+    if(!panel.isConnected || panel.dataset.stamp!==stamp) return;
+    delete panel.dataset.stamp;delete panel.caseContent;
+    host.replaceChildren(el("p",null,error.message),crawlAction("Retry",()=>showSessionCases(session)));
+  }).finally(()=>{if(panel.dataset.stamp===stamp) panel.caseLoading=false;});
+}
+// The session event stream ends at a budget boundary. Keep a pinned case up to date
+// when its validation continues in a later automatic session.
+setInterval(()=>{
+  const s=crawlPage.sessionData;
+  if(document.hidden || !crawlPage.route || crawlPage.tab!=="session" || !s || s.id!==crawlPage.selected) return;
+  if(crawlPage.auto?.mode==="running" && crawlPage.auto.current!==s.id && $("crawl-current").querySelector(".session-cases")?.hasPendingCase) {
+    showSessionCases(s,true);
+  }
+},6000);
+
+async function loadCrawlSession(id, subscribe=false) {
+  const gen=crawlPage.gen, detail=++crawlPage.detailGen;
+  try {
+    const [session, sessions]=await Promise.all([crawlRequest("sessions/"+id),crawlRequest("sessions")]);
+    if(gen!==crawlPage.gen || detail!==crawlPage.detailGen || !crawlPage.route || id!==crawlPage.selected) return;
+    crawlPage.sessions=sessions.sessions; renderCrawlSessions();
+    const box=$("crawl-current"), logPanel=$("crawl-log-panel"), oldLog=logPanel.querySelector(".crawl-log");
+    const sameLog=logPanel.dataset.sessionId===id;
+    const followLog=!oldLog || !sameLog || oldLog.scrollTop<40;
+    const previousLogScroll=oldLog ? oldLog.scrollTop : 0;
+    const previousLogHeight=oldLog ? oldLog.scrollHeight : 0;
+    const oldRows=new Map(sameLog && oldLog ? [...oldLog.querySelectorAll("[data-log-key]")].map(row=>[row.dataset.logKey,row]) : []);
+    box.hidden=crawlPage.tab!=="session";
+    let summary=box.querySelector(".crawl-session-summary");
+    if(!summary) {summary=el("div","crawl-session-summary");box.replaceChildren(summary);}
+    summary.replaceChildren();
+    summary.append(el("h3",null,"Crawl · "+session.state.replaceAll("_"," ")));
+    summary.append(el("p","cke-muted",sessionTime(session.created_at)+" · "+(session.config.model || session.config.backend+" (default model)")));
+    const metrics=el("div","crawl-metrics");
+    for(const [label,value] of [["Model requests",session.calls+" / "+session.config.max_calls],["Saved procedures",session.recipes_count],["Pending topics",session.counts.queued || 0]]) {
+      const item=el("span",null,label+": "); item.append(el("b",null,String(value))); metrics.append(item);
+    }
+    summary.append(metrics);
+    if(session.error) {
+      summary.append(el("p",null,session.error));
+    }
+    if(session.stop_reason) summary.append(el("p",null,session.stop_reason));
+    const controls=el("div","cke-actions");
+    const active=["queued","running","pausing","stopping"].includes(session.state);
+    if(!crawlPage.automatic) {
+      const resumable=["paused","failed","interrupted"].includes(session.state);
+      const budget=session.calls<session.config.max_calls && session.elapsed_s<session.config.max_duration_s;
+      const busy=sessions.sessions.some(s=>["queued","running","pausing","stopping"].includes(s.state));
+      const allowed=["queued","running"].includes(session.state) ? ["pause","stop"] : resumable ? ["stop"] : [];
+      if(resumable && budget && !busy) allowed.push("resume");
+      crawlControls(controls,allowed,async action=>{
+        await crawlRequest("sessions/"+id+"/"+action,{});
+        if(action==="resume" && crawlPage.selected===id) await loadCrawlSession(id,true);
+      });
+      summary.append(controls);
+    }
+    crawlPage.sessionData=session;
+    if(crawlPage.tab==="session") showSessionCases(session);
+    const history=el("div","crawl-log");
+    history.setAttribute("role","log"); history.setAttribute("aria-label","Crawl activity");
+    logPanel.replaceChildren(el("h3",null,"Activity log · newest first"),history);
+    logPanel.dataset.sessionId=id;
+    let entries=session.log;
+    if(!entries) {
+      // Compatibility with an already-running backend during an interface update.
+      entries=[];
+      for(const operation of [...session.operations].reverse()) {
+        const result=operation.result || {}, topic=session.frontier.find(t=>t.id===operation.item_id);
+        entries.push({type:"call",ts:operation.created_at,data:{operation_id:operation.id,phase:operation.phase,topic:topic ? topic.name : null}});
+        if(operation.ended_at) entries.push({type:operation.status==="completed" ? (operation.phase==="plan" ? "planned" : "extracted") : "failed",
+          ts:operation.ended_at,data:{...result,operation_id:operation.id,error:operation.error}});
+      }
+    }
+    for(const entry of [...entries].reverse()) {
+      const logKey=String(entry.seq ?? (entry.ts+":"+entry.type+":"+(entry.data?.operation_id || "")));
+      if(oldRows.has(logKey)) {history.append(oldRows.get(logKey));continue;}
+      const data=entry.data || {}, decision=data.decision;
+      const topic=session.frontier.find(t=>t.id===(decision ? decision.topic_id : null));
+      let message=entry.type.replaceAll("_"," ");
+      if(entry.type==="call") message=data.phase==="plan" ? "Reviewing library and choosing the next gap" : "Extracting procedures: "+(data.topic || "chosen topic");
+      if(entry.type==="call" && data.phase==="topic_review") message="Checking proposed topics against the global knowledge map";
+      if(entry.type==="call" && data.phase==="procedure_review") message="Reviewing examples and conclusions for a batch of procedures";
+      if(entry.type==="call" && data.phase==="procedure_compare") message="Checking the batch against the next page of existing skills";
+      if(entry.type==="call" && data.phase==="plan_example") message="Adding a clear example for the selected gap";
+      if(entry.type==="call" && data.format_repair) message="Repairing the model response format";
+      if(entry.type==="format_error") message="Model response format error; retrying correction once";
+      if(entry.type==="planned" && decision) message=decision.stop ? "Model found no additional gap in this review scope" : "Topic selected: "+(topic ? topic.name : "topic")+" — "+decision.gap;
+      if(entry.type==="extracted") message="Saved "+(data.added || []).length+" procedures for "+(data.topic || "topic")+"; proposed "+(data.proposed_topics || data.new_topics || []).length+" subtopics";
+      if(entry.type==="extracted" && data.proposals) message="Extracted "+data.proposals.length+" procedures for review in "+data.topic;
+      if(entry.type==="procedure_reviewed") {
+        const labels={revising:"Correction queued for a fresh review",saved:"Saved after review",duplicate:"Skipped duplicate skill",rejected:"Rejected at review",next_page:"Checked a page of existing skills",stale:"Library changed, restarting comparison"};
+        message=(labels[data.action] || "Reviewed procedure")+" · "+data.name;
+      }
+      if(entry.type==="topic_reviewed") message=data.action==="reused" ? "Reused existing topic: "+data.topic+" → "+data.canonical_name : "Added new topic: "+data.topic;
+      if(entry.type==="topic_reviewed" && data.placement) message="Placed "+data.topic+" under "+data.placement.parent_name;
+      if(entry.type==="topic_deferred") message="Awaiting classification: "+data.topic;
+      if(entry.type==="topic_review_page") message="Topic comparison: reviewed another catalogue page for "+data.topic;
+      if(entry.type==="domain_reopened") message="Reopened "+data.topic+" · "+data.saved+" saved procedures";
+      if(entry.type==="gap_retry") message="Looking for a different procedure after an empty batch";
+      if(entry.type==="gap_example") message="Example added for the selected gap";
+      if(entry.type==="completed") message="Crawl completed";
+      if(entry.type==="budget_exhausted") message="Crawl stopped: limit reached";
+      if(entry.type==="failed") message="Crawl error: "+(data.error || "model request failed");
+      if(entry.type==="retry_scheduled") message="Automatic retry "+data.attempt+" scheduled for "+new Date(data.retry_at*1000).toLocaleTimeString();
+      if(entry.type==="running") message="Crawl started";
+      const row=el("details"), summary=el("summary"), time=el("time");
+      row.dataset.logKey=logKey;
+      const date=new Date(entry.ts);
+      time.dateTime=entry.ts || "";
+      time.textContent=Number.isNaN(date.getTime()) ? "—" : date.toLocaleString(undefined,{year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit"});
+      summary.append(time,document.createTextNode(" · "+message)); row.append(summary);
+      if(data.balance) {
+        const root=session.frontier.find(t=>t.domain_id===data.balance.root_id);
+        const kind=data.balance.mode==="catch_up" ? "Catch-up turn" : "Domain rotation";
+        const count=data.balance.mode==="catch_up" ? data.balance.saved+" of "+data.balance.target+" saved procedures" : data.balance.saved+" procedures before this turn";
+        row.append(el("p","cke-muted",kind+" · round "+data.balance.round+" · "+(root?.name || data.balance.root_id)+" · "+count));
+      }
+      if(decision) row.append(el("p",null,decision.reason));
+      if(data.reason) row.append(el("p",null,data.reason));
+      if(data.duplicate_id) row.append(el("p",null,"Existing procedure: "+(data.duplicate_name || data.duplicate_id)));
+      if(data.placement) row.append(el("p",null,data.placement.reason),el("p",null,"Scope check: "+data.placement.scope_test));
+      if(data.scope_test) row.append(el("p",null,"Scope check: "+data.scope_test));
+      if(data.example) row.append(el("p",null,data.example));
+      if(data.new_topics && data.new_topics.length) row.append(el("p",null,"New topics: "+data.new_topics.join(", ")));
+      if(data.duplicates && data.duplicates.length) row.append(el("p","cke-muted",data.duplicates.length+" identical procedures skipped."));
+      if(data.catalog_total!==undefined) row.append(el("p","cke-muted","Index page: "+data.index_count+" / "+data.catalog_total+" procedures, offset "+data.catalog_offset+"."));
+      if(data.operation_id) row.append(crawlAction("Show model input and output",async()=>{
+        const operation=await crawlRequest("sessions/"+id+"/operations/"+data.operation_id);
+        row.append(el("pre",null,"INPUT\n"+operation.prompt+"\n\nOUTPUT\n"+(operation.response || "No completed response.")));
+      }));
+      history.append(row);
+    }
+    if(!entries.length) history.append(el("p","cke-muted","Preparing model connection…"));
+    sizeCrawlLog();
+    history.scrollTop=followLog ? 0 : previousLogScroll+Math.max(0,history.scrollHeight-previousLogHeight);
+    if(gen===crawlPage.gen && detail===crawlPage.detailGen && crawlPage.tab==="map") loadCrawlMap();
+    if(subscribe && active && typeof EventSource!=="undefined") {
+      if(crawlPage.source) crawlPage.source.close();
+      const source=new EventSource("/api/cke/sessions/"+id+"/events"); crawlPage.source=source;
+      source.onmessage=event=>{
+        let data; try {data=JSON.parse(event.data);} catch(error) {return;}
+        clearTimeout(crawlPage.timer);
+        crawlPage.timer=setTimeout(()=>loadCrawlSession(id),120);
+        if(data.type==="end") {source.close(); if(crawlPage.source===source) crawlPage.source=null;}
+      };
+      source.onerror=()=>{if(crawlPage.route && crawlPage.selected===id) crawlMessage("Reconnecting to crawl progress. Work continues on the server.");};
+      source.onopen=()=>{if($("cke-message").textContent.startsWith("Reconnecting")) crawlMessage("");};
+    }
+  } catch(error) {if(gen===crawlPage.gen) crawlMessage(error.message,true);}
+}
+function currentCrawlConfiguration() {
+  return {backend:$("crawl-backend").value,model:$("crawl-model").value.trim() || null,
+    max_depth:Number($("crawl-depth").value),max_calls:Number($("crawl-calls").value),
+    max_duration_s:Number($("crawl-duration").value),context_tokens:Number($("crawl-context").value),output_tokens:Number($("crawl-output").value)};
+}
+function saveCrawlConfiguration() {
+  if(!crawlPage.ready) return Promise.resolve();
+  clearTimeout(crawlPage.saveTimer);
+  const value=currentCrawlConfiguration();
+  if(value.backend==="ollama" && !value.model) {$("crawl-config-status").textContent="Enter a model name to save.";return Promise.resolve();}
+  crawlPage.preferences[value.backend]=value.model;
+  const body={configuration:value,model_preferences:{...crawlPage.preferences}}, seq=++crawlPage.saveSeq;
+  $("crawl-config-status").textContent="Saving…";
+  crawlPage.saveQueue=crawlPage.saveQueue.catch(()=>{}).then(()=>crawlRequest("config",body)).then(()=>{
+    if(seq===crawlPage.saveSeq) $("crawl-config-status").textContent="Saved";
+  }).catch(error=>{
+    if(seq===crawlPage.saveSeq) {$("crawl-config-status").textContent="Not saved";crawlMessage(error.message,true);}
+  });
+  return crawlPage.saveQueue;
+}
+$("crawl-backend").addEventListener("change",()=>{
+  if(crawlPage.lastBackend) crawlPage.preferences[crawlPage.lastBackend]=$("crawl-model").value.trim() || null;
+  const backend=$("crawl-backend").value;
+  $("crawl-model").value=Object.prototype.hasOwnProperty.call(crawlPage.preferences,backend) ? (crawlPage.preferences[backend] || "") : (crawlPage.defaults[backend] || "");
+  crawlPage.lastBackend=backend; crawlBackendHint();
+});
+$("crawl-form").addEventListener("change",()=>saveCrawlConfiguration());
+$("crawl-form").addEventListener("input",()=>{clearTimeout(crawlPage.saveTimer);$("crawl-config-status").textContent="Unsaved changes";crawlPage.saveTimer=setTimeout(()=>saveCrawlConfiguration(),500);});
+$("crawl-save").addEventListener("click",()=>{if($("crawl-form").reportValidity()) saveCrawlConfiguration();});
+$("crawl-form").addEventListener("submit",async event=>{
+  event.preventDefault();
+  if(!crawlPage.ready) {crawlMessage("Load the crawler configuration before starting. Use Retry if the server did not respond.",true);return;}
+  $("crawl-start").disabled=true; crawlMessage("Starting crawl…");
+  try {
+    const configuration=currentCrawlConfiguration();
+    await saveCrawlConfiguration();
+    const data=await crawlRequest("sessions",configuration);
+    navigateRoute({view:"cke",session:data.id});
+  } catch(error) {crawlMessage(error.message,true); $("crawl-start").disabled=false;}
+});
+
+openRoute();
+subscribeChanges();
+</script>
+</body>
+</html>

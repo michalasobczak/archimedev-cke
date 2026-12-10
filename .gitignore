@@ -1,2 +1,30 @@
+# Local data (config.json, cke.sqlite3, locks, logs) – never committed
+data/
+
+# Secrets – keys and tokens only in environment variables
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Databases and logs
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.log
+
+# Local tools / OS
 .remember/
+.claude/settings.local.json
 .DS_Store
+.idea/
+.vscode/

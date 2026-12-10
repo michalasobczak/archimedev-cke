@@ -1,0 +1,169 @@
+{
+  "state": "completed",
+  "calls": 4,
+  "recipes": 2,
+  "reason": "Discovered topics reached the depth limit or produced no further branches.",
+  "error": null,
+  "topics": [
+    {
+      "name": "Formal and Informal Logic",
+      "depth": 0,
+      "state": "done"
+    },
+    {
+      "name": "Selecting charitable unstated premises",
+      "depth": 1,
+      "state": "done"
+    }
+  ],
+  "procedures": [
+    {
+      "name": "Choose among candidate unstated premises",
+      "purpose": "Selects the missing premise that makes an argument work as the arguer most likely intended, avoiding both strawmen and premises that overstate what the arguer needs."
+    },
+    {
+      "name": "Reconstruct and evaluate an argument in premise-conclusion form",
+      "purpose": "Turns prose into explicit premises and a conclusion, then judges logical form and premise truth separately so that each flaw is located and named correctly."
+    }
+  ],
+  "backend": "claude",
+  "model": "opus",
+  "purpose": "Verify actual model-driven selection, extraction and recursive follow-up, not recipe effectiveness.",
+  "library": [
+    {
+      "applicability": {
+        "unless": [
+          "The text only reports, describes, or explains without trying to justify a claim",
+          "The argument is already given in explicit formal notation",
+          "The passage is rhetorical or joking and no claim is seriously defended"
+        ],
+        "when": [
+          "A passage gives reasons for believing a claim",
+          "You must judge whether a natural-language argument succeeds",
+          "You need explicit premises before diagnosing fallacies or translating into formal logic"
+        ]
+      },
+      "change": {
+        "previous_revision": null,
+        "reason": "Extracted for Formal and Informal Logic"
+      },
+      "domain_id": "logic",
+      "id": "cr-2ece111087144e5a8c521bc6",
+      "language": "en",
+      "limitations": [
+        "Charitable gap-filling can turn into putting words in the author's mouth; a strong premise can make any argument valid",
+        "Ambiguous wording may support several reconstructions; failing to find a counterexample does not prove validity",
+        "Real arguments may chain or nest subarguments, so a single flat list can hide structure",
+        "Inductive strength comes in degrees and depends on background knowledge"
+      ],
+      "name": "Reconstruct and evaluate an argument in premise-conclusion form",
+      "provenance": [
+        {
+          "backend": "claude",
+          "kind": "teacher_extraction",
+          "model": "opus",
+          "operation_id": "cb501a1b164e43db8f1bed0797d79f4c",
+          "session_id": "1e1061fd65ba4a4bbcb5b70eefa4b369"
+        }
+      ],
+      "purpose": "Turns prose into explicit premises and a conclusion, then judges logical form and premise truth separately so that each flaw is located and named correctly.",
+      "relations": [],
+      "revision": 1,
+      "schema_version": 1,
+      "steps": [
+        "Find the conclusion: the claim the other claims are meant to support. Look for cues like 'so', 'therefore', 'hence', 'which shows'. If nothing is marked, ask which claim the rest are reasons for.",
+        "List each stated reason as a numbered premise in short declarative form. Remove repetition, rhetoric, and examples that are only illustrations.",
+        "If an intermediate claim is supported and then used again, record it as a subconclusion with its own premises.",
+        "Find the gap: ask what extra claim would make the conclusion follow. Add the weakest plausible claim the author probably accepts, and mark it 'unstated'.",
+        "Decide the intended standard. Words like 'must' or 'certainly' indicate deductive; 'probably', samples, analogies, or causal evidence indicate inductive.",
+        "For deductive arguments, test validity by searching for a counterexample: a possible situation where every premise is true and the conclusion is false. If you find one, the argument is invalid.",
+        "For inductive arguments, judge strength instead: sample size and representativeness, relevance of the analogy, and alternative explanations.",
+        "Only after that, judge whether each premise is true, and say which ones are doubtful.",
+        "Give a verdict that names one category: invalid form, weak inductive support, a false or doubtful premise, an informal fallacy (relevance, ambiguity, or presumption), or sound/cogent."
+      ],
+      "subdomain_id": null,
+      "tier": "free",
+      "validation_status": "candidate",
+      "verification": [
+        "Read the premises together: does the conclusion follow, or follow probably, without using any fact that is not listed?",
+        "Check that no premise simply restates the conclusion, since that is circular.",
+        "Compare each unstated premise with the original text to make sure the author would plausibly accept it.",
+        "Check that any counterexample actually makes every premise true and the conclusion false at the same time.",
+        "Confirm the verdict does not mix up 'invalid' with 'has a false premise'."
+      ]
+    },
+    {
+      "applicability": {
+        "unless": [
+          "The arguer has explicitly stated or endorsed the bridging premise elsewhere, so no selection is needed",
+          "The goal is deliberately adversarial testing of the strongest possible version, not fair interpretation",
+          "Only one candidate premise makes the argument valid or strong and it is plausible"
+        ],
+        "when": [
+          "An argument has a gap between stated premises and conclusion",
+          "Two or more different unstated premises could each close that gap",
+          "The evaluation outcome depends on which premise is supplied"
+        ]
+      },
+      "change": {
+        "previous_revision": null,
+        "reason": "Extracted for Selecting charitable unstated premises"
+      },
+      "domain_id": "logic",
+      "id": "cr-29fc01d9fd6e40438427ae1b",
+      "language": "en",
+      "limitations": [
+        "Plausibility and the arguer's commitments are judged from limited context and can be misread",
+        "Some arguments are simply bad; no premise both validates and is plausible, and forcing one hides the flaw",
+        "Ranking is a judgment call; two careful readers may pick different premises",
+        "Domain-specific bridges require background knowledge the reader may lack"
+      ],
+      "name": "Choose among candidate unstated premises",
+      "provenance": [
+        {
+          "backend": "claude",
+          "kind": "teacher_extraction",
+          "model": "opus",
+          "operation_id": "f3f7ba2b3b4441f7b44e097e50bfae50",
+          "session_id": "1e1061fd65ba4a4bbcb5b70eefa4b369"
+        }
+      ],
+      "purpose": "Selects the missing premise that makes an argument work as the arguer most likely intended, avoiding both strawmen and premises that overstate what the arguer needs.",
+      "relations": [],
+      "revision": 1,
+      "schema_version": 1,
+      "steps": [
+        "Write the stated premises and conclusion. Name the exact gap: which term or link in the conclusion is not covered by any premise.",
+        "Generate at least three candidates: (a) the weakest premise that makes it valid, usually 'if stated premises, then conclusion'; (b) a general rule from the context, such as 'all X are Y' or 'X usually causes Y'; (c) a domain-specific claim linking the particular terms.",
+        "For each candidate, rate plausibility: would a reasonable person in this context believe it? Rate strength: does it make the argument valid, strong, or only partly support it?",
+        "Remove any candidate the arguer clearly rejects, given their other statements, role, or audience.",
+        "Prefer the candidate that is most plausible while still closing the gap. If needed, weaken quantifiers, for example 'all' to 'most' or 'in cases like this'.",
+        "Run strawman checks: is it more universal than needed? Does it add claims the arguer never needed? Would the arguer recognize it as theirs?",
+        "If no candidate is both plausible and gap-closing, record that and evaluate the argument as weak or invalid."
+      ],
+      "subdomain_id": "topic-c52d65ae5b2e0accb7eaa3db",
+      "tier": "free",
+      "validation_status": "candidate",
+      "verification": [
+        "Restate the argument with the chosen premise and confirm the conclusion now follows, or follows probably, as the arguer intended.",
+        "Check that a weaker version of the premise would not do the same job.",
+        "Check that a critic and the arguer would both accept it as a fair reading.",
+        "Confirm any rejected candidates were dropped for a stated reason."
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "gap": "Procedure for reconstructing a natural-language argument into explicit premise-conclusion form: identifying the conclusion and premises, supplying unstated assumptions charitably, then testing validity separately from premise truth (via counterexample search) and distinguishing deductive invalidity from inductive weakness or informal fallacy.",
+      "reason": "The procedure index is empty and the Logic domain has zero procedures. Argument reconstruction with validity/soundness assessment is the core competence that later procedures (fallacy diagnosis, formal translation, proof strategies) rely on, so it is the most useful first gap to fill.",
+      "stop": false,
+      "topic_id": "75d9847dc2df4f5eaf782bbfd1d51f55"
+    },
+    {
+      "gap": "A decision procedure for selecting among multiple candidate unstated premises: generating the candidate set (weakest validating premise, contextually plausible generalizations, domain-specific bridging claims), ranking them by the trade-off between plausibility and validity-securing strength, checking fit with the arguer's evident commitments and context, and testing the chosen premise against strawman indicators (e.g., unnecessary universality, attributing claims the arguer would reject).",
+      "reason": "The indexed procedure covers reconstructing arguments into premise-conclusion form and evaluating form versus truth, but does not address the specific judgment of which missing premise to supply when several fill the gap. Choosing that premise determines whether the later evaluation is fair or a strawman, so the competence complements the existing procedure without repeating it.",
+      "stop": false,
+      "topic_id": "2e203f05e02d40e787dc4c41ac8b30e2"
+    }
+  ]
+}
