@@ -63,11 +63,11 @@ class ExecutorStatusTest(FakeEnvTestCase):  # U3 + readable errors
 
 class SupervisorContractTest(FakeEnvTestCase):  # C1
     def test_claude_argv_and_stdin(self):
-        out = backends.call_supervisor("claude", "PROMPT-ŻÓŁĆ")
+        out = backends.call_supervisor("claude", "PROMPT-ünïcødé")
         self.assertEqual(out, "fake claude: reply")
         call = self.calls("claude")[0]
         self.assertEqual(call["args"], ["-p", "--output-format", "text", "--tools", ""])
-        self.assertEqual(call["stdin"], "PROMPT-ŻÓŁĆ")
+        self.assertEqual(call["stdin"], "PROMPT-ünïcødé")
         self.assertNotEqual(os.path.realpath(call["cwd"]), os.path.realpath(os.getcwd()))
         self.assertIn("archimedev-", call["cwd"])
 
@@ -80,11 +80,11 @@ class SupervisorContractTest(FakeEnvTestCase):  # C1
         self.assertEqual(self.calls("claude"), [])
 
     def test_opencode_argv_prompt_and_text_only_agent(self):
-        out = backends.call_supervisor("opencode", "PROMPT-ŻÓŁĆ")
+        out = backends.call_supervisor("opencode", "PROMPT-ünïcødé")
         self.assertEqual(out, "fake opencode: reply")
         call = self.calls("opencode")[0]
         self.assertEqual(call["args"], ["run", "--archived",
-                                        "--model", "opencode/deepseek-v4.1-flash-free", "PROMPT-ŻÓŁĆ"])
+                                        "--model", "opencode/deepseek-v4.1-flash-free", "PROMPT-ünïcødé"])
         self.assertEqual(call["stdin"], "")
         self.assertIn("archimedev-", call["cwd"])
         self.assertEqual(os.path.realpath(call["paths"]["PWD"]), os.path.realpath(call["cwd"]))  # OpenCode: PWD

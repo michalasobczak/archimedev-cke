@@ -24,7 +24,18 @@ One teacher model does both the planning and the extraction. The crawl repeats t
 
 Domain balancing gives smaller domains catch-up turns. Within a domain, the least recently explored sibling branches get priority. A crawl stops when the model reports no further gap in every reviewed scope, or when a depth, request or time limit is reached, or when you press Stop. That stop is a model judgment, not proof that the library is complete. You can pause or stop a session, resume it after a server restart, and inspect every model input and output.
 
-See [docs/spec.md](docs/spec.md) for the full design and [docs/crawl-smoke-result.json](docs/crawl-smoke-result.json) for the output of a bounded live crawl.
+## Critical path
+
+Teacher adapter → plan → persisted gap → extract → review → checkpoint → the next plan sees the new procedure and child topic. Evidence, in order: scripted-teacher unit tests, a real-subprocess CLI test, and a bounded live crawl with Claude Opus ([specs/001-crawl-smoke-result.json](specs/001-crawl-smoke-result.json)) that saved two procedures and explored a discovered child topic.
+
+## Specifications
+
+Each change is specified in [specs/](specs/) using the fixed CDD structure. What was actually delivered is in [CHANGELOG.md](CHANGELOG.md), and the tests are the proof.
+
+| Spec | Title | Status |
+|---|---|---|
+| [001](specs/001-recursive-knowledge-crawler.md) | Recursive knowledge crawler | Delivered (Archimedev v0.12.0–v0.12.8, 2026-11-26/28) |
+| [002](specs/002-standalone-cke-repository.md) | Standalone CKE repository | Delivered (v0.13.0, 2026-12-10); manual gate pending |
 
 ## Requirements
 
