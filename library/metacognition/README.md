@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 11 procedures
+[← Library](../README.md) · 14 procedures
 
 ## General
 
@@ -31,6 +31,14 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Change one detail and use the idea](ddc5d392-change-one-detail-and-use-the-idea.md) | Test if you can use an idea on a new situation. | candidate |
+
+## Keeping track of plans and promises
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Ask for a timed message](0395c97b-ask-for-a-timed-message.md) | Use a person's message as a reminder for a spoken promise you may forget. | candidate |
+| [Link the promise to a daily action](a890fb0f-link-the-promise-to-a-daily-action.md) | Catch a spoken promise by joining its reminder to something you already do each day. | candidate |
+| [Set an alarm before the due time](e01589c0-set-an-alarm-before-the-due-time.md) | Catch a spoken promise by setting an alarm early enough to act before the promise is due. | candidate |
 
 ## Memory reliability checks
 

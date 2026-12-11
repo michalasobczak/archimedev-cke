@@ -2,13 +2,14 @@
 
 # Heuristics
 
-[← Library](../README.md) · 12 procedures
+[← Library](../README.md) · 13 procedures
 
 ## General
 
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Check if the crowd knows or just copies](051523af-check-if-the-crowd-knows-or-just-copies.md) | Decide if 'follow the crowd' is a good guide in this place. | candidate |
+| [Check results before and after an extreme](78e2154f-check-results-before-and-after-an-extreme.md) | Decide if a special result marks a real change. | candidate |
 | [Check why you recognise the name](a8b4f8ae-check-why-you-recognise-the-name.md) | Decide if 'pick the one you know' points to good quality here, or only to fame. | candidate |
 | [Compare an extreme with the usual level](b14bdf07-compare-an-extreme-with-the-usual-level.md) | Spot when a very good or bad result is mostly chance. | candidate |
 | [Compare where the rule worked with where you are](d74b1819-compare-where-the-rule-worked-with-where-you-are.md) | Find out if a rule of thumb from one place still works in a new place. | candidate |

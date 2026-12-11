@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 11 procedures
+[← Library](../README.md) · 14 procedures
 
 ## General
 
@@ -20,6 +20,14 @@
 | [Imagine 100 or 1000 cases](3d55723d-imagine-100-or-1000-cases.md) | Combine a usual rate with a test or a sign without confusing the percentages. | candidate |
 | [Start from how often it usually happens](a843a8fb-start-from-how-often-it-usually-happens.md) | Set your first level of belief from how often this kind of thing happens, before the details of the case pull you up or down. | candidate |
 | [Try more than one comparison group](ecf2870b-try-more-than-one-comparison-group.md) | Avoid a wrong starting belief caused by picking only one group of similar cases. | candidate |
+
+## Matching how sure you are to the evidence › Sizing one fact's push
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Cut the step for a vague report](0936f50f-cut-the-step-for-a-vague-report.md) | Make a smaller move when a report is unclear or missing details, so a fuzzy fact does not act like a solid one. | candidate |
+| [Cut the step for a weak source](d3de1e84-cut-the-step-for-a-weak-source.md) | Make a smaller move in how sure you are when a new fact comes from a source that often gets things wrong or cannot know the fact. | candidate |
+| [Set the step by the surprise gap](ffd54c3d-set-the-step-by-the-surprise-gap.md) | Choose how far one new fact moves how sure you are, by comparing how well the fact fits your old view and another view. | candidate |
 
 ## Matching how sure you are to the evidence › Updating a belief over many facts
 
