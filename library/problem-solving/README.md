@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 20 procedures
+[← Library](../README.md) · 21 procedures
 
 ## General
 
@@ -58,3 +58,9 @@
 |---|---|---|
 | [Run one tiny full job](3387ebef-run-one-tiny-full-job.md) | Find hidden steps and test a target by doing a very small complete version before the real work. | candidate |
 | [Scale a small trial to the whole job](effd0965-scale-a-small-trial-to-the-whole-job.md) | Check if a target is possible by doing one small repeat and scaling the result to the full job. | candidate |
+
+## Testing a target before work › When to stop a tiny test
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Stop after two fixes fail](2c3ae1f9-stop-after-two-fixes-fail.md) | Run one small test after each fix. Stop when two fixes leave the same fault. | candidate |

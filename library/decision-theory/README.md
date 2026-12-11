@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 19 procedures
+[← Library](../README.md) · 22 procedures
 
 ## General
 
@@ -39,6 +39,14 @@
 |---|---|---|
 | [Compare exit with staying](a3bf4203-compare-exit-with-staying.md) | Choose leave now or stay to the end by comparing cost over the same months. | candidate |
 | [Price the early exit](b94e2443-price-the-early-exit.md) | Find the full money cost of leaving a deal early. | candidate |
+
+## Fast choice guardrails
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Cap the first spend](bc31679b-cap-the-first-spend.md) | Set a top limit on a quick buy so a bad result will not hurt you. | candidate |
+| [Set a return check date](6ce42966-set-a-return-check-date.md) | Pick a day to test a quick buy and decide to keep or send it back before the return time ends. | candidate |
+| [Test without losing the return](6c1dd07f-test-without-losing-the-return.md) | Try a quick buy and still keep the right to send it back. | candidate |
 
 ## Reviewing and correcting decisions
 

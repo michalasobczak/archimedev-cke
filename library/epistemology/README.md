@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 19 procedures
+[← Library](../README.md) · 22 procedures
 
 ## General
 
@@ -43,6 +43,14 @@
 |---|---|---|
 | [Let your check beat a report](65e04ee8-let-your-check-beat-a-report.md) | Set the move when your own look and a report disagree. | candidate |
 | [Size the step by your check](a92e3936-size-the-step-by-your-check.md) | Set how far to move how sure you are after your own look. | candidate |
+
+## Matching how sure you are to the evidence › Tool readings
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check setup before you trust a reading](a4375a0b-check-setup-before-you-trust-a-reading.md) | See if a device was used as it needs, then fix it or discount the number. | candidate |
+| [Put a range around a rough reading](5e12ca60-put-a-range-around-a-rough-reading.md) | Turn a device number into a low and high value, then act only if both point the same way. | candidate |
+| [Test a device at a known point](10e5e212-test-a-device-at-a-known-point.md) | Find a device's error with a known thing, then correct its reading. | candidate |
 
 ## Matching how sure you are to the evidence › Updating a belief over many facts
 

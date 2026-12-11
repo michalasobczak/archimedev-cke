@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 20 procedures
+[← Library](../README.md) · 22 procedures
 
 ## General
 
@@ -58,3 +58,10 @@
 | [Check count drivers first](a7fd886d-check-count-drivers-first.md) | Check that two places are alike in what moves a count. | candidate |
 | [Check same days in both places](65395e6b-check-same-days-in-both-places.md) | Make sure both places are measured over the same time and events. | candidate |
 | [Check the old gap is steady](49989ae7-check-the-old-gap-is-steady.md) | See if the usual gap between two places is steady enough to judge a change. | candidate |
+
+## Telling real change from normal ups and downs › Picking a second signal
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check the second move beats its usual range](3c135d2b-check-the-second-move-beats-its-usual-range.md) | Pick a second count whose expected move is bigger than its normal ups and downs. | candidate |
+| [Trace a second count to its own record](7a578774-trace-a-second-count-to-its-own-record.md) | Pick a second count that is not copied from the first. | candidate |
