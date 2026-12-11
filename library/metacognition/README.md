@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 10 procedures
+[← Library](../README.md) · 11 procedures
 
 ## General
 
@@ -25,6 +25,12 @@
 |---|---|---|
 | [Load it in small steps](9b1948ee-load-it-in-small-steps.md) | Find weak points by testing the thing with real use, starting small and safe. | candidate |
 | [Tick off each part against the plan](976d44aa-tick-off-each-part-against-the-plan.md) | Find missed or wrong parts by checking the real thing piece by piece, not by a quick look. | candidate |
+
+## Checking your grasp of an idea
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Change one detail and use the idea](ddc5d392-change-one-detail-and-use-the-idea.md) | Test if you can use an idea on a new situation. | candidate |
 
 ## Memory reliability checks
 

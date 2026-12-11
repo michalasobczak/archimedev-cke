@@ -2,16 +2,18 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 10 procedures
+[← Library](../README.md) · 12 procedures
 
 ## General
 
 | Procedure | Purpose | Status |
 |---|---|---|
+| [Ask a person without the label](afe4d077-ask-a-person-without-the-label.md) | Compare your view with someone who did not hear the label. | candidate |
 | [Explain it step by step](8fbc8c22-explain-it-step-by-step.md) | Find out if you really understand how something works, or if it only feels familiar. | candidate |
 | [Listen for plan words in the memory](4af16d9f-listen-for-plan-words-in-the-memory.md) | Tell a memory of deciding from a memory of finishing. | candidate |
 | [Predict before you look](e291ce7e-predict-before-you-look.md) | Test your understanding by guessing what will happen after a change, then checking. | candidate |
 | [Rate, explain, rate again](5f57ac0c-rate-explain-rate-again.md) | Catch when your confidence is higher than your real knowledge. | candidate |
+| [Try the opposite label](e62433ba-try-the-opposite-label.md) | See if your view follows a label instead of the thing. | candidate |
 
 ## Attention and perception limits
 

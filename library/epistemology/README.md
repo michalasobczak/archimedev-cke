@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 10 procedures
+[← Library](../README.md) · 11 procedures
 
 ## General
 
@@ -20,6 +20,12 @@
 | [Imagine 100 or 1000 cases](3d55723d-imagine-100-or-1000-cases.md) | Combine a usual rate with a test or a sign without confusing the percentages. | candidate |
 | [Start from how often it usually happens](a843a8fb-start-from-how-often-it-usually-happens.md) | Set your first level of belief from how often this kind of thing happens, before the details of the case pull you up or down. | candidate |
 | [Try more than one comparison group](ecf2870b-try-more-than-one-comparison-group.md) | Avoid a wrong starting belief caused by picking only one group of similar cases. | candidate |
+
+## Matching how sure you are to the evidence › Updating a belief over many facts
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check for one shared cause](80064c91-check-for-one-shared-cause.md) | Spot two facts made by one event. | candidate |
 
 ## Testing a belief against evidence
 
