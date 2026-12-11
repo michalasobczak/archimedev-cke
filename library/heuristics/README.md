@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 18 procedures
+[← Library](../README.md) · 19 procedures
 
 ## General
 
@@ -16,6 +16,12 @@
 | [Divide cases by chances to see them](7a8a7be8-divide-cases-by-chances-to-see-them.md) | Compare seen cases with the number of chances to see them. | candidate |
 | [Forecast the next result near the usual level](88f45af5-forecast-the-next-result-near-the-usual-level.md) | Avoid expecting a special result to repeat. | candidate |
 | [Remove repeats before you count examples](844c7f6d-remove-repeats-before-you-count-examples.md) | Stop repeated tellings of one event from feeling like many events. | candidate |
+
+## Checking place fit
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [List cases each place leaves out](90e08a65-list-cases-each-place-leaves-out.md) | Find if one place looks better by leaving out hard cases. | candidate |
 
 ## Checking what strong memories hide
 

@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 17 procedures
+[← Library](../README.md) · 19 procedures
 
 ## General
 
@@ -32,6 +32,13 @@
 |---|---|---|
 | [Hand over part of the plan](6b775fde-hand-over-part-of-the-plan.md) | Use other people to make a third path. | candidate |
 | [Pause the plan with a restart date](ba0ad300-pause-the-plan-with-a-restart-date.md) | Make a timed rest a real choice. | candidate |
+
+## Exit terms in deals
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Compare exit with staying](a3bf4203-compare-exit-with-staying.md) | Choose leave now or stay to the end by comparing cost over the same months. | candidate |
+| [Price the early exit](b94e2443-price-the-early-exit.md) | Find the full money cost of leaving a deal early. | candidate |
 
 ## Reviewing and correcting decisions
 

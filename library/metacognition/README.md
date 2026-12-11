@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 17 procedures
+[← Library](../README.md) · 19 procedures
 
 ## General
 
@@ -55,3 +55,10 @@
 | [Find a today-only detail](6aea3fbd-find-a-today-only-detail.md) | Tell if a memory of a routine action comes from today or from another day. | candidate |
 | [Mark a routine action as you do it](bdc89af2-mark-a-routine-action-as-you-do-it.md) | Make future memories of routine actions easy to tell apart from other days. | candidate |
 | [Replay the morning in order](1a670a74-replay-the-morning-in-order.md) | Check if a routine action really happened today, or was only planned. | candidate |
+
+## Memory reliability checks › Comparing memory with another person
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Ask a third person when views differ](855a7a4e-ask-a-third-person-when-views-differ.md) | Find out which memory is right by asking a third person who saw it. | candidate |
+| [Ask first, then compare](5e058b16-ask-first-then-compare.md) | Test your memory by asking another person before you tell your side. | candidate |
