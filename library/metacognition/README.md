@@ -2,7 +2,14 @@
 
 # Metacognition
 
-[← Library](../README.md) · 8 procedures
+[← Library](../README.md) · 10 procedures
+
+## General
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Act out the first step](a1821fa2-act-out-the-first-step.md) | Find the first step you cannot do with the things you have. | candidate |
+| [Mark what you cannot picture](13234da6-mark-what-you-cannot-picture.md) | Find unclear lines by trying to picture each action. | candidate |
 
 ## Checking numbers and tables you made
 

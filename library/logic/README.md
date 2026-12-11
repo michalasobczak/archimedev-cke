@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 9 procedures
+[← Library](../README.md) · 11 procedures
 
 ## General
 
@@ -10,7 +10,9 @@
 |---|---|---|
 | [Find the hidden bridge](0938a69b-find-the-hidden-bridge.md) | Find the unstated belief that links the reasons to the conclusion, so you can test it. | candidate |
 | [Flip the assumption test](7f8aaee3-flip-the-assumption-test.md) | Decide whether a possible hidden belief is really needed by the argument. | candidate |
+| [Make a vague claim easy to test](76fd9341-make-a-vague-claim-easy-to-test.md) | Turn a fuzzy claim into a clear test with a pass mark you set before you look. | candidate |
 | [Match the size of the claim](25c7b3b3-match-the-size-of-the-claim.md) | Check whether the conclusion claims more than the reasons can carry. | candidate |
+| [Test the hardest case first](9a990f2b-test-the-hardest-case-first.md) | Pick the case most likely to break a claim and test it before the easy cases. | candidate |
 
 ## Reasoning with if-then and all-some rules
 

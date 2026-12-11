@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 9 procedures
+[← Library](../README.md) · 10 procedures
 
 ## General
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | [Check if the source could know](d8775977-check-if-the-source-could-know.md) | Decide whose claim to trust by asking how each person could have learned the fact, not by how sure or nice they seem. | candidate |
 | [Check what the source gains](b1bfab91-check-what-the-source-gains.md) | Notice when a source gains or loses from what you believe, and raise your level of checking when they do. | candidate |
+| [Keep one fact from flipping a strong belief](18b43a26-keep-one-fact-from-flipping-a-strong-belief.md) | Stop one fact from erasing a belief you had good reason to hold. | candidate |
 | [Trace a claim to its first source](426a8faf-trace-a-claim-to-its-first-source.md) | Find out if a passed-on claim really comes from someone who saw it, and spot details that changed along the way. | candidate |
 
 ## Matching how sure you are to the evidence

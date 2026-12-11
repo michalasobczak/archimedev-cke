@@ -2,13 +2,14 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 9 procedures
+[← Library](../README.md) · 10 procedures
 
 ## General
 
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Ask if new facts could change your choice](f867f2b2-ask-if-new-facts-could-change-your-choice.md) | Stop gathering information when more facts would not change what you do. | candidate |
+| [Check if one bad result can ruin you](0c8a2bfe-check-if-one-bad-result-can-ruin-you.md) | Stop a low average cost from hiding a loss you cannot survive. | candidate |
 | [Look first, then leap](d16954b7-look-first-then-leap.md) | Choose well when options come one at a time and you must say yes or no at once, with no way back. | candidate |
 | [Set a stop rule before you search](19e0f3e3-set-a-stop-rule-before-you-search.md) | Decide in advance when an option is good enough and when to stop looking, so you neither search forever nor choose too fast. | candidate |
 
