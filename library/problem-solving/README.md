@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 16 procedures
+[← Library](../README.md) · 18 procedures
 
 ## General
 
@@ -44,3 +44,10 @@
 | [Use a stated limit as the pass mark](d6afb708-use-a-stated-limit-as-the-pass-mark.md) | Set a pass mark from a rule or expert number. A pass mark is the lowest result that counts as done. | candidate |
 | [Use a stated rate to set the bar](5307b114-use-a-stated-rate-to-set-the-bar.md) | Turn a stated rate into a pass mark. A rate is a number per unit, like steps per minute. A pass mark is the lowest result that counts as done. | candidate |
 | [Use the strict end of a stated range](40e2d39a-use-the-strict-end-of-a-stated-range.md) | Set a pass mark when a rule gives a range, not one number. A range is a low number and a high number. | candidate |
+
+## Testing a target before work
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Run one tiny full job](3387ebef-run-one-tiny-full-job.md) | Find hidden steps and test a target by doing a very small complete version before the real work. | candidate |
+| [Scale a small trial to the whole job](effd0965-scale-a-small-trial-to-the-whole-job.md) | Check if a target is possible by doing one small repeat and scaling the result to the full job. | candidate |
