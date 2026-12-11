@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 19 procedures
+[← Library](../README.md) · 22 procedures
 
 ## General
 
@@ -33,6 +33,14 @@
 |---|---|---|
 | [Load it in small steps](9b1948ee-load-it-in-small-steps.md) | Find weak points by testing the thing with real use, starting small and safe. | candidate |
 | [Tick off each part against the plan](976d44aa-tick-off-each-part-against-the-plan.md) | Find missed or wrong parts by checking the real thing piece by piece, not by a quick look. | candidate |
+
+## Checking things you built or set up › Checking a build against its plan
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Add used and leftover parts](ad2e1018-add-used-and-leftover-parts.md) | Use simple sums to find a missing or extra part. | candidate |
+| [Compare the two sides](1a26b6ac-compare-the-two-sides.md) | Find a missing or turned part by checking that matching sides look the same. | candidate |
+| [Match a leftover part to an empty place](569c4862-match-a-leftover-part-to-an-empty-place.md) | Decide if a leftover part was skipped or is an extra. | candidate |
 
 ## Checking your grasp of an idea
 
