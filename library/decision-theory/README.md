@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 22 procedures
+[← Library](../README.md) · 24 procedures
 
 ## General
 
@@ -55,3 +55,10 @@
 | [Check what you could have found out](8dc19261-check-what-you-could-have-found-out.md) | Find out if a bad result came from facts you could easily have learned before you chose. | candidate |
 | [Judge the choice by what you knew then](ad1ae7e2-judge-the-choice-by-what-you-knew-then.md) | Decide if a past choice was good or bad without letting the result decide for you. | candidate |
 | [Replay the choice ten times](e2046253-replay-the-choice-ten-times.md) | Judge a past choice by how it would do if you made it many times, not by one result. | candidate |
+
+## Slow checks for one-way choices
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check if a locked part is really locked](24d0a1ad-check-if-a-locked-part-is-really-locked.md) | Find parts you can change, so you do not slow the whole choice. | candidate |
+| [Do changeable parts before locked parts](5007a152-do-changeable-parts-before-locked-parts.md) | Learn from safe steps first. Make the locked step last. | candidate |
