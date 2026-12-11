@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 15 procedures
+[← Library](../README.md) · 18 procedures
 
 ## General
 
@@ -43,3 +43,11 @@
 |---|---|---|
 | [Check a jump with a flat control count](d204ddab-check-a-jump-with-a-flat-control-count.md) | Spot a shared cause behind a jump. | candidate |
 | [Check a jump with a second count](6d81d4dd-check-a-jump-with-a-second-count.md) | Test if a one-count jump is more than chance. | candidate |
+
+## Telling real change from normal ups and downs › Comparing change across places
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check count drivers first](a7fd886d-check-count-drivers-first.md) | Check that two places are alike in what moves a count. | candidate |
+| [Check same days in both places](65395e6b-check-same-days-in-both-places.md) | Make sure both places are measured over the same time and events. | candidate |
+| [Check the old gap is steady](49989ae7-check-the-old-gap-is-steady.md) | See if the usual gap between two places is steady enough to judge a change. | candidate |

@@ -2,18 +2,21 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 14 procedures
+[← Library](../README.md) · 17 procedures
 
 ## General
 
 | Procedure | Purpose | Status |
 |---|---|---|
+| [Add an exit before a one-way choice](1a02dd5f-add-an-exit-before-a-one-way-choice.md) | Make a one-way choice safer by adding a way out. | candidate |
 | [Ask if new facts could change your choice](f867f2b2-ask-if-new-facts-could-change-your-choice.md) | Stop gathering information when more facts would not change what you do. | candidate |
 | [Ask the fresh-start question](06e2dad9-ask-the-fresh-start-question.md) | Decide to continue by asking if you would start today. | candidate |
 | [Check if one bad result can ruin you](0c8a2bfe-check-if-one-bad-result-can-ruin-you.md) | Stop a low average cost from hiding a loss you cannot survive. | candidate |
 | [Check if your reason looks back](40be0f90-check-if-your-reason-looks-back.md) | Find and drop a past-cost reason, then decide by future facts. | candidate |
 | [Look first, then leap](d16954b7-look-first-then-leap.md) | Choose well when options come one at a time and you must say yes or no at once, with no way back. | candidate |
 | [Set a stop rule before you search](19e0f3e3-set-a-stop-rule-before-you-search.md) | Decide in advance when an option is good enough and when to stop looking, so you neither search forever nor choose too fast. | candidate |
+| [Sort choices by cost to undo](610c5589-sort-choices-by-cost-to-undo.md) | Choose fast when undo is easy. Choose slow when it is not. | candidate |
+| [Weigh undo cost with wrong cost](734496bc-weigh-undo-cost-with-wrong-cost.md) | Set how much time a choice needs by two costs. | candidate |
 
 ## Comparing options with many features
 

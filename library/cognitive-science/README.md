@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 15 procedures
+[← Library](../README.md) · 16 procedures
 
 ## General
 
@@ -38,3 +38,9 @@
 | [Check the surprise is real](18d476ae-check-the-surprise-is-real.md) | Avoid changing a good belief because of a wrong measure or a one-time cause. | candidate |
 | [Find the broken link](babb6478-find-the-broken-link.md) | After a surprise, find the one wrong belief and fix only that belief. | candidate |
 | [Test the new belief on old facts](1e1cdf3d-test-the-new-belief-on-old-facts.md) | Make sure your fixed belief explains more than the one surprise. | candidate |
+
+## Reset by a break or new place
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Hold the judgment until morning](32e617ea-hold-the-judgment-until-morning.md) | Check if a strong judgment is a passing mood by scoring it again after sleep. | candidate |
