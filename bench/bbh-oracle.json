@@ -1,0 +1,10 @@
+{
+  "_note": "Hand-picked CKE procedures per BIG-Bench Hard task (variant B, oracle selection). Values are id prefixes after 'cr-'.",
+  "causal_judgement": ["b36ae6b5", "0f3730f7"],
+  "date_understanding": ["5c4535d5", "1faf3294"],
+  "formal_fallacies": ["0377ef69", "bf1ef0b6"],
+  "logical_deduction_five_objects": ["3917858e", "40714645"],
+  "navigate": ["811d2cda", "ad2e1018"],
+  "tracking_shuffled_objects_three_objects": ["811d2cda", "d19c41e0"],
+  "web_of_lies": ["811d2cda", "976d44aa"]
+}

@@ -39,3 +39,4 @@ Each change is specified in [specs/](specs/) using the fixed CDD structure. What
 | [001](specs/001-recursive-knowledge-crawler.md) | Recursive knowledge crawler | Delivered (Archimedev v0.12.0–v0.12.8, 2026-11-26/28) |
 | [002](specs/002-standalone-cke-repository.md) | Standalone CKE repository | Delivered (v0.13.0, 2026-12-10); manual gate pending |
 | [003](specs/003-markdown-library-mirror.md) | Markdown library mirror | Delivered (2026-12-11); manual gate pending |
+| [004](specs/004-paired-reasoning-benchmark.md) | Paired reasoning benchmark (4B model with and without CKE) | In progress (2026-12-11) |
