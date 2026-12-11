@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 7 procedures
+[← Library](../README.md) · 10 procedures
 
 ## General
 
@@ -11,6 +11,14 @@
 | [Check if the crowd knows or just copies](051523af-check-if-the-crowd-knows-or-just-copies.md) | Decide if 'follow the crowd' is a good guide in this place. | candidate |
 | [Check why you recognise the name](a8b4f8ae-check-why-you-recognise-the-name.md) | Decide if 'pick the one you know' points to good quality here, or only to fame. | candidate |
 | [Compare where the rule worked with where you are](d74b1819-compare-where-the-rule-worked-with-where-you-are.md) | Find out if a rule of thumb from one place still works in a new place. | candidate |
+| [Divide cases by chances to see them](7a8a7be8-divide-cases-by-chances-to-see-them.md) | Compare seen cases with the number of chances to see them. | candidate |
+| [Remove repeats before you count examples](844c7f6d-remove-repeats-before-you-count-examples.md) | Stop repeated tellings of one event from feeling like many events. | candidate |
+
+## Checking what strong memories hide
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check a fixed period for quiet cases](c35b3b6f-check-a-fixed-period-for-quiet-cases.md) | Make quiet cases visible by checking on a set schedule. | candidate |
 
 ## Quick rough estimates
 

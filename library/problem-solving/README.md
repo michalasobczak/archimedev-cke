@@ -2,14 +2,17 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 10 procedures
+[← Library](../README.md) · 13 procedures
 
 ## General
 
 | Procedure | Purpose | Status |
 |---|---|---|
+| [Ask what the result must let someone do](5efa126b-ask-what-the-result-must-let-someone-do.md) | Turn a vague complaint into a clear result you can check. | candidate |
+| [Copy a target from a good past case](ee823562-copy-a-target-from-a-good-past-case.md) | Turn 'worse' into a clear level by comparing with a good case. | candidate |
 | [Split a group in half to find the bad item](2bf59e5b-split-a-group-in-half-to-find-the-bad-item.md) | Find which item in a mixed group causes a problem, when items are not in a line. | candidate |
 | [Test the middle of a chain](4cd6ba36-test-the-middle-of-a-chain.md) | Find the broken part in a line of connected parts with few tests. | candidate |
+| [Write the test before you fix](5f3200ef-write-the-test-before-you-fix.md) | Check that a target can be judged before you try a fix. | candidate |
 
 ## Breaking a big problem into smaller ones
 
