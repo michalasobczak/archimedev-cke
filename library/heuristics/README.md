@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 22 procedures
+[← Library](../README.md) · 25 procedures
 
 ## General
 
@@ -23,6 +23,14 @@
 |---|---|---|
 | [Compare case type shares](6d4b142e-compare-case-type-shares.md) | Check if both places count the same kinds of cases. | candidate |
 | [List cases each place leaves out](90e08a65-list-cases-each-place-leaves-out.md) | Find if one place looks better by leaving out hard cases. | candidate |
+
+## Checking place fit › Checking case types
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Count cases at each door](4b6250a6-count-cases-at-each-door.md) | Find cases that never reach the record. | candidate |
+| [Follow one case to the count](eb483138-follow-one-case-to-the-count.md) | Find where cases drop out before the rate count. | candidate |
+| [Match two separate lists](375f65d2-match-two-separate-lists.md) | Surface cases one list has but the main record lacks. | candidate |
 
 ## Checking what strong memories hide
 

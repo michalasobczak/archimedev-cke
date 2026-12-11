@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 22 procedures
+[← Library](../README.md) · 24 procedures
 
 ## General
 
@@ -70,3 +70,10 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Stop after two fixes fail](2c3ae1f9-stop-after-two-fixes-fail.md) | Run one small test after each fix. Stop when two fixes leave the same fault. | candidate |
+
+## Testing a target before work › When to stop a tiny test › Stop rules for a fixed date
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Pick the result with fewest serious faults](327e3830-pick-the-result-with-fewest-serious-faults.md) | Choose the best partial result under a deadline. Count serious faults first, then small faults. | candidate |
+| [Stop at the last safe hour](efaffcff-stop-at-the-last-safe-hour.md) | Find the latest time to stop tests and still send work by a fixed deadline. | candidate |
