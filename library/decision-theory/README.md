@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 12 procedures
+[← Library](../README.md) · 14 procedures
 
 ## General
 
@@ -22,6 +22,13 @@
 | [Find the point where the choice flips](eba82ce5-find-the-point-where-the-choice-flips.md) | Avoid guessing an exact value by finding the value at which both options are equal, then asking only if your value is above or below it. | candidate |
 | [Put a price on the difference](e0098076-put-a-price-on-the-difference.md) | Settle a trade-off between two features by turning one of them into the unit of the other. | candidate |
 | [Swap features until one option wins](7048ca73-swap-features-until-one-option-wins.md) | Remove features one by one by trading them into one main feature, until one option is clearly better. | candidate |
+
+## Deciding to keep going or stop
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Hand over part of the plan](6b775fde-hand-over-part-of-the-plan.md) | Use other people to make a third path. | candidate |
+| [Pause the plan with a restart date](ba0ad300-pause-the-plan-with-a-restart-date.md) | Make a timed rest a real choice. | candidate |
 
 ## Reviewing and correcting decisions
 

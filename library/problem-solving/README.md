@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 13 procedures
+[← Library](../README.md) · 16 procedures
 
 ## General
 
@@ -36,3 +36,11 @@
 | [Choose which rule to drop](fa60dc4b-choose-which-rule-to-drop.md) | Pick the rule that makes the problem much easier when you remove it and is still easy to fix afterward. | candidate |
 | [Drop one rule, solve, then repair](3917858e-drop-one-rule-solve-then-repair.md) | Get a first answer to a hard problem by setting one rule aside, then change that answer until it follows every rule. | candidate |
 | [Fix breaks by counting them](40714645-fix-breaks-by-counting-them.md) | Repair an almost-right answer step by step. Count the broken rules after each small change, and keep only the changes that lower the count. | candidate |
+
+## Setting a measurable pass mark
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Use a stated limit as the pass mark](d6afb708-use-a-stated-limit-as-the-pass-mark.md) | Set a pass mark from a rule or expert number. A pass mark is the lowest result that counts as done. | candidate |
+| [Use a stated rate to set the bar](5307b114-use-a-stated-rate-to-set-the-bar.md) | Turn a stated rate into a pass mark. A rate is a number per unit, like steps per minute. A pass mark is the lowest result that counts as done. | candidate |
+| [Use the strict end of a stated range](40e2d39a-use-the-strict-end-of-a-stated-range.md) | Set a pass mark when a rule gives a range, not one number. A range is a low number and a high number. | candidate |

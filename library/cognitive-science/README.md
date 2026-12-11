@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 12 procedures
+[← Library](../README.md) · 13 procedures
 
 ## General
 
@@ -22,6 +22,12 @@
 | [Check key facts one by one](1faf3294-check-key-facts-one-by-one.md) | Find wrong dates, numbers and names that look right because you expect them. | candidate |
 | [Make it look new](334699e5-make-it-look-new.md) | Catch mistakes your mind hides because the text looks familiar. | candidate |
 | [Point and read aloud](f3bf74a5-point-and-read-aloud.md) | Stop your eyes from jumping over missing or doubled words. | candidate |
+
+## First look versus later look
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Write the detail before and after](c7a449ba-write-the-detail-before-and-after.md) | Check if a description changed one thing you saw by writing that detail two times. | candidate |
 
 ## Mental models of how things work
 

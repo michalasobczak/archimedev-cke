@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 13 procedures
+[← Library](../README.md) · 15 procedures
 
 ## General
 
@@ -36,3 +36,10 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Lower the bar after a set number of misses](b4b0acea-lower-the-bar-after-a-set-number-of-misses.md) | Keep a search moving when nothing meets your bar, without giving up the things you truly need. | candidate |
+
+## Telling real change from normal ups and downs
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check a jump with a flat control count](d204ddab-check-a-jump-with-a-flat-control-count.md) | Spot a shared cause behind a jump. | candidate |
+| [Check a jump with a second count](6d81d4dd-check-a-jump-with-a-second-count.md) | Test if a one-count jump is more than chance. | candidate |
