@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 22 procedures
+[← Library](../README.md) · 24 procedures
 
 ## General
 
@@ -36,6 +36,13 @@
 | [Cut the step for a vague report](0936f50f-cut-the-step-for-a-vague-report.md) | Make a smaller move when a report is unclear or missing details, so a fuzzy fact does not act like a solid one. | candidate |
 | [Cut the step for a weak source](d3de1e84-cut-the-step-for-a-weak-source.md) | Make a smaller move in how sure you are when a new fact comes from a source that often gets things wrong or cannot know the fact. | candidate |
 | [Set the step by the surprise gap](ffd54c3d-set-the-step-by-the-surprise-gap.md) | Choose how far one new fact moves how sure you are, by comparing how well the fact fits your old view and another view. | candidate |
+
+## Matching how sure you are to the evidence › Sizing one fact's push › Balancing surprise and source strength
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Cut the source step for a gain](16cfb679-cut-the-source-step-for-a-gain.md) | Make a smaller move when a weak source gains something if you believe a surprising claim. Name the gain, then cut the source step. | candidate |
+| [Move only on the part the source can see](016a66f1-move-only-on-the-part-the-source-can-see.md) | Keep a big surprising claim from moving you when a weak source could know only a small part. Split the claim and move only on the seen part. | candidate |
 
 ## Matching how sure you are to the evidence › Sizing one fact's push › Sizing a move after a direct check
 

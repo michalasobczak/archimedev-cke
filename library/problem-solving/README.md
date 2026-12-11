@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 21 procedures
+[← Library](../README.md) · 22 procedures
 
 ## General
 
@@ -51,6 +51,12 @@
 |---|---|---|
 | [Cap a loose rule with the user need](63c78fb7-cap-a-loose-rule-with-the-user-need.md) | Set a pass mark (lowest done result) when a rule or past case is looser than the user's real need. | candidate |
 | [Check a mixed pass mark on a past case](ad8db511-check-a-mixed-pass-mark-on-a-past-case.md) | Stop a past case from loosening a pass mark made from a rule and a user need. | candidate |
+
+## Setting a measurable pass mark › Trial pass marks from mixed numbers
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Middle trial mark](b9e4a076-middle-trial-mark.md) | Set a first trial mark from two different numbers. | candidate |
 
 ## Testing a target before work
 
