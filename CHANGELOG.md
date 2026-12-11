@@ -2,6 +2,13 @@
 
 What was actually delivered, by date. Intent and scope live in [specs/](specs/).
 
+## 2026-12-11 — Markdown library mirror (spec 003)
+
+- Every active procedure is written to `library/<domain>/<id8>-<slug>.md`, with a README index per domain (grouped by topic) and for the whole library. Output is deterministic; stale files are removed.
+- The server re-exports within 30 s of a library change. `data/config.json` → `library.git_interval_s` commits only `library/` at most once per interval, and `library.push` pushes it.
+- New command `python3 -m cke export-md` rebuilds the mirror from SQLite.
+- Tests: 133 pass, including commit and push against a temporary repository.
+
 ## 2026-12-10 — Standalone repository (v0.13.0, spec 002)
 
 - Extracted the CKE extractor/distiller from Archimedev into the `cke` package, started with `python3 -m cke serve`. No third-party dependencies.
