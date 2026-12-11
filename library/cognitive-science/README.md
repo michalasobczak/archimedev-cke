@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 19 procedures
+[← Library](../README.md) · 22 procedures
 
 ## General
 
@@ -47,3 +47,11 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Hold the judgment until morning](32e617ea-hold-the-judgment-until-morning.md) | Check if a strong judgment is a passing mood by scoring it again after sleep. | candidate |
+
+## Source tags when learning
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Label the document and maker](ab4b2c35-label-the-document-and-maker.md) | Label a written fact by document, maker and date. | candidate |
+| [Name the group and speaker](7c980bba-name-the-group-and-speaker.md) | Label a group claim with its speaker. | candidate |
+| [Write the closest teller](047e3106-write-the-closest-teller.md) | Pick the person to name as source. | candidate |

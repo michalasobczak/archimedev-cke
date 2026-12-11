@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 18 procedures
+[← Library](../README.md) · 20 procedures
 
 ## General
 
@@ -44,6 +44,13 @@
 | [Use a stated limit as the pass mark](d6afb708-use-a-stated-limit-as-the-pass-mark.md) | Set a pass mark from a rule or expert number. A pass mark is the lowest result that counts as done. | candidate |
 | [Use a stated rate to set the bar](5307b114-use-a-stated-rate-to-set-the-bar.md) | Turn a stated rate into a pass mark. A rate is a number per unit, like steps per minute. A pass mark is the lowest result that counts as done. | candidate |
 | [Use the strict end of a stated range](40e2d39a-use-the-strict-end-of-a-stated-range.md) | Set a pass mark when a rule gives a range, not one number. A range is a low number and a high number. | candidate |
+
+## Setting a measurable pass mark › Pass marks from mixed sources
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Cap a loose rule with the user need](63c78fb7-cap-a-loose-rule-with-the-user-need.md) | Set a pass mark (lowest done result) when a rule or past case is looser than the user's real need. | candidate |
+| [Check a mixed pass mark on a past case](ad8db511-check-a-mixed-pass-mark-on-a-past-case.md) | Stop a past case from loosening a pass mark made from a rule and a user need. | candidate |
 
 ## Testing a target before work
 

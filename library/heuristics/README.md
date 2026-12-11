@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 19 procedures
+[← Library](../README.md) · 20 procedures
 
 ## General
 
@@ -21,6 +21,7 @@
 
 | Procedure | Purpose | Status |
 |---|---|---|
+| [Compare case type shares](6d4b142e-compare-case-type-shares.md) | Check if both places count the same kinds of cases. | candidate |
 | [List cases each place leaves out](90e08a65-list-cases-each-place-leaves-out.md) | Find if one place looks better by leaving out hard cases. | candidate |
 
 ## Checking what strong memories hide

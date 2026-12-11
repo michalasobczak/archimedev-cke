@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 16 procedures
+[← Library](../README.md) · 19 procedures
 
 ## General
 
@@ -12,6 +12,14 @@
 | [Check what the source gains](b1bfab91-check-what-the-source-gains.md) | Notice when a source gains or loses from what you believe, and raise your level of checking when they do. | candidate |
 | [Keep one fact from flipping a strong belief](18b43a26-keep-one-fact-from-flipping-a-strong-belief.md) | Stop one fact from erasing a belief you had good reason to hold. | candidate |
 | [Trace a claim to its first source](426a8faf-trace-a-claim-to-its-first-source.md) | Find out if a passed-on claim really comes from someone who saw it, and spot details that changed along the way. | candidate |
+
+## First record search
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Find the oldest dated copy](ce5504cf-find-the-oldest-dated-copy.md) | Put repeated copies in time order and point to the first one you can date. | candidate |
+| [Mark word changes between copies](c163aa36-mark-word-changes-between-copies.md) | See what later copies added or dropped, so the first wording is clear. | candidate |
+| [Name the first writer, not the sharer](8b06d5bc-name-the-first-writer-not-the-sharer.md) | Find who first put a claim in writing and keep that person apart from people who only passed it on. | candidate |
 
 ## Matching how sure you are to the evidence
 

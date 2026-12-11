@@ -2,14 +2,14 @@
 
 # Procedure library
 
-129 procedures in 7 domains.
+138 procedures in 7 domains.
 
 | Domain | Procedures |
 |---|---|
-| [Cognitive Science](cognitive-science/README.md) | 19 |
+| [Cognitive Science](cognitive-science/README.md) | 22 |
 | [Decision Theory](decision-theory/README.md) | 19 |
-| [Epistemology](epistemology/README.md) | 16 |
+| [Epistemology](epistemology/README.md) | 19 |
 | [Formal and Informal Logic](logic/README.md) | 19 |
-| [Heuristics](heuristics/README.md) | 19 |
+| [Heuristics](heuristics/README.md) | 20 |
 | [Metacognition](metacognition/README.md) | 19 |
-| [Problem-Solving Methodology](problem-solving/README.md) | 18 |
+| [Problem-Solving Methodology](problem-solving/README.md) | 20 |
