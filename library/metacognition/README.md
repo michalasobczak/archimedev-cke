@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 14 procedures
+[← Library](../README.md) · 17 procedures
 
 ## General
 
@@ -10,6 +10,14 @@
 |---|---|---|
 | [Act out the first step](a1821fa2-act-out-the-first-step.md) | Find the first step you cannot do with the things you have. | candidate |
 | [Mark what you cannot picture](13234da6-mark-what-you-cannot-picture.md) | Find unclear lines by trying to picture each action. | candidate |
+
+## Checking instructions before you start
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Ask what must be ready first](a5b383f6-ask-what-must-be-ready-first.md) | Find a step that must come before a written step. | candidate |
+| [Line up one item for each step](811d2cda-line-up-one-item-for-each-step.md) | Find a skipped action by walking real items from step to step. | candidate |
+| [Tick each part against the steps](d19c41e0-tick-each-part-against-the-steps.md) | Find a missing step by checking that every part is used in the written order. | candidate |
 
 ## Checking numbers and tables you made
 

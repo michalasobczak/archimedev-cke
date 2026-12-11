@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 14 procedures
+[← Library](../README.md) · 17 procedures
 
 ## General
 
@@ -21,6 +21,14 @@
 | [Check how strong the claim is](744d1863-check-how-strong-the-claim-is.md) | Decide if a claim says 'all or none' or just 'most or usually'. This tells you what one case that goes against it can do. | candidate |
 | [Compare the case to the rule's amount](506aae48-compare-the-case-to-the-rule-s-amount.md) | See if one case is a small miss or a big miss compared with what the rule says. | candidate |
 | [Repair the rule before you drop it](630bae17-repair-the-rule-before-you-drop-it.md) | When one case breaks a rule, fix the rule's words or range before you throw away the whole idea. | candidate |
+
+## Planning a fair search for the case
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Plan fair spots before you look](42be24c2-plan-fair-spots-before-you-look.md) | Set fair places and times to check a claim before you start. | candidate |
+| [Set a stop rule first](7c6d8862-set-a-stop-rule-first.md) | Set in advance when to stop looking for a case that breaks a claim. | candidate |
+| [Size the search by case kinds](d5872b6a-size-the-search-by-case-kinds.md) | Choose a fair number of checks by counting the kinds of cases a claim covers. | candidate |
 
 ## Reasoning with if-then and all-some rules
 
