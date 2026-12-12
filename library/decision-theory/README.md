@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 36 procedures
+[← Library](../README.md) · 38 procedures
 
 ## General
 
@@ -46,6 +46,13 @@
 |---|---|---|
 | [List costs that follow you](6d0f4dea-list-costs-that-follow-you.md) | Find old payments that keep going after you leave early. | candidate |
 | [Price a lost benefit by use](14cba27a-price-a-lost-benefit-by-use.md) | Put a money value on a benefit you lose when you leave early. | candidate |
+
+## Exit terms in deals › Exit date effects
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check which event sets the fee date](06fa1d06-check-which-event-sets-the-fee-date.md) | Find if a fee follows leave or notice. | candidate |
+| [Mark the fee change date](efde8b68-mark-the-fee-change-date.md) | Find the exact day a fee changes. | candidate |
 
 ## Exit terms in deals › Notice start rules
 

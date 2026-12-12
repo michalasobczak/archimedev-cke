@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 37 procedures
+[← Library](../README.md) · 39 procedures
 
 ## General
 
@@ -39,6 +39,13 @@
 | [Find where a type changes](d4e7c5dd-find-where-a-type-changes.md) | See if two places change a case to another type at the same value. | candidate |
 | [Sort the same cases in both places](bcefeb4c-sort-the-same-cases-in-both-places.md) | Check if two places put the same cases in the same type, such as 'urgent' or 'normal'. | candidate |
 | [Write how each place picks a type](dafb1971-write-how-each-place-picks-a-type.md) | Compare the steps each place says it uses to pick a type. | candidate |
+
+## Checking place fit › Checking case types › Checking type rules › Checks without shared cases
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Compare cases by rank](b9f7069f-compare-cases-by-rank.md) | Compare type rules when two places use different scales. | candidate |
+| [Pair closest cases](0f144369-pair-closest-cases.md) | Compare type rules with no shared cases. | candidate |
 
 ## Checking place fit › Checking case types › Checking type rules › Two-clue type checks
 
