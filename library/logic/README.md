@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 37 procedures
+[← Library](../README.md) · 39 procedures
 
 ## General
 
@@ -84,6 +84,13 @@
 |---|---|---|
 | [Pick the last place you would look](eb404aaa-pick-the-last-place-you-would-look.md) | Find one less-chance spot by using your usual search order. | candidate |
 | [Swap a twin for an odd spot](a8847228-swap-a-twin-for-an-odd-spot.md) | Make room for a less-chance spot by replacing a near copy (a twin). | candidate |
+
+## Planning a fair search for the case › Picking search spots › Replacing twins with odd spots
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Drop the weaker twin](e050b19c-drop-the-weaker-twin.md) | Pick which near copy to remove. | candidate |
+| [Test two spots for one reason](aa0944ea-test-two-spots-for-one-reason.md) | Spot near-copy search spots. | candidate |
 
 ## Planning a fair search for the case › Setting stop rules
 

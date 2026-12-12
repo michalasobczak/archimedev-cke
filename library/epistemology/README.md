@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 37 procedures
+[← Library](../README.md) · 40 procedures
 
 ## General
 
@@ -27,6 +27,14 @@
 |---|---|---|
 | [Compare sources by same-kind calls](36e59fb6-compare-sources-by-same-kind-calls.md) | Choose between two sources using their records on this claim kind. | candidate |
 | [Use a short same-kind record](ac9db84e-use-a-short-same-kind-record.md) | Keep trust low when few same-kind calls exist. | candidate |
+
+## Judging what other people tell you › Checking a source's record on this kind of claim › Grouping past calls by claim type
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Group calls by promised fact](0af435c3-group-calls-by-promised-fact.md) | Group past claims by the fact each promised. Keep trust marks apart. | candidate |
+| [Group calls by their test](61521332-group-calls-by-their-test.md) | Group past claims by the test that proves them. A shared subject is not enough. | candidate |
+| [Split mixed calls before grouping](2d7a5edc-split-mixed-calls-before-grouping.md) | Break a past claim into facts. Group each fact alone. | candidate |
 
 ## Judging what other people tell you › Job and link checks
 

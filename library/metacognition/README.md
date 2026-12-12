@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 37 procedures
+[← Library](../README.md) · 38 procedures
 
 ## General
 
@@ -120,3 +120,9 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Match senses to your place](423bf52e-match-senses-to-your-place.md) | Test if sounds, smells, or touches could reach you there. | candidate |
+
+## Memory reliability checks › Source labels for memory details
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Use a second sense to test a detail](7b0f1133-use-a-second-sense-to-test-a-detail.md) | Check if a clear picture came from real sight or from your mind. | candidate |
