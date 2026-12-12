@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 26 procedures
+[← Library](../README.md) · 28 procedures
 
 ## General
 
@@ -69,3 +69,10 @@
 |---|---|---|
 | [Check if a locked part is really locked](24d0a1ad-check-if-a-locked-part-is-really-locked.md) | Find parts you can change, so you do not slow the whole choice. | candidate |
 | [Do changeable parts before locked parts](5007a152-do-changeable-parts-before-locked-parts.md) | Learn from safe steps first. Make the locked step last. | candidate |
+
+## Slow checks for one-way choices › Locked and changeable parts
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check who can take your place](f6024fb5-check-who-can-take-your-place.md) | See if another person can take your booking. | candidate |
+| [Price the unlock offer](601dd51c-price-the-unlock-offer.md) | Check if a swap or credit beats canceling. | candidate |

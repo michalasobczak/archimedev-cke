@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 25 procedures
+[← Library](../README.md) · 27 procedures
 
 ## General
 
@@ -55,6 +55,13 @@
 | [Label the document and maker](ab4b2c35-label-the-document-and-maker.md) | Label a written fact by document, maker and date. | candidate |
 | [Name the group and speaker](7c980bba-name-the-group-and-speaker.md) | Label a group claim with its speaker. | candidate |
 | [Write the closest teller](047e3106-write-the-closest-teller.md) | Pick the person to name as source. | candidate |
+
+## Source tags when learning › Source labels with gaps › When to ask for a name
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Split cheap and costly steps](a370ff55-split-cheap-and-costly-steps.md) | Act on an unnamed warning without a big risk. | candidate |
+| [Use a public check before a name](a1ae6877-use-a-public-check-before-a-name.md) | Decide if a public record can confirm an unnamed claim. | candidate |
 
 ## Source tags when learning › Spoken source labels
 
