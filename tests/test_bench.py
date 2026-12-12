@@ -103,6 +103,34 @@ class RunTest(unittest.TestCase):
         self.assertEqual(overall["B_vs_A"]["B_only"], 3)
         self.assertEqual(overall["B_vs_C"]["delta_pp"], 100.0)
 
+    def test_network_errors_are_retried_until_the_host_returns(self):
+        import urllib.error
+        replies = [urllib.error.URLError("No route to host"), ConnectionResetError("reset"),
+                   {"message": {"content": "Answer: valid"}}]
+
+        def flaky(*a, **kw):
+            reply = replies.pop(0)
+            if isinstance(reply, Exception):
+                raise reply
+            return reply
+
+        with mock.patch.object(bench, "chat", side_effect=flaky), \
+                mock.patch.object(bench.time, "sleep") as sleep, mock.patch("sys.stderr"):
+            reply = bench.chat_retrying("h", "m", "t", retry_for=600, timeout=1, num_ctx=1, think=False)
+        self.assertEqual(reply["message"]["content"], "Answer: valid")
+        self.assertEqual([c.args[0] for c in sleep.call_args_list], [5.0, 10.0])
+
+    def test_client_errors_and_exhausted_retries_are_raised(self):
+        import urllib.error
+        bad_request = urllib.error.HTTPError("u", 404, "model not found", {}, None)
+        with mock.patch.object(bench, "chat", side_effect=bad_request), mock.patch.object(bench.time, "sleep"):
+            with self.assertRaises(urllib.error.HTTPError):
+                bench.chat_retrying("h", "m", "t", retry_for=600, timeout=1, num_ctx=1, think=False)
+        with mock.patch.object(bench, "chat", side_effect=TimeoutError("timed out")), \
+                mock.patch.object(bench.time, "sleep"), mock.patch("sys.stderr"):
+            with self.assertRaises(TimeoutError):
+                bench.chat_retrying("h", "m", "t", retry_for=0, timeout=1, num_ctx=1, think=False)
+
 
 if __name__ == "__main__":
     unittest.main()

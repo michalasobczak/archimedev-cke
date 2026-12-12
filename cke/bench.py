@@ -15,11 +15,14 @@ Usage::
         --tasks data/bench/bbh --n 40 --out data/bench/runs/qwen35-4b
     python3 -m cke.bench report data/bench/runs/qwen35-4b
 
-Results are appended to ``results.jsonl``; a rerun resumes and skips finished calls.
+Results are appended to ``results.jsonl``; a rerun resumes and skips finished calls. Network
+failures (host asleep, Wi-Fi roaming) are retried with backoff for ``--retry-for`` seconds per call
+before the call is recorded as an error.
 """
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import math
 import os
@@ -28,6 +31,7 @@ import re
 import sqlite3
 import sys
 import time
+import urllib.error
 import urllib.request
 from collections import Counter
 from typing import Dict, List, Optional, Tuple
@@ -173,6 +177,27 @@ def chat(host: str, model: str, text: str, *, timeout: float, num_ctx: int, thin
         return json.loads(resp.read().decode())
 
 
+def retryable(error: Exception) -> bool:
+    """Network-level failures worth waiting out; HTTP 4xx and bad payloads are not."""
+    if isinstance(error, urllib.error.HTTPError):
+        return error.code >= 500
+    return isinstance(error, (urllib.error.URLError, OSError, http.client.HTTPException))
+
+
+def chat_retrying(host: str, model: str, text: str, *, retry_for: float, **kw) -> dict:
+    deadline = time.monotonic() + retry_for
+    delay = 5.0
+    while True:
+        try:
+            return chat(host, model, text, **kw)
+        except Exception as error:  # noqa: BLE001 – classified below
+            if not retryable(error) or time.monotonic() + delay > deadline:
+                raise
+            print(f"cke bench: {host} unreachable ({error}); retrying in {delay:.0f} s", file=sys.stderr, flush=True)
+            time.sleep(delay)
+            delay = min(delay * 2, 60.0)
+
+
 # ---------------------------------------------------------------- run and report
 
 def run(args) -> int:
@@ -236,8 +261,8 @@ def run(args) -> int:
                     row = {"task": task, "index": item["index"], "variant": variant, "target": item["target"],
                            "prompt_chars": len(text)}
                     try:
-                        reply = chat(args.ollama, args.model, text, timeout=args.timeout,
-                                     num_ctx=args.num_ctx, think=args.think)
+                        reply = chat_retrying(args.ollama, args.model, text, retry_for=args.retry_for,
+                                              timeout=args.timeout, num_ctx=args.num_ctx, think=args.think)
                         content = reply["message"]["content"]
                         answer = extract(content)
                         row.update(answer=answer, correct=correct(answer, item["target"]), response=content,
@@ -317,6 +342,8 @@ def main(argv=None) -> int:
     r.add_argument("--think", action="store_true", help="let the model use its thinking mode")
     r.add_argument("--num-ctx", type=int, default=8192)
     r.add_argument("--timeout", type=float, default=300)
+    r.add_argument("--retry-for", type=float, default=1800,
+                   help="seconds to keep retrying a call on network errors (default 1800)")
     rep = sub.add_parser("report")
     rep.add_argument("out")
     args = parser.parse_args(argv)
