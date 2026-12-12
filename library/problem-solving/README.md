@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 38 procedures
+[← Library](../README.md) · 40 procedures
 
 ## General
 
@@ -36,6 +36,13 @@
 | [Choose which rule to drop](fa60dc4b-choose-which-rule-to-drop.md) | Pick the rule that makes the problem much easier when you remove it and is still easy to fix afterward. | candidate |
 | [Drop one rule, solve, then repair](3917858e-drop-one-rule-solve-then-repair.md) | Get a first answer to a hard problem by setting one rule aside, then change that answer until it follows every rule. | candidate |
 | [Fix breaks by counting them](40714645-fix-breaks-by-counting-them.md) | Repair an almost-right answer step by step. Count the broken rules after each small change, and keep only the changes that lower the count. | candidate |
+
+## Ordering the parts of a plan › Working around shared waits
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Group tool tasks](a4d1cf8c-group-tool-tasks.md) | Put all tasks that need the tool in one block after the wait. | candidate |
+| [Take tasks off the tool](18002d53-take-tasks-off-the-tool.md) | Cut tasks that need the busy tool by finding a safe other way. | candidate |
 
 ## Setting a measurable pass mark
 

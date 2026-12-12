@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 38 procedures
+[← Library](../README.md) · 40 procedures
 
 ## General
 
@@ -111,3 +111,10 @@
 |---|---|---|
 | [Count the fee for each new name](88979db7-count-the-fee-for-each-new-name.md) | Price a hand-over when more than one name must change. | candidate |
 | [Price each part of a mixed booking](34784816-price-each-part-of-a-mixed-booking.md) | See which parts of a booking are worth handing over. | candidate |
+
+## Slow checks for one-way choices › Locked and changeable parts › Name change and hand-over rules › Group hand-over
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Map shared items before a name change](23db72a4-map-shared-items-before-a-name-change.md) | Find group items that may cancel or move with one name. | candidate |
+| [Save a copy before a group change](93ca6f2d-save-a-copy-before-a-group-change.md) | Keep a way back if one name change harms the rest of the group. | candidate |
