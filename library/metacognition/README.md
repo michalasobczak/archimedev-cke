@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 28 procedures
+[← Library](../README.md) · 30 procedures
 
 ## General
 
@@ -70,6 +70,13 @@
 | [Have each person write their own line](7266c51f-have-each-person-write-their-own-line.md) | Make each person's part clear in a group promise. | candidate |
 | [Make one master list for the group promise](c51c0500-make-one-master-list-for-the-group-promise.md) | Give a group one master list (one full copy) of a promise, so all parts can be checked later. | candidate |
 | [Run a final check with the list](0bc818e2-run-a-final-check-with-the-list.md) | Let one person check every part of a group promise after the work ends. | candidate |
+
+## Keeping track of plans and promises › Promises with no clear time
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Count nights to check a time word](ad8cf782-count-nights-to-check-a-time-word.md) | Check a vague time word by comparing two day counts. | candidate |
+| [Tie the time word to a shared event](d7a2eba6-tie-the-time-word-to-a-shared-event.md) | Check a vague time word by placing it before or after an event both people know. | candidate |
 
 ## Memory reliability checks
 

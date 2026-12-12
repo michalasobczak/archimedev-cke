@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 29 procedures
+[← Library](../README.md) · 31 procedures
 
 ## General
 
@@ -27,6 +27,13 @@
 |---|---|---|
 | [Compare sources by same-kind calls](36e59fb6-compare-sources-by-same-kind-calls.md) | Choose between two sources using their records on this claim kind. | candidate |
 | [Use a short same-kind record](ac9db84e-use-a-short-same-kind-record.md) | Keep trust low when few same-kind calls exist. | candidate |
+
+## Judging what other people tell you › Job and link checks
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Find the record a role would touch](28c1e09b-find-the-record-a-role-would-touch.md) | Judge access by the papers or screens a job uses. | candidate |
+| [Match the job task to the exact fact](20f7744b-match-the-job-task-to-the-exact-fact.md) | Judge if a job lets a person know the exact fact. | candidate |
 
 ## Matching how sure you are to the evidence
 
