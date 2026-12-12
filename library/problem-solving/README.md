@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 30 procedures
+[← Library](../README.md) · 32 procedures
 
 ## General
 
@@ -78,6 +78,13 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Middle trial mark](b9e4a076-middle-trial-mark.md) | Set a first trial mark from two different numbers. | candidate |
+
+## Setting a measurable pass mark › Trial pass marks from mixed numbers › First mark from three numbers
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Drop the far number, then split the pair](6a9f8ac5-drop-the-far-number-then-split-the-pair.md) | Set a first trial mark from three numbers when one sits far from the other two. | candidate |
+| [Use the middle of three numbers](941fb2db-use-the-middle-of-three-numbers.md) | Set a first trial mark from three numbers when none is clearly wrong. | candidate |
 
 ## Testing a target before work
 

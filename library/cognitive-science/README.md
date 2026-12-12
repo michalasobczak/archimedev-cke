@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 30 procedures
+[← Library](../README.md) · 31 procedures
 
 ## General
 
@@ -68,6 +68,12 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Ask for exact words](168117de-ask-for-exact-words.md) | Check if a told fact uses an earlier speaker's real words. | candidate |
+
+## Source tags when learning › Spoken source labels › Sight or sound checks
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Ask and mark saw or heard](6b74a562-ask-and-mark-saw-or-heard.md) | Find if a speaker saw an event or only heard about it. Record the answer in a short label. | candidate |
 
 ## Source tags when learning › Spoken source labels › Spoken version checks
 
