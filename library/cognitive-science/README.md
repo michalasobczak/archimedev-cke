@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 23 procedures
+[← Library](../README.md) · 25 procedures
 
 ## General
 
@@ -61,3 +61,10 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Ask for exact words](168117de-ask-for-exact-words.md) | Check if a told fact uses an earlier speaker's real words. | candidate |
+
+## Source tags when learning › Written source labels › Signer and writer roles
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [List the acts, then name each doer](4a1e5514-list-the-acts-then-name-each-doer.md) | Keep each act in a document with its own person, so a signature does not cover writing. | candidate |
+| [Read what the signature says](4bbe4a23-read-what-the-signature-says.md) | Find the claim a signature makes, so you give the signer only that claim. | candidate |

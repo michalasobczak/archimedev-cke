@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 25 procedures
+[← Library](../README.md) · 26 procedures
 
 ## General
 
@@ -78,3 +78,9 @@
 |---|---|---|
 | [Ask a third person when views differ](855a7a4e-ask-a-third-person-when-views-differ.md) | Find out which memory is right by asking a third person who saw it. | candidate |
 | [Ask first, then compare](5e058b16-ask-first-then-compare.md) | Test your memory by asking another person before you tell your side. | candidate |
+
+## Memory reliability checks › Memory viewpoint clues
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Match senses to your place](423bf52e-match-senses-to-your-place.md) | Test if sounds, smells, or touches could reach you there. | candidate |
