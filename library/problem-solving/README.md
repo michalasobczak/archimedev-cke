@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 35 procedures
+[← Library](../README.md) · 38 procedures
 
 ## General
 
@@ -59,6 +59,14 @@
 |---|---|---|
 | [Lower the mark for small harms left](e20351cd-lower-the-mark-for-small-harms-left.md) | Set a first pass mark after several stop checks pass. Start high and take off points for small harms that remain. | candidate |
 | [Use one stop sign for shared harms](55452f33-use-one-stop-sign-for-shared-harms.md) | Cut a long list of bad results to fewer stop checks. Use one check when several bad results share one clear sign. | candidate |
+
+## Setting a measurable pass mark › Handling more than two bad results › Harms that change with the user
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Find the harm that swaps rank](a3afdb05-find-the-harm-that-swaps-rank.md) | Spot the bad result that changes place when the user changes. | candidate |
+| [Rank harms for one user](475ed401-rank-harms-for-one-user.md) | Put the worst harm for one user first. | candidate |
+| [Turn the new user's worst harm into a hard check](41bc789d-turn-the-new-user-s-worst-harm-into-a-hard-check.md) | Set a new hard check (a rule that must pass) when the user changes. | candidate |
 
 ## Setting a measurable pass mark › Pass marks from mixed sources
 

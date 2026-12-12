@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 35 procedures
+[← Library](../README.md) · 37 procedures
 
 ## General
 
@@ -94,6 +94,13 @@
 |---|---|---|
 | [Match the counting unit before you divide](4dd24ccf-match-the-counting-unit-before-you-divide.md) | Stop a rate from looking big because units differ. | candidate |
 | [Turn each gain into a percent of its start](283f8c5d-turn-each-gain-into-a-percent-of-its-start.md) | Compare change when places differ in size. | candidate |
+
+## Telling real change from normal ups and downs › Comparing change across places › Comparing places of different size › Turning a rate gap into real cases
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Put rates on one base](07c34653-put-rates-on-one-base.md) | Make two rates use the same size before you subtract them. | candidate |
+| [Use the group the rate counts](ef61a7c0-use-the-group-the-rate-counts.md) | Stop using the whole town when the rate only counts a smaller group. | candidate |
 
 ## Telling real change from normal ups and downs › Picking a second signal
 

@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 35 procedures
+[← Library](../README.md) · 38 procedures
 
 ## General
 
@@ -108,3 +108,11 @@
 |---|---|---|
 | [List the acts, then name each doer](4a1e5514-list-the-acts-then-name-each-doer.md) | Keep each act in a document with its own person, so a signature does not cover writing. | candidate |
 | [Read what the signature says](4bbe4a23-read-what-the-signature-says.md) | Find the claim a signature makes, so you give the signer only that claim. | candidate |
+
+## Source tags when learning › Written source labels › Signing for another person
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check a signed-for line](85fcbefd-check-a-signed-for-line.md) | Decide if a signature made for another person is safe to use. | candidate |
+| [Set a three-part signature block](e4b2cdd2-set-a-three-part-signature-block.md) | Make a form that keeps signer, named person and permission apart. | candidate |
+| [Write hand, name and permission](be56bb32-write-hand-name-and-permission.md) | Record a signature made for another person. | candidate |
