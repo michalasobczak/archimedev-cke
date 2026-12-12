@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 25 procedures
+[← Library](../README.md) · 26 procedures
 
 ## General
 
@@ -45,6 +45,12 @@
 | [Break a big number into small known parts](6812a232-break-a-big-number-into-small-known-parts.md) | Make a usable guess for an unknown number by splitting it into smaller numbers you can guess well. | candidate |
 | [Start from a known number and adjust](2ef15d94-start-from-a-known-number-and-adjust.md) | Guess an unknown number by beginning with a real number from a similar case and correcting it. | candidate |
 | [Take the middle of a too-low and too-high guess](7b56dd7c-take-the-middle-of-a-too-low-and-too-high-guess.md) | Get a fair guess when you can only say what the number is surely above and below. | candidate |
+
+## Quick rough estimates › Guessing how many cases are good
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Set the first share away from the bigger loss](5e2b8e05-set-the-first-share-away-from-the-bigger-loss.md) | Choose a first share of good cases by the loss from a wrong guess. | candidate |
 
 ## Simple rules for fast choices
 

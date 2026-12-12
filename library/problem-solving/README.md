@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 24 procedures
+[← Library](../README.md) · 25 procedures
 
 ## General
 
@@ -51,6 +51,12 @@
 |---|---|---|
 | [Cap a loose rule with the user need](63c78fb7-cap-a-loose-rule-with-the-user-need.md) | Set a pass mark (lowest done result) when a rule or past case is looser than the user's real need. | candidate |
 | [Check a mixed pass mark on a past case](ad8db511-check-a-mixed-pass-mark-on-a-past-case.md) | Stop a past case from loosening a pass mark made from a rule and a user need. | candidate |
+
+## Setting a measurable pass mark › Pass marks without a good sample
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Put a hard check before the score](3080abfc-put-a-hard-check-before-the-score.md) | Set a first mark when one wrong pass is too harmful to trade for a high score. A hard check is a rule that must pass before the score. | candidate |
 
 ## Setting a measurable pass mark › Trial pass marks from mixed numbers
 

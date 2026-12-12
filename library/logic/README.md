@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 26 procedures
+[← Library](../README.md) · 27 procedures
 
 ## General
 
@@ -28,6 +28,12 @@
 |---|---|---|
 | [Check the case fits the group](e5f2100c-check-the-case-fits-the-group.md) | Check if a broken case is inside the claim's group. | candidate |
 | [Check the case is real](f2daea4d-check-the-case-is-real.md) | Make sure a reported broken case really happened. | candidate |
+
+## Deciding what one broken case proves › Checking the case before it counts › Checking when the case happened
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Match the case date to the claim's time](c7ae1504-match-the-case-date-to-the-claim-s-time.md) | Decide if a case falls in the time a claim talks about. This stops an old or future case from counting as proof about now. | candidate |
 
 ## Deciding what one broken case proves › Finding why the case is different
 
