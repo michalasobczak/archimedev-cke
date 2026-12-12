@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 31 procedures
+[← Library](../README.md) · 33 procedures
 
 ## General
 
@@ -80,6 +80,13 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Two speaker lines](f29eef10-two-speaker-lines.md) | Keep two spoken claims apart on one point. | candidate |
+
+## Source tags when learning › Written source labels › Labels for shared copies
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Mark what a photo leaves out](29f1ed23-mark-what-a-photo-leaves-out.md) | Show that a photo of a paper is not the whole paper. | candidate |
+| [Number each copy step](38666125-number-each-copy-step.md) | Number each copy so no later copy is called the original. | candidate |
 
 ## Source tags when learning › Written source labels › Quoted claims in documents
 

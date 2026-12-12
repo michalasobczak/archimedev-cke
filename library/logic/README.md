@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 31 procedures
+[← Library](../README.md) · 33 procedures
 
 ## General
 
@@ -63,6 +63,13 @@
 | [Rank spots by chance](8c4dc80b-rank-spots-by-chance.md) | Build a small spot set with likely and unlikely places. | candidate |
 | [Set a top limit for each spot](01a4d042-set-a-top-limit-for-each-spot.md) | Stop a search from staying too long at one easy check spot. | candidate |
 | [Share checks by spot size](0b2f54b2-share-checks-by-spot-size.md) | Divide a small number of checks among spots that cover different amounts. | candidate |
+
+## Planning a fair search for the case › Picking search spots › Balancing likely and unlikely spots
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Pick the last place you would look](eb404aaa-pick-the-last-place-you-would-look.md) | Find one less-chance spot by using your usual search order. | candidate |
+| [Swap a twin for an odd spot](a8847228-swap-a-twin-for-an-odd-spot.md) | Make room for a less-chance spot by replacing a near copy (a twin). | candidate |
 
 ## Planning a fair search for the case › Setting stop rules
 
