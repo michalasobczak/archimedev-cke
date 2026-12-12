@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 34 procedures
+[← Library](../README.md) · 36 procedures
 
 ## General
 
@@ -90,6 +90,13 @@
 |---|---|---|
 | [Check who can take your place](f6024fb5-check-who-can-take-your-place.md) | See if another person can take your booking. | candidate |
 | [Price the unlock offer](601dd51c-price-the-unlock-offer.md) | Check if a swap or credit beats canceling. | candidate |
+
+## Slow checks for one-way choices › Locked and changeable parts › Hidden swap and credit offers
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Ask for a swap menu](108f7361-ask-for-a-swap-menu.md) | Turn a flat no into named trades, credit (money to use later) or later dates. | candidate |
+| [Ask what would make a yes](4aaa808e-ask-what-would-make-a-yes.md) | Find the hidden rule that can turn a no into a yes. | candidate |
 
 ## Slow checks for one-way choices › Locked and changeable parts › Name change and hand-over rules
 
