@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 33 procedures
+[← Library](../README.md) · 35 procedures
 
 ## General
 
@@ -34,6 +34,13 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Match the case date to the claim's time](c7ae1504-match-the-case-date-to-the-claim-s-time.md) | Decide if a case falls in the time a claim talks about. This stops an old or future case from counting as proof about now. | candidate |
+
+## Deciding what one broken case proves › Checking the case before it counts › Testing old cases for change
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Find big changes since the old case](f967601b-find-big-changes-since-the-old-case.md) | Find large shifts between an old case and today. See if the old case can still fit. | candidate |
+| [Match a big change to the claim](32671d2d-match-a-big-change-to-the-claim.md) | Check if a change since the old case touches the claim's key thing. | candidate |
 
 ## Deciding what one broken case proves › Finding why the case is different
 

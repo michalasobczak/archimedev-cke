@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 33 procedures
+[← Library](../README.md) · 34 procedures
 
 ## General
 
@@ -80,6 +80,12 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Two speaker lines](f29eef10-two-speaker-lines.md) | Keep two spoken claims apart on one point. | candidate |
+
+## Source tags when learning › Spoken source labels › Spoken version checks › Split type checks
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Word or fact test](f1ceb151-word-or-fact-test.md) | Sort a word fight from a fact fight. | candidate |
 
 ## Source tags when learning › Written source labels › Labels for shared copies
 

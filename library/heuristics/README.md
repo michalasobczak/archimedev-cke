@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 33 procedures
+[← Library](../README.md) · 35 procedures
 
 ## General
 
@@ -39,6 +39,13 @@
 | [Find where a type changes](d4e7c5dd-find-where-a-type-changes.md) | See if two places change a case to another type at the same value. | candidate |
 | [Sort the same cases in both places](bcefeb4c-sort-the-same-cases-in-both-places.md) | Check if two places put the same cases in the same type, such as 'urgent' or 'normal'. | candidate |
 | [Write how each place picks a type](dafb1971-write-how-each-place-picks-a-type.md) | Compare the steps each place says it uses to pick a type. | candidate |
+
+## Checking place fit › Checking case types › Checking type rules › Two-clue type checks
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check if the two clues move together](74f2a3b3-check-if-the-two-clues-move-together.md) | See if the clues are linked, so you cannot tell them apart. | candidate |
+| [Compare cases where the clues disagree](1d3add8d-compare-cases-where-the-clues-disagree.md) | Use cases where the two clues point to opposite types to see which clue wins. | candidate |
 
 ## Checking what strong memories hide
 
