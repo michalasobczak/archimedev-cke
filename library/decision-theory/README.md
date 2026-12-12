@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 28 procedures
+[← Library](../README.md) · 29 procedures
 
 ## General
 
@@ -46,6 +46,12 @@
 |---|---|---|
 | [List costs that follow you](6d0f4dea-list-costs-that-follow-you.md) | Find old payments that keep going after you leave early. | candidate |
 | [Price a lost benefit by use](14cba27a-price-a-lost-benefit-by-use.md) | Put a money value on a benefit you lose when you leave early. | candidate |
+
+## Exit terms in deals › Notice timing
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Add closed days in notice](ae30ccdc-add-closed-days-in-notice.md) | Find the last safe send day when office closures stop the count of notice days. | candidate |
 
 ## Fast choice guardrails
 
