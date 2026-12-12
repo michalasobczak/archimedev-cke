@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 30 procedures
+[← Library](../README.md) · 31 procedures
 
 ## General
 
@@ -41,6 +41,12 @@
 |---|---|---|
 | [Name the special condition](8b1ef1b4-name-the-special-condition.md) | Find a clear difference that may explain why one case breaks a rule. | candidate |
 | [Test the condition with a pair](b36ae6b5-test-the-condition-with-a-pair.md) | Test if a named condition really causes the different result. | candidate |
+
+## Deciding what one broken case proves › Finding why the case is different › Looking for hidden conditions
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Take the suspect away](0f113928-take-the-suspect-away.md) | Check a suspected hidden cause by removing it and seeing if an odd case becomes normal. | candidate |
 
 ## Planning a fair search for the case
 

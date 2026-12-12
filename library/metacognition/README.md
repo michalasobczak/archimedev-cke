@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 30 procedures
+[← Library](../README.md) · 31 procedures
 
 ## General
 
@@ -18,6 +18,12 @@
 | [Ask what must be ready first](a5b383f6-ask-what-must-be-ready-first.md) | Find a step that must come before a written step. | candidate |
 | [Line up one item for each step](811d2cda-line-up-one-item-for-each-step.md) | Find a skipped action by walking real items from step to step. | candidate |
 | [Tick each part against the steps](d19c41e0-tick-each-part-against-the-steps.md) | Find a missing step by checking that every part is used in the written order. | candidate |
+
+## Checking instructions before you start › Finding setup steps left out › Setup that needs time
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Name the state before the main step](c765834e-name-the-state-before-the-main-step.md) | Find hidden waits by naming the state an item needs. | candidate |
 
 ## Checking numbers and tables you made
 
