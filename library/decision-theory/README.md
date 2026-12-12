@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 29 procedures
+[← Library](../README.md) · 31 procedures
 
 ## General
 
@@ -82,3 +82,10 @@
 |---|---|---|
 | [Check who can take your place](f6024fb5-check-who-can-take-your-place.md) | See if another person can take your booking. | candidate |
 | [Price the unlock offer](601dd51c-price-the-unlock-offer.md) | Check if a swap or credit beats canceling. | candidate |
+
+## Slow checks for one-way choices › Locked and changeable parts › Name change and hand-over rules
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Count the fee for each new name](88979db7-count-the-fee-for-each-new-name.md) | Price a hand-over when more than one name must change. | candidate |
+| [Price each part of a mixed booking](34784816-price-each-part-of-a-mixed-booking.md) | See which parts of a booking are worth handing over. | candidate |

@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 28 procedures
+[← Library](../README.md) · 30 procedures
 
 ## General
 
@@ -74,6 +74,13 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Two speaker lines](f29eef10-two-speaker-lines.md) | Keep two spoken claims apart on one point. | candidate |
+
+## Source tags when learning › Written source labels › Quoted claims in documents
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Split page claims from quotes](957a16e2-split-page-claims-from-quotes.md) | Separate a page's claims from borrowed words. | candidate |
+| [Use the verb before the quote](adf9c385-use-the-verb-before-the-quote.md) | Judge a page's claim by its quote verb. | candidate |
 
 ## Source tags when learning › Written source labels › Signer and writer roles
 
