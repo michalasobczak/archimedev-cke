@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 38 procedures
+[← Library](../README.md) · 40 procedures
 
 ## General
 
@@ -116,3 +116,10 @@
 | [Check a signed-for line](85fcbefd-check-a-signed-for-line.md) | Decide if a signature made for another person is safe to use. | candidate |
 | [Set a three-part signature block](e4b2cdd2-set-a-three-part-signature-block.md) | Make a form that keeps signer, named person and permission apart. | candidate |
 | [Write hand, name and permission](be56bb32-write-hand-name-and-permission.md) | Record a signature made for another person. | candidate |
+
+## Source tags when learning › Written tags for new facts
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Mark a weak tag and check it](43c1d522-mark-a-weak-tag-and-check-it.md) | Stop a fact with an unclear source from looking sure. | candidate |
+| [Write a tag key at the top](ad1e40fa-write-a-tag-key-at-the-top.md) | Keep short tags clear in a longer note. | candidate |

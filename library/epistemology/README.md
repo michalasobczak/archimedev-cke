@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 40 procedures
+[← Library](../README.md) · 43 procedures
 
 ## General
 
@@ -109,6 +109,14 @@
 |---|---|---|
 | [Check if the range is too wide](8b965e4b-check-if-the-range-is-too-wide.md) | Decide if a rough reading can give the answer to the exactness you need. | candidate |
 | [Pick a small act safe at both ends](654b7791-pick-a-small-act-safe-at-both-ends.md) | When a range is too wide, find a small act safe for the low and high. | candidate |
+
+## Matching how sure you are to the evidence › Tool readings › Testing a device against a known value
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check the tool gives steady readings](be1bb3bf-check-the-tool-gives-steady-readings.md) | Test if the same thing gives the same number before you compare points. | candidate |
+| [Compare errors at two known points](bb033747-compare-errors-at-two-known-points.md) | Find if a tool's error is flat or grows, then pick a fix. | candidate |
+| [Test a point in the middle](b500e30f-test-a-point-in-the-middle.md) | See if error grows in a straight line or jumps, so a simple correction is safe. | candidate |
 
 ## Matching how sure you are to the evidence › Updating a belief over many facts
 
