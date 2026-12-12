@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 31 procedures
+[← Library](../README.md) · 34 procedures
 
 ## General
 
@@ -46,6 +46,14 @@
 |---|---|---|
 | [List costs that follow you](6d0f4dea-list-costs-that-follow-you.md) | Find old payments that keep going after you leave early. | candidate |
 | [Price a lost benefit by use](14cba27a-price-a-lost-benefit-by-use.md) | Put a money value on a benefit you lose when you leave early. | candidate |
+
+## Exit terms in deals › Notice start rules
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Find what starts notice](ed41b837-find-what-starts-notice.md) | Find the event that starts a notice period. | candidate |
+| [Move notice start past a closed day](9bd73547-move-notice-start-past-a-closed-day.md) | Find the true start when notice arrives on a closed day. | candidate |
+| [Use the later start date](28e97eb8-use-the-later-start-date.md) | Avoid short notice when two start dates are possible. | candidate |
 
 ## Exit terms in deals › Notice timing
 

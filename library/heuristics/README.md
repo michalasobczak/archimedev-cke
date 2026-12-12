@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 31 procedures
+[← Library](../README.md) · 33 procedures
 
 ## General
 
@@ -94,3 +94,10 @@
 |---|---|---|
 | [Check the second move beats its usual range](3c135d2b-check-the-second-move-beats-its-usual-range.md) | Pick a second count whose expected move is bigger than its normal ups and downs. | candidate |
 | [Trace a second count to its own record](7a578774-trace-a-second-count-to-its-own-record.md) | Pick a second count that is not copied from the first. | candidate |
+
+## Telling real change from normal ups and downs › Picking a second signal › Fitting a second count to the claimed size
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check the unit behind the claim](e5bb8a59-check-the-unit-behind-the-claim.md) | Check if the claim and the second count use the same unit or a stable link. | candidate |
+| [Drop counts with steps bigger than the claim](a113fd5f-drop-counts-with-steps-bigger-than-the-claim.md) | Find a second count that moves in big steps and cannot show a small change. | candidate |

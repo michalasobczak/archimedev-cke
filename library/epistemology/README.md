@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 31 procedures
+[← Library](../README.md) · 34 procedures
 
 ## General
 
@@ -64,6 +64,14 @@
 |---|---|---|
 | [Let your check beat a report](65e04ee8-let-your-check-beat-a-report.md) | Set the move when your own look and a report disagree. | candidate |
 | [Size the step by your check](a92e3936-size-the-step-by-your-check.md) | Set how far to move how sure you are after your own look. | candidate |
+
+## Matching how sure you are to the evidence › Sizing one fact's push › Sizing a move after a direct check › Old direct checks
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Look again after a change](6db021ee-look-again-after-a-change.md) | Refresh your own check when something happened that may change the fact. | candidate |
+| [Set a time limit for your look](fee06b56-set-a-time-limit-for-your-look.md) | Decide how long your own check stays strong, so an old look does not act fresh. | candidate |
+| [Trust slow parts, recheck fast parts](d3a042d9-trust-slow-parts-recheck-fast-parts.md) | Split an old look into parts and trust each part by how fast it changes. | candidate |
 
 ## Matching how sure you are to the evidence › Tool readings
 
