@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 34 procedures
+[← Library](../README.md) · 37 procedures
 
 ## General
 
@@ -18,6 +18,14 @@
 | [Ask what must be ready first](a5b383f6-ask-what-must-be-ready-first.md) | Find a step that must come before a written step. | candidate |
 | [Line up one item for each step](811d2cda-line-up-one-item-for-each-step.md) | Find a skipped action by walking real items from step to step. | candidate |
 | [Tick each part against the steps](d19c41e0-tick-each-part-against-the-steps.md) | Find a missing step by checking that every part is used in the written order. | candidate |
+
+## Checking instructions before you start › Finding setup steps left out › Setup that needs a free tool or space
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Book the shared tool](86266d79-book-the-shared-tool.md) | Reserve a tool for step one. | candidate |
+| [Clear the shared space](3e26fff3-clear-the-shared-space.md) | Make a work area free. | candidate |
+| [Use the wait for other steps](e8662c05-use-the-wait-for-other-steps.md) | Do steps that need no shared item. | candidate |
 
 ## Checking instructions before you start › Finding setup steps left out › Setup that needs time
 

@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 35 procedures
+[← Library](../README.md) · 37 procedures
 
 ## General
 
@@ -94,6 +94,13 @@
 | [Aim the sensing part at the target](3fa5d4c8-aim-the-sensing-part-at-the-target.md) | Check that the part that feels or sees faces or touches the right thing. | candidate |
 | [Check the number against stated limits](9aa79116-check-the-number-against-stated-limits.md) | Check that a reading is inside the device's stated limits. | candidate |
 | [Wait for a steady ready state](49798f65-wait-for-a-steady-ready-state.md) | Check that power is on and the device has settled before use. | candidate |
+
+## Matching how sure you are to the evidence › Tool readings › Handling rough device numbers
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check if the range is too wide](8b965e4b-check-if-the-range-is-too-wide.md) | Decide if a rough reading can give the answer to the exactness you need. | candidate |
+| [Pick a small act safe at both ends](654b7791-pick-a-small-act-safe-at-both-ends.md) | When a range is too wide, find a small act safe for the low and high. | candidate |
 
 ## Matching how sure you are to the evidence › Updating a belief over many facts
 

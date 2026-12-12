@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 35 procedures
+[← Library](../README.md) · 37 procedures
 
 ## General
 
@@ -54,6 +54,13 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Take the suspect away](0f113928-take-the-suspect-away.md) | Check a suspected hidden cause by removing it and seeing if an odd case becomes normal. | candidate |
+
+## Deciding what one broken case proves › Finding why the case is different › Testing stuck suspects
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Compare a high and low setting](142333ed-compare-a-high-and-low-setting.md) | Test a suspect you cannot remove. Lower it, and see if the odd result falls with the setting. | candidate |
+| [Watch which change comes first](6c4cb218-watch-which-change-comes-first.md) | Test a suspect you cannot remove. Watch just before the odd result starts. See which sign changes first. | candidate |
 
 ## Planning a fair search for the case
 
