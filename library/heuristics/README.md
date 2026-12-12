@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 26 procedures
+[← Library](../README.md) · 28 procedures
 
 ## General
 
@@ -72,6 +72,13 @@
 | [Check count drivers first](a7fd886d-check-count-drivers-first.md) | Check that two places are alike in what moves a count. | candidate |
 | [Check same days in both places](65395e6b-check-same-days-in-both-places.md) | Make sure both places are measured over the same time and events. | candidate |
 | [Check the old gap is steady](49989ae7-check-the-old-gap-is-steady.md) | See if the usual gap between two places is steady enough to judge a change. | candidate |
+
+## Telling real change from normal ups and downs › Comparing change across places › Comparing places of different size
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Match the counting unit before you divide](4dd24ccf-match-the-counting-unit-before-you-divide.md) | Stop a rate from looking big because units differ. | candidate |
+| [Turn each gain into a percent of its start](283f8c5d-turn-each-gain-into-a-percent-of-its-start.md) | Compare change when places differ in size. | candidate |
 
 ## Telling real change from normal ups and downs › Picking a second signal
 
