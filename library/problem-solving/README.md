@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 32 procedures
+[← Library](../README.md) · 35 procedures
 
 ## General
 
@@ -72,6 +72,14 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Put a hard check before the score](3080abfc-put-a-hard-check-before-the-score.md) | Set a first mark when one wrong pass is too harmful to trade for a high score. A hard check is a rule that must pass before the score. | candidate |
+
+## Setting a measurable pass mark › Pass marks without a good sample › One mark for a group of cases
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Let the common case set the mark](e880a6ee-let-the-common-case-set-the-mark.md) | Set one first mark for many case types when no case is risky. Use the most common case. | candidate |
+| [Let the worst case set the mark](d4670260-let-the-worst-case-set-the-mark.md) | Set one first mark for many case types when a loose mark can cause big harm. | candidate |
+| [Test a shared mark on both ends](9ca6b0a8-test-a-shared-mark-on-both-ends.md) | Check one mark on the easiest and hardest case before use. | candidate |
 
 ## Setting a measurable pass mark › Trial pass marks from mixed numbers
 

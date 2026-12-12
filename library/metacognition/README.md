@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 31 procedures
+[← Library](../README.md) · 34 procedures
 
 ## General
 
@@ -47,6 +47,14 @@
 | [Add used and leftover parts](ad2e1018-add-used-and-leftover-parts.md) | Use simple sums to find a missing or extra part. | candidate |
 | [Compare the two sides](1a26b6ac-compare-the-two-sides.md) | Find a missing or turned part by checking that matching sides look the same. | candidate |
 | [Match a leftover part to an empty place](569c4862-match-a-leftover-part-to-an-empty-place.md) | Decide if a leftover part was skipped or is an extra. | candidate |
+
+## Checking things you built or set up › Checking a build against its plan › Checking part counts
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Count empty slots in a full tray](0d3bd4e9-count-empty-slots-in-a-full-tray.md) | Check a part count by subtracting empty slots from a known full count. | candidate |
+| [Recount in tens before you search](83a25677-recount-in-tens-before-you-search.md) | Check a part count by counting the same pile again in groups of ten. | candidate |
+| [Use sealed packs as groups](0e0bd4f7-use-sealed-packs-as-groups.md) | Check a count by using sealed packs with printed counts as ready groups. | candidate |
 
 ## Checking things you built or set up › Seeing your own work with fresh eyes
 
