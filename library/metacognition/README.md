@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 26 procedures
+[← Library](../README.md) · 28 procedures
 
 ## General
 
@@ -41,6 +41,13 @@
 | [Add used and leftover parts](ad2e1018-add-used-and-leftover-parts.md) | Use simple sums to find a missing or extra part. | candidate |
 | [Compare the two sides](1a26b6ac-compare-the-two-sides.md) | Find a missing or turned part by checking that matching sides look the same. | candidate |
 | [Match a leftover part to an empty place](569c4862-match-a-leftover-part-to-an-empty-place.md) | Decide if a leftover part was skipped or is an extra. | candidate |
+
+## Checking things you built or set up › Seeing your own work with fresh eyes
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Ask two fresh people the same question](0ebebf54-ask-two-fresh-people-the-same-question.md) | Find likely faults when two fresh people notice the same odd part. | candidate |
+| [Group like parts with fresh eyes](2f4b3b70-group-like-parts-with-fresh-eyes.md) | Find shape faults from a fresh person's groups. | candidate |
 
 ## Checking your grasp of an idea
 

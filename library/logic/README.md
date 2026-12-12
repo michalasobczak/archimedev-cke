@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 27 procedures
+[← Library](../README.md) · 30 procedures
 
 ## General
 
@@ -64,6 +64,14 @@
 |---|---|---|
 | [Set a stop point for a rough claim](bb4e6a38-set-a-stop-point-for-a-rough-claim.md) | End a 'most' or 'usually' check at a clear point. | candidate |
 | [Use a count limit and a time limit](8044f69a-use-a-count-limit-and-a-time-limit.md) | End slow checks at a clear point. | candidate |
+
+## Planning a fair search for the case › Setting stop rules › Joining a count limit with a time limit
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Share time across checks](f9cb723a-share-time-across-checks.md) | Keep a count-and-time stop fair when checks are slow. | candidate |
+| [Stop after two slow checks](03347b01-stop-after-two-slow-checks.md) | Use slow checks as a second stop. | candidate |
+| [Stop when time left is short](b5ab0f90-stop-when-time-left-is-short.md) | Avoid starting a check you cannot finish in time. | candidate |
 
 ## Reasoning with if-then and all-some rules
 

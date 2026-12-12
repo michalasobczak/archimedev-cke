@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 27 procedures
+[← Library](../README.md) · 28 procedures
 
 ## General
 
@@ -68,6 +68,12 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Ask for exact words](168117de-ask-for-exact-words.md) | Check if a told fact uses an earlier speaker's real words. | candidate |
+
+## Source tags when learning › Spoken source labels › Spoken version checks
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Two speaker lines](f29eef10-two-speaker-lines.md) | Keep two spoken claims apart on one point. | candidate |
 
 ## Source tags when learning › Written source labels › Signer and writer roles
 

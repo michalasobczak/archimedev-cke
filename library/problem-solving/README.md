@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 27 procedures
+[← Library](../README.md) · 30 procedures
 
 ## General
 
@@ -44,6 +44,14 @@
 | [Use a stated limit as the pass mark](d6afb708-use-a-stated-limit-as-the-pass-mark.md) | Set a pass mark from a rule or expert number. A pass mark is the lowest result that counts as done. | candidate |
 | [Use a stated rate to set the bar](5307b114-use-a-stated-rate-to-set-the-bar.md) | Turn a stated rate into a pass mark. A rate is a number per unit, like steps per minute. A pass mark is the lowest result that counts as done. | candidate |
 | [Use the strict end of a stated range](40e2d39a-use-the-strict-end-of-a-stated-range.md) | Set a pass mark when a rule gives a range, not one number. A range is a low number and a high number. | candidate |
+
+## Setting a measurable pass mark › Fair pass marks for different cases
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Round a fault count down](6b9a60ac-round-a-fault-count-down.md) | Keep a pass mark strict when a scaled fault count is not whole. | candidate |
+| [Scale a fault rate, then cap faults](dc4722be-scale-a-fault-rate-then-cap-faults.md) | Set a fair mark for big or small cases. A fault rate is the allowed bad share. | candidate |
+| [Use a full check for a tiny case](ac27ace5-use-a-full-check-for-a-tiny-case.md) | Set a mark when a case is too small for a fault rate. | candidate |
 
 ## Setting a measurable pass mark › Handling more than two bad results
 
