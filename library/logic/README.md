@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 23 procedures
+[← Library](../README.md) · 26 procedures
 
 ## General
 
@@ -43,6 +43,14 @@
 | [Plan fair spots before you look](42be24c2-plan-fair-spots-before-you-look.md) | Set fair places and times to check a claim before you start. | candidate |
 | [Set a stop rule first](7c6d8862-set-a-stop-rule-first.md) | Set in advance when to stop looking for a case that breaks a claim. | candidate |
 | [Size the search by case kinds](d5872b6a-size-the-search-by-case-kinds.md) | Choose a fair number of checks by counting the kinds of cases a claim covers. | candidate |
+
+## Planning a fair search for the case › Picking search spots
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Rank spots by chance](8c4dc80b-rank-spots-by-chance.md) | Build a small spot set with likely and unlikely places. | candidate |
+| [Set a top limit for each spot](01a4d042-set-a-top-limit-for-each-spot.md) | Stop a search from staying too long at one easy check spot. | candidate |
+| [Share checks by spot size](0b2f54b2-share-checks-by-spot-size.md) | Divide a small number of checks among spots that cover different amounts. | candidate |
 
 ## Planning a fair search for the case › Setting stop rules
 

@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 24 procedures
+[← Library](../README.md) · 26 procedures
 
 ## General
 
@@ -20,6 +20,13 @@
 | [Find the oldest dated copy](ce5504cf-find-the-oldest-dated-copy.md) | Put repeated copies in time order and point to the first one you can date. | candidate |
 | [Mark word changes between copies](c163aa36-mark-word-changes-between-copies.md) | See what later copies added or dropped, so the first wording is clear. | candidate |
 | [Name the first writer, not the sharer](8b06d5bc-name-the-first-writer-not-the-sharer.md) | Find who first put a claim in writing and keep that person apart from people who only passed it on. | candidate |
+
+## Judging what other people tell you › Checking a source's record on this kind of claim
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Compare sources by same-kind calls](36e59fb6-compare-sources-by-same-kind-calls.md) | Choose between two sources using their records on this claim kind. | candidate |
+| [Use a short same-kind record](ac9db84e-use-a-short-same-kind-record.md) | Keep trust low when few same-kind calls exist. | candidate |
 
 ## Matching how sure you are to the evidence
 

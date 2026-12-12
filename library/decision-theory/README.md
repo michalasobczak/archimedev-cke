@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 24 procedures
+[← Library](../README.md) · 26 procedures
 
 ## General
 
@@ -39,6 +39,13 @@
 |---|---|---|
 | [Compare exit with staying](a3bf4203-compare-exit-with-staying.md) | Choose leave now or stay to the end by comparing cost over the same months. | candidate |
 | [Price the early exit](b94e2443-price-the-early-exit.md) | Find the full money cost of leaving a deal early. | candidate |
+
+## Exit terms in deals › Exit cost parts
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [List costs that follow you](6d0f4dea-list-costs-that-follow-you.md) | Find old payments that keep going after you leave early. | candidate |
+| [Price a lost benefit by use](14cba27a-price-a-lost-benefit-by-use.md) | Put a money value on a benefit you lose when you leave early. | candidate |
 
 ## Fast choice guardrails
 
