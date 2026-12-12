@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 34 procedures
+[← Library](../README.md) · 35 procedures
 
 ## General
 
@@ -34,6 +34,12 @@
 |---|---|---|
 | [Find the record a role would touch](28c1e09b-find-the-record-a-role-would-touch.md) | Judge access by the papers or screens a job uses. | candidate |
 | [Match the job task to the exact fact](20f7744b-match-the-job-task-to-the-exact-fact.md) | Judge if a job lets a person know the exact fact. | candidate |
+
+## Judging what other people tell you › Role duty and exact fact
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Separate reach from change](0261def6-separate-reach-from-change.md) | Check if a job can open the exact place and also normally changes the value there. | candidate |
 
 ## Matching how sure you are to the evidence
 

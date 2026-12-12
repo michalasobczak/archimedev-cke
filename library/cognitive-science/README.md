@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 34 procedures
+[← Library](../README.md) · 35 procedures
 
 ## General
 
@@ -85,6 +85,7 @@
 
 | Procedure | Purpose | Status |
 |---|---|---|
+| [Swap and restate](5bdb453e-swap-and-restate.md) | Check if each can say the other's point. | candidate |
 | [Word or fact test](f1ceb151-word-or-fact-test.md) | Sort a word fight from a fact fight. | candidate |
 
 ## Source tags when learning › Written source labels › Labels for shared copies
