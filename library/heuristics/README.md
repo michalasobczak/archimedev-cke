@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 39 procedures
+[← Library](../README.md) · 41 procedures
 
 ## General
 
@@ -122,3 +122,10 @@
 |---|---|---|
 | [Check the unit behind the claim](e5bb8a59-check-the-unit-behind-the-claim.md) | Check if the claim and the second count use the same unit or a stable link. | candidate |
 | [Drop counts with steps bigger than the claim](a113fd5f-drop-counts-with-steps-bigger-than-the-claim.md) | Find a second count that moves in big steps and cannot show a small change. | candidate |
+
+## Telling real change from normal ups and downs › Picking a second signal › Fitting a second count to the claimed size › Spotting counts that cannot move
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Find a count's top limit](ef753f46-find-a-count-s-top-limit.md) | Find the highest value a count can show. | candidate |
+| [Reject a rise past the top limit](3776439e-reject-a-rise-past-the-top-limit.md) | Drop a count that cannot reach a claimed new level. | candidate |

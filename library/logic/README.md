@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 39 procedures
+[← Library](../README.md) · 42 procedures
 
 ## General
 
@@ -34,6 +34,14 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Match the case date to the claim's time](c7ae1504-match-the-case-date-to-the-claim-s-time.md) | Decide if a case falls in the time a claim talks about. This stops an old or future case from counting as proof about now. | candidate |
+
+## Deciding what one broken case proves › Checking the case before it counts › Checking when the case happened › Holding future cases back
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check a promise on its check date](6d617ea9-check-a-promise-on-its-check-date.md) | At the check date, decide if a promise became real evidence. | candidate |
+| [Hold plan words out of proof](0aa913d5-hold-plan-words-out-of-proof.md) | Stop a plan or promise from counting as proof now. | candidate |
+| [Set the check date after the first real case](7f9b043f-set-the-check-date-after-the-first-real-case.md) | Pick a later date to check a plan, after a real case can happen. | candidate |
 
 ## Deciding what one broken case proves › Checking the case before it counts › Testing old cases for change
 

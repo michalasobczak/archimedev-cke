@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 38 procedures
+[← Library](../README.md) · 39 procedures
 
 ## General
 
@@ -70,6 +70,12 @@
 |---|---|---|
 | [Ask two fresh people the same question](0ebebf54-ask-two-fresh-people-the-same-question.md) | Find likely faults when two fresh people notice the same odd part. | candidate |
 | [Group like parts with fresh eyes](2f4b3b70-group-like-parts-with-fresh-eyes.md) | Find shape faults from a fresh person's groups. | candidate |
+
+## Checking things you built or set up › Seeing your own work with fresh eyes › Getting a first look from a fresh person
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Let them look first](743bf501-let-them-look-first.md) | Get a fresh person's own view before you give yours. | candidate |
 
 ## Checking your grasp of an idea
 
