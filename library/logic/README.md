@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 45 procedures
+[← Library](../README.md) · 46 procedures
 
 ## General
 
@@ -107,6 +107,12 @@
 |---|---|---|
 | [Drop the weaker twin](e050b19c-drop-the-weaker-twin.md) | Pick which near copy to remove. | candidate |
 | [Test two spots for one reason](aa0944ea-test-two-spots-for-one-reason.md) | Spot near-copy search spots. | candidate |
+
+## Planning a fair search for the case › Picking search spots › Spotting near-copy spots
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Drop the spot that adds no new find](c151f930-drop-the-spot-that-adds-no-new-find.md) | Pick which of two spots to skip when one can hold all the other's kinds of things. | candidate |
 
 ## Planning a fair search for the case › Setting stop rules
 

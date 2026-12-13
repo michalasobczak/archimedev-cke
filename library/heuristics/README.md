@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 45 procedures
+[← Library](../README.md) · 47 procedures
 
 ## General
 
@@ -136,6 +136,13 @@
 |---|---|---|
 | [Check the unit behind the claim](e5bb8a59-check-the-unit-behind-the-claim.md) | Check if the claim and the second count use the same unit or a stable link. | candidate |
 | [Drop counts with steps bigger than the claim](a113fd5f-drop-counts-with-steps-bigger-than-the-claim.md) | Find a second count that moves in big steps and cannot show a small change. | candidate |
+
+## Telling real change from normal ups and downs › Picking a second signal › Fitting a second count to the claimed size › Matching units before predicting
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Cross-check with two links](8e0dcca6-cross-check-with-two-links.md) | Check one count with two links. | candidate |
+| [Test link with past pairs](fbdd5f1f-test-link-with-past-pairs.md) | Check if the link between two counts is steady. | candidate |
 
 ## Telling real change from normal ups and downs › Picking a second signal › Fitting a second count to the claimed size › Spotting counts that cannot move
 

@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 44 procedures
+[← Library](../README.md) · 46 procedures
 
 ## General
 
@@ -75,6 +75,12 @@
 |---|---|---|
 | [Ask and mark saw or heard](6b74a562-ask-and-mark-saw-or-heard.md) | Find if a speaker saw an event or only heard about it. Record the answer in a short label. | candidate |
 
+## Source tags when learning › Spoken source labels › Sight or sound checks › Weak claim checks
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Ask for one sense detail](87110f90-ask-for-one-sense-detail.md) | Test a vague claim with one clear sight or sound detail, then check if the answer is specific. | candidate |
+
 ## Source tags when learning › Spoken source labels › Spoken version checks
 
 | Procedure | Purpose | Status |
@@ -114,6 +120,12 @@
 |---|---|---|
 | [List the acts, then name each doer](4a1e5514-list-the-acts-then-name-each-doer.md) | Keep each act in a document with its own person, so a signature does not cover writing. | candidate |
 | [Read what the signature says](4bbe4a23-read-what-the-signature-says.md) | Find the claim a signature makes, so you give the signer only that claim. | candidate |
+
+## Source tags when learning › Written source labels › Signer and writer roles › Witness signature roles
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Test for a promise](f5493e76-test-for-a-promise.md) | A witness usually promises nothing in the deal. Check if a promise is tied to the third name. | candidate |
 
 ## Source tags when learning › Written source labels › Signing for another person
 
