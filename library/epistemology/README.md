@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 43 procedures
+[← Library](../README.md) · 46 procedures
 
 ## General
 
@@ -42,6 +42,14 @@
 |---|---|---|
 | [Find the record a role would touch](28c1e09b-find-the-record-a-role-would-touch.md) | Judge access by the papers or screens a job uses. | candidate |
 | [Match the job task to the exact fact](20f7744b-match-the-job-task-to-the-exact-fact.md) | Judge if a job lets a person know the exact fact. | candidate |
+
+## Judging what other people tell you › Job and link checks › Role access in time and place
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Add travel time to the shift end](0d98fa41-add-travel-time-to-the-shift-end.md) | Check if travel time blocks a claimed place after a shift. | candidate |
+| [Check the event place against the work site](d898527d-check-the-event-place-against-the-work-site.md) | Check if a person's site covers the claimed place. | candidate |
+| [Check the event time against the shift](4c79d45e-check-the-event-time-against-the-shift.md) | Check if a person's shift covers the claimed time. | candidate |
 
 ## Judging what other people tell you › Role duty and exact fact
 

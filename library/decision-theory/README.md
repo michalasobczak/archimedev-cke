@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 43 procedures
+[← Library](../README.md) · 46 procedures
 
 ## General
 
@@ -126,3 +126,11 @@
 |---|---|---|
 | [Map shared items before a name change](23db72a4-map-shared-items-before-a-name-change.md) | Find group items that may cancel or move with one name. | candidate |
 | [Save a copy before a group change](93ca6f2d-save-a-copy-before-a-group-change.md) | Keep a way back if one name change harms the rest of the group. | candidate |
+
+## Slow checks for one-way choices › Locked and changeable parts › Name change and hand-over rules › Hand-over payment
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Bundle the fee into one price](e7391641-bundle-the-fee-into-one-price.md) | Settle the fee by adding it to a single hand-over price when the new person refuses a separate fee. | candidate |
+| [Recover the fee in set parts](ca3beb0b-recover-the-fee-in-set-parts.md) | Get back a fee you paid first by taking small agreed amounts from the new person's later payments. | candidate |
+| [Split the fee by gain](38e4a62f-split-the-fee-by-gain.md) | Set a fair share of the name-change fee when the new person says no to paying all of it. | candidate |

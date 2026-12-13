@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 42 procedures
+[← Library](../README.md) · 45 procedures
 
 ## General
 
@@ -62,6 +62,14 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Take the suspect away](0f113928-take-the-suspect-away.md) | Check a suspected hidden cause by removing it and seeing if an odd case becomes normal. | candidate |
+
+## Deciding what one broken case proves › Finding why the case is different › Looking for hidden conditions › Picking what to remove
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Pick the change you can undo cleanly](935a4302-pick-the-change-you-can-undo-cleanly.md) | Choose the suspect to undo first when some changes are hard to put back exactly. | candidate |
+| [Test the one others need first](3397dff3-test-the-one-others-need-first.md) | Pick the first suspect to test when one thing must work for the others to matter. | candidate |
+| [Test the suspect that explains most signs](ba8bf7f1-test-the-suspect-that-explains-most-signs.md) | Pick the suspect that fits the most things that went wrong, so one test can explain them all. | candidate |
 
 ## Deciding what one broken case proves › Finding why the case is different › Testing stuck suspects
 
