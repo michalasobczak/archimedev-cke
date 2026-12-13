@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 47 procedures
+[← Library](../README.md) · 48 procedures
 
 ## General
 
@@ -150,3 +150,9 @@
 |---|---|---|
 | [Find a count's top limit](ef753f46-find-a-count-s-top-limit.md) | Find the highest value a count can show. | candidate |
 | [Reject a rise past the top limit](3776439e-reject-a-rise-past-the-top-limit.md) | Drop a count that cannot reach a claimed new level. | candidate |
+
+## Telling real change from normal ups and downs › Picking a second signal › Fitting a second count to the claimed size › Turning claim words into a size band
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Set the smallest and largest it could mean](22a69413-set-the-smallest-and-largest-it-could-mean.md) | Turn a loose size word into a low and high times change. | candidate |

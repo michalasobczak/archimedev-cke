@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 48 procedures
+[← Library](../README.md) · 49 procedures
 
 ## General
 
@@ -56,6 +56,12 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Separate reach from change](0261def6-separate-reach-from-change.md) | Check if a job can open the exact place and also normally changes the value there. | candidate |
+
+## Judging what other people tell you › Travel gap checks
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check trip time with distance and speed](c712b01d-check-trip-time-with-distance-and-speed.md) | Find the least trip time and test a claim. | candidate |
 
 ## Matching how sure you are to the evidence
 
