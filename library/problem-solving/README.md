@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 46 procedures
+[← Library](../README.md) · 49 procedures
 
 ## General
 
@@ -134,6 +134,14 @@
 |---|---|---|
 | [Drop the far number, then split the pair](6a9f8ac5-drop-the-far-number-then-split-the-pair.md) | Set a first trial mark from three numbers when one sits far from the other two. | candidate |
 | [Use the middle of three numbers](941fb2db-use-the-middle-of-three-numbers.md) | Set a first trial mark from three numbers when none is clearly wrong. | candidate |
+
+## Setting a measurable pass mark › Trial pass marks from mixed numbers › First mark from three numbers › Break a tie when both gaps are equal
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Drop the high score](5779980d-drop-the-high-score.md) | Break an equal-gap tie toward caution when a bad case passing is worse. | candidate |
+| [Drop the middle score](9f76636e-drop-the-middle-score.md) | Pick the middle value when three scores have equal gaps and one must go. | candidate |
+| [Test a near-mark case](75463f95-test-a-near-mark-case.md) | Use one known near-mark case to choose between two equal-gap drops. | candidate |
 
 ## Testing a target before work
 
