@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 47 procedures
+[← Library](../README.md) · 48 procedures
 
 ## General
 
@@ -70,6 +70,12 @@
 | [Count empty slots in a full tray](0d3bd4e9-count-empty-slots-in-a-full-tray.md) | Check a part count by subtracting empty slots from a known full count. | candidate |
 | [Recount in tens before you search](83a25677-recount-in-tens-before-you-search.md) | Check a part count by counting the same pile again in groups of ten. | candidate |
 | [Use sealed packs as groups](0e0bd4f7-use-sealed-packs-as-groups.md) | Check a count by using sealed packs with printed counts as ready groups. | candidate |
+
+## Checking things you built or set up › Checking a build against its plan › What leftover parts mean
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Trace the last step that uses the part](291075ed-trace-the-last-step-that-uses-the-part.md) | Find a skipped step by checking the last plan steps that use a leftover part. | candidate |
 
 ## Checking things you built or set up › Seeing your own work with fresh eyes
 

@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 46 procedures
+[← Library](../README.md) · 48 procedures
 
 ## General
 
@@ -128,6 +128,13 @@
 | [Share time across checks](f9cb723a-share-time-across-checks.md) | Keep a count-and-time stop fair when checks are slow. | candidate |
 | [Stop after two slow checks](03347b01-stop-after-two-slow-checks.md) | Use slow checks as a second stop. | candidate |
 | [Stop when time left is short](b5ab0f90-stop-when-time-left-is-short.md) | Avoid starting a check you cannot finish in time. | candidate |
+
+## Planning a fair search for the case › Setting stop rules › Setting stop points for rough words
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Let the best case set the stop](55845724-let-the-best-case-set-the-stop.md) | Find when later cases cannot save a rough claim. | candidate |
+| [Wait for a fair count before you stop](e4b65165-wait-for-a-fair-count-before-you-stop.md) | Keep a rough-word check from ending on too few cases. | candidate |
 
 ## Reasoning with if-then and all-some rules
 
