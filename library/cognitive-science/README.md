@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 41 procedures
+[← Library](../README.md) · 42 procedures
 
 ## General
 
@@ -80,6 +80,12 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Two speaker lines](f29eef10-two-speaker-lines.md) | Keep two spoken claims apart on one point. | candidate |
+
+## Source tags when learning › Spoken source labels › Spoken version checks › Split hold records
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Open conflict line](b396ab45-open-conflict-line.md) | Show that two separate records disagree, without mixing their facts. | candidate |
 
 ## Source tags when learning › Spoken source labels › Spoken version checks › Split type checks
 

@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 41 procedures
+[← Library](../README.md) · 42 procedures
 
 ## General
 
@@ -43,6 +43,12 @@
 |---|---|---|
 | [Group tool tasks](a4d1cf8c-group-tool-tasks.md) | Put all tasks that need the tool in one block after the wait. | candidate |
 | [Take tasks off the tool](18002d53-take-tasks-off-the-tool.md) | Cut tasks that need the busy tool by finding a safe other way. | candidate |
+
+## Ordering the parts of a plan › Working around shared waits › Fair turns for a tool
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Short job jump check](c772a782-short-job-jump-check.md) | Decide if a short job can go first. | candidate |
 
 ## Setting a measurable pass mark
 

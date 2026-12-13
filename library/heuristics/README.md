@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 41 procedures
+[← Library](../README.md) · 43 procedures
 
 ## General
 
@@ -46,6 +46,13 @@
 |---|---|---|
 | [Compare cases by rank](b9f7069f-compare-cases-by-rank.md) | Compare type rules when two places use different scales. | candidate |
 | [Pair closest cases](0f144369-pair-closest-cases.md) | Compare type rules with no shared cases. | candidate |
+
+## Checking place fit › Checking case types › Checking type rules › Many-type checks
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check every type pair once](14c49020-check-every-type-pair-once.md) | Make sure no pair of many type names is left untested. | candidate |
+| [Compare type counts side by side](fb45e3f2-compare-type-counts-side-by-side.md) | Spot hidden type mismatches across many types before testing cases. | candidate |
 
 ## Checking place fit › Checking case types › Checking type rules › Two-clue type checks
 
