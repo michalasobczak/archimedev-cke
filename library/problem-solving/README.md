@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 49 procedures
+[← Library](../README.md) · 52 procedures
 
 ## General
 
@@ -49,6 +49,14 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Short job jump check](c772a782-short-job-jump-check.md) | Decide if a short job can go first. | candidate |
+
+## Ordering the parts of a plan › Working around shared waits › Ready work for the tool
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Build a start tray](5dcccbc8-build-a-start-tray.md) | Check and place all items the tool needs, so its run does not stop for a missing item. | candidate |
+| [Fill one load, hold the rest](a3f65b74-fill-one-load-hold-the-rest.md) | Cut a ready batch to one full tool load, so the first run starts full and no part waits inside. | candidate |
+| [Group items by one setting](2d4c898d-group-items-by-one-setting.md) | Prepare items that share one tool setting, so the tool starts at once. A setting is how the tool is fixed for a run. | candidate |
 
 ## Ordering the parts of a plan › Working around shared waits › Wait changes
 
