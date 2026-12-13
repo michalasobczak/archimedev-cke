@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 44 procedures
+[← Library](../README.md) · 47 procedures
 
 ## General
 
@@ -141,6 +141,14 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Match senses to your place](423bf52e-match-senses-to-your-place.md) | Test if sounds, smells, or touches could reach you there. | candidate |
+
+## Memory reliability checks › Memory viewpoint clues › Body clues in a memory
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Feel the object in your hand](0ac4886b-feel-the-object-in-your-hand.md) | Use hand grip to check if your own body did an action. | candidate |
+| [Find the foot that held you](9ca6a084-find-the-foot-that-held-you.md) | Use foot stance and balance to check if your own body did an action. | candidate |
+| [Match the effort to the load](fa5a2490-match-the-effort-to-the-load.md) | Use muscle effort to check if your own body did an action. | candidate |
 
 ## Memory reliability checks › Source labels for memory details
 

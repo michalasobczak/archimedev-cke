@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 44 procedures
+[← Library](../README.md) · 46 procedures
 
 ## General
 
@@ -49,6 +49,13 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Short job jump check](c772a782-short-job-jump-check.md) | Decide if a short job can go first. | candidate |
+
+## Ordering the parts of a plan › Working around shared waits › Wait changes
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Check and switch when free time is unsure](07486905-check-and-switch-when-free-time-is-unsure.md) | Act well when a shared tool may be free at more than one time. | candidate |
+| [Move tool work into early free time](73e8aea6-move-tool-work-into-early-free-time.md) | Use a shared tool when it frees early. A shared tool is a thing many people need, like a room. | candidate |
 
 ## Setting a measurable pass mark
 
