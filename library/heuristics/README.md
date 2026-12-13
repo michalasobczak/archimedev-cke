@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 43 procedures
+[← Library](../README.md) · 45 procedures
 
 ## General
 
@@ -108,6 +108,13 @@
 |---|---|---|
 | [Match the counting unit before you divide](4dd24ccf-match-the-counting-unit-before-you-divide.md) | Stop a rate from looking big because units differ. | candidate |
 | [Turn each gain into a percent of its start](283f8c5d-turn-each-gain-into-a-percent-of-its-start.md) | Compare change when places differ in size. | candidate |
+
+## Telling real change from normal ups and downs › Comparing change across places › Comparing places of different size › Picking a fair size number
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Remove double-counted people](c6f3d3cf-remove-double-counted-people.md) | Check the size number counts each person once. | candidate |
+| [Same period top and bottom](c35208ca-same-period-top-and-bottom.md) | Check the claim and size number use the same time. | candidate |
 
 ## Telling real change from normal ups and downs › Comparing change across places › Comparing places of different size › Turning a rate gap into real cases
 
