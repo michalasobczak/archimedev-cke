@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 46 procedures
+[← Library](../README.md) · 48 procedures
 
 ## General
 
@@ -110,6 +110,13 @@
 | [Aim the sensing part at the target](3fa5d4c8-aim-the-sensing-part-at-the-target.md) | Check that the part that feels or sees faces or touches the right thing. | candidate |
 | [Check the number against stated limits](9aa79116-check-the-number-against-stated-limits.md) | Check that a reading is inside the device's stated limits. | candidate |
 | [Wait for a steady ready state](49798f65-wait-for-a-steady-ready-state.md) | Check that power is on and the device has settled before use. | candidate |
+
+## Matching how sure you are to the evidence › Tool readings › Checking device setup and limits › Sensing part and target fit
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Match the view to the target](594ee2c3-match-the-view-to-the-target.md) | Stop a wide view from mixing the target with nearby things. | candidate |
+| [Test the path with a block](28cc5938-test-the-path-with-a-block.md) | See if the reading really comes through the open path. | candidate |
 
 ## Matching how sure you are to the evidence › Tool readings › Handling rough device numbers
 

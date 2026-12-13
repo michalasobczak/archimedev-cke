@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 46 procedures
+[← Library](../README.md) · 48 procedures
 
 ## General
 
@@ -69,6 +69,13 @@
 | [Find what starts notice](ed41b837-find-what-starts-notice.md) | Find the event that starts a notice period. | candidate |
 | [Move notice start past a closed day](9bd73547-move-notice-start-past-a-closed-day.md) | Find the true start when notice arrives on a closed day. | candidate |
 | [Use the later start date](28e97eb8-use-the-later-start-date.md) | Avoid short notice when two start dates are possible. | candidate |
+
+## Exit terms in deals › Notice start rules › Counted arrival for notices
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Use a fixed wait to set receipt](99f0740f-use-a-fixed-wait-to-set-receipt.md) | Find the receipt date when the rule gives a fixed wait and no one signs. | candidate |
+| [Use the first delivery record](8f12f40d-use-the-first-delivery-record.md) | Set receipt from the first proof the item reached the address when no one signs. | candidate |
 
 ## Exit terms in deals › Notice timing
 
