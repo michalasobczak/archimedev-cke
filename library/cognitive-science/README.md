@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 42 procedures
+[← Library](../README.md) · 44 procedures
 
 ## General
 
@@ -135,3 +135,10 @@
 |---|---|---|
 | [Mark a weak tag and check it](43c1d522-mark-a-weak-tag-and-check-it.md) | Stop a fact with an unclear source from looking sure. | candidate |
 | [Write a tag key at the top](ad1e40fa-write-a-tag-key-at-the-top.md) | Keep short tags clear in a longer note. | candidate |
+
+## Source tags when learning › Written tags for new facts › Tags for numbers and dates
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Keep both sources when a value changes](d2ea776b-keep-both-sources-when-a-value-changes.md) | Save the old and new number with their own sources when a price, time or date changes. | candidate |
+| [Tag a worked-out number](6e565401-tag-a-worked-out-number.md) | Stop a total or changed time from looking like a number you read or heard. | candidate |
