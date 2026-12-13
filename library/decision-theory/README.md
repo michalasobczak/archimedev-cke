@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 48 procedures
+[← Library](../README.md) · 49 procedures
 
 ## General
 
@@ -61,6 +61,12 @@
 |---|---|---|
 | [Check which event sets the fee date](06fa1d06-check-which-event-sets-the-fee-date.md) | Find if a fee follows leave or notice. | candidate |
 | [Mark the fee change date](efde8b68-mark-the-fee-change-date.md) | Find the exact day a fee changes. | candidate |
+
+## Exit terms in deals › Exit date effects › Deposit change dates
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Map deposit parts to dates](e11b3fd0-map-deposit-parts-to-dates.md) | Find which deposit part changes on which date. | candidate |
 
 ## Exit terms in deals › Notice start rules
 

@@ -2,4 +2,11 @@
 
 # Basic Reasoning
 
-[← Library](../README.md) · 0 procedures
+[← Library](../README.md) · 2 procedures
+
+## Ordering and queues
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Find line places](f4dd4621-find-line-places.md) | Name first, last, and middle in a line. | candidate |
+| [Numbered line update](a1b3f644-numbered-line-update.md) | Keep places right when one person leaves or joins a line. | candidate |

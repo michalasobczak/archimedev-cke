@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 48 procedures
+[← Library](../README.md) · 49 procedures
 
 ## General
 
@@ -113,6 +113,12 @@
 |---|---|---|
 | [Split page claims from quotes](957a16e2-split-page-claims-from-quotes.md) | Separate a page's claims from borrowed words. | candidate |
 | [Use the verb before the quote](adf9c385-use-the-verb-before-the-quote.md) | Judge a page's claim by its quote verb. | candidate |
+
+## Source tags when learning › Written source labels › Quoted claims in documents › Reporting verbs and claim strength
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Lower a strong word without proof](63e1271d-lower-a-strong-word-without-proof.md) | Stop treating 'confirms' as fact without a shown check. | candidate |
 
 ## Source tags when learning › Written source labels › Signer and writer roles
 
