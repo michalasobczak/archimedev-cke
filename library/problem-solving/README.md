@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 40 procedures
+[← Library](../README.md) · 41 procedures
 
 ## General
 
@@ -59,6 +59,12 @@
 | [Round a fault count down](6b9a60ac-round-a-fault-count-down.md) | Keep a pass mark strict when a scaled fault count is not whole. | candidate |
 | [Scale a fault rate, then cap faults](dc4722be-scale-a-fault-rate-then-cap-faults.md) | Set a fair mark for big or small cases. A fault rate is the allowed bad share. | candidate |
 | [Use a full check for a tiny case](ac27ace5-use-a-full-check-for-a-tiny-case.md) | Set a mark when a case is too small for a fault rate. | candidate |
+
+## Setting a measurable pass mark › Fair pass marks for different cases › Tiny cases with a fault rate
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Test one more fault](00ca18ff-test-one-more-fault.md) | Decide when a tiny case cannot support a fault rate (allowed share of bad items). | candidate |
 
 ## Setting a measurable pass mark › Handling more than two bad results
 

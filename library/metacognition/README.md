@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 39 procedures
+[← Library](../README.md) · 42 procedures
 
 ## General
 
@@ -98,6 +98,14 @@
 | [Have each person write their own line](7266c51f-have-each-person-write-their-own-line.md) | Make each person's part clear in a group promise. | candidate |
 | [Make one master list for the group promise](c51c0500-make-one-master-list-for-the-group-promise.md) | Give a group one master list (one full copy) of a promise, so all parts can be checked later. | candidate |
 | [Run a final check with the list](0bc818e2-run-a-final-check-with-the-list.md) | Let one person check every part of a group promise after the work ends. | candidate |
+
+## Keeping track of plans and promises › Promises made in a group › Whole-promise checks › Parts with two owners
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Count names per line](55f68d7e-count-names-per-line.md) | Find a task two people both claim. | candidate |
+| [Pick the earlier starter](05b83131-pick-the-earlier-starter.md) | Choose one owner from two names. | candidate |
+| [Swap the second name to a helper job](76106af0-swap-the-second-name-to-a-helper-job.md) | Remove a second name and give a clear other job. | candidate |
 
 ## Keeping track of plans and promises › Promises with no clear time
 

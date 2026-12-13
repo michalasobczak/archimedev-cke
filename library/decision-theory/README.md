@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 40 procedures
+[← Library](../README.md) · 43 procedures
 
 ## General
 
@@ -46,6 +46,14 @@
 |---|---|---|
 | [List costs that follow you](6d0f4dea-list-costs-that-follow-you.md) | Find old payments that keep going after you leave early. | candidate |
 | [Price a lost benefit by use](14cba27a-price-a-lost-benefit-by-use.md) | Put a money value on a benefit you lose when you leave early. | candidate |
+
+## Exit terms in deals › Exit cost parts › Value of lost benefits
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Price a benefit by a copy you can buy alone](f8d20eb0-price-a-benefit-by-a-copy-you-can-buy-alone.md) | Set a money value on a lost benefit that has no price per use. | candidate |
+| [Set a top value by the main need](68e58e47-set-a-top-value-by-the-main-need.md) | Stop a lost benefit value from going too high by using a cheap option that meets the main need. | candidate |
+| [Split a benefit pack into priced parts](862960fb-split-a-benefit-pack-into-priced-parts.md) | Value a lost benefit that comes as a pack with no single price. | candidate |
 
 ## Exit terms in deals › Exit date effects
 

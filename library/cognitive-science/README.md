@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 40 procedures
+[← Library](../README.md) · 41 procedures
 
 ## General
 
@@ -116,6 +116,12 @@
 | [Check a signed-for line](85fcbefd-check-a-signed-for-line.md) | Decide if a signature made for another person is safe to use. | candidate |
 | [Set a three-part signature block](e4b2cdd2-set-a-three-part-signature-block.md) | Make a form that keeps signer, named person and permission apart. | candidate |
 | [Write hand, name and permission](be56bb32-write-hand-name-and-permission.md) | Record a signature made for another person. | candidate |
+
+## Source tags when learning › Written source labels › Stamp and seal roles
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Office on the mark](f2540fc9-office-on-the-mark.md) | Decide if a stamp shows an office act, not a person. | candidate |
 
 ## Source tags when learning › Written tags for new facts
 
