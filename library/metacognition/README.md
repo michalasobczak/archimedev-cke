@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 42 procedures
+[← Library](../README.md) · 44 procedures
 
 ## General
 
@@ -26,6 +26,13 @@
 | [Book the shared tool](86266d79-book-the-shared-tool.md) | Reserve a tool for step one. | candidate |
 | [Clear the shared space](3e26fff3-clear-the-shared-space.md) | Make a work area free. | candidate |
 | [Use the wait for other steps](e8662c05-use-the-wait-for-other-steps.md) | Do steps that need no shared item. | candidate |
+
+## Checking instructions before you start › Finding setup steps left out › Setup that needs another person or a yes
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Match the yes to the plan](c201ba4f-match-the-yes-to-the-plan.md) | Check that a yes covers the exact person, thing, place and time before you count it as ready. | candidate |
+| [Split the doer from the yes-giver](9d794ffb-split-the-doer-from-the-yes-giver.md) | Split one setup step into the worker and the person who must agree, so you ask both before the task. | candidate |
 
 ## Checking instructions before you start › Finding setup steps left out › Setup that needs time
 

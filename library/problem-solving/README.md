@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 42 procedures
+[← Library](../README.md) · 44 procedures
 
 ## General
 
@@ -93,6 +93,13 @@
 |---|---|---|
 | [Cap a loose rule with the user need](63c78fb7-cap-a-loose-rule-with-the-user-need.md) | Set a pass mark (lowest done result) when a rule or past case is looser than the user's real need. | candidate |
 | [Check a mixed pass mark on a past case](ad8db511-check-a-mixed-pass-mark-on-a-past-case.md) | Stop a past case from loosening a pass mark made from a rule and a user need. | candidate |
+
+## Setting a measurable pass mark › Pass marks from mixed sources › Past case as a warning
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Keep only old parts that still fit](015c5f77-keep-only-old-parts-that-still-fit.md) | Save useful parts of an old case while dropping its low result, so it cannot lower the pass mark. | candidate |
+| [Replace an old case with fresh results](ee2abc4d-replace-an-old-case-with-fresh-results.md) | Use a few current results in place of an old low case, so the pass mark rests on today. | candidate |
 
 ## Setting a measurable pass mark › Pass marks without a good sample
 
