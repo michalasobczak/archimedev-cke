@@ -5,6 +5,8 @@ import copy
 import json
 import threading
 import unittest
+
+from cke.schema import DOMAINS
 from unittest.mock import patch
 
 from cke import backends
@@ -24,7 +26,7 @@ class LibraryTest(unittest.TestCase):
         self.document = pilot.library()
 
     def test_seed_and_json_roundtrip_with_untrusted_validation(self):
-        self.assertEqual(len(self.repo.domains()), 7)
+        self.assertEqual(len(self.repo.domains()), len(DOMAINS))
         self.document["recipes"][0]["validation_status"] = "validated"
         self.document["recipes"][0]["validation_records"] = [{"passed": True}]
         self.repo.import_library(self.document)
@@ -62,7 +64,7 @@ class LibraryTest(unittest.TestCase):
         self.repo.import_library(self.document)
         tree = self.repo.knowledge_tree()
         self.assertEqual(tree["procedure_count"], 3)
-        self.assertEqual((tree["topics_with_procedures"], tree["topic_count"]), (1, 8))
+        self.assertEqual((tree["topics_with_procedures"], tree["topic_count"]), (1, len(DOMAINS) + 1))
 
     def test_failed_import_is_atomic_including_new_domains(self):
         self.document["domains"] = [{"id": "new-domain", "parent_id": None, "name": "New domain"}]
@@ -70,7 +72,7 @@ class LibraryTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unknown domain"):
             self.repo.import_library(self.document)
         self.assertEqual(self.repo.recipes()["total"], 0)
-        self.assertEqual(len(self.repo.domains()), 7)
+        self.assertEqual(len(self.repo.domains()), len(DOMAINS))
 
     def test_dry_run_writes_nothing_and_conflicting_revision_never_overwrites(self):
         self.assertEqual(len(self.repo.import_library(self.document, dry_run=True)["added"]), 3)

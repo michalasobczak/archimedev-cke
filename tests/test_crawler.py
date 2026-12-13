@@ -7,6 +7,8 @@ import tempfile
 import threading
 import unittest
 
+from cke.schema import DOMAINS
+
 from cke import backends
 from tests import seed_library as pilot
 from cke.crawler import configuration, prompt_limit, plan_prompt, extract_prompt
@@ -119,17 +121,44 @@ class CrawlTest(unittest.TestCase):
         for _, prompt in self.teacher.calls:
             self.assertLessEqual(len(prompt.encode()), prompt_limit(session["config"]))
 
-    def test_public_sessions_always_start_with_fixed_seven_domains(self):
-        from cke.schema import DOMAINS
+    def test_public_sessions_always_start_with_fixed_domains_and_seeded_basic_topics(self):
+        from cke.schema import SEED_TOPICS
         self.teacher.stop = True
         status, result = self.request("POST", "sessions", {"backend": "codex", "max_calls": 1})
         self.assertEqual(status, 202)
         session = self.finish(result["id"])
         self.assertEqual(session["config"]["domains"], [name for _, name in DOMAINS])
-        self.assertEqual(len(session["frontier"]), 7)
+        roots = [t for t in session["frontier"] if t["parent_id"] is None]
+        self.assertEqual(len(roots), len(DOMAINS))
+        seeded = [t for t in session["frontier"] if t["root_id"] == "basic-reasoning" and t["depth"] == 1]
+        self.assertEqual([t["name"] for t in seeded], [name for name, _ in SEED_TOPICS["basic-reasoning"]])
         status, result = self.request("POST", "sessions", {"backend": "codex", "domains": ["Custom"]})
         self.assertEqual(status, 400)
         self.assertIn("fixed", result["error"])
+
+    def test_basic_reasoning_stays_shallow_and_allows_abstract_examples(self):
+        from cke.crawler import depth_limit, extract_prompt
+        config = configuration({"backend": "codex", "max_depth": 4})
+        self.assertEqual(depth_limit(config, "basic-reasoning"), 1)
+        self.assertEqual(depth_limit(config, "logic"), 4)
+        self.assertEqual(depth_limit(dict(config, max_depth=0), "basic-reasoning"), 0)
+        plan = {"topic_id": "t", "gap": "g", "reason": "r"}
+        self.assertIn("people A, B and C", extract_prompt(config, plan, {"root_id": "basic-reasoning"}))
+        self.assertNotIn("people A, B and C", extract_prompt(config, plan, {"root_id": "logic"}))
+
+    def test_continuation_adds_a_new_domain_without_dropping_pending_work(self):
+        old = [name for i, name in DOMAINS if i != "basic-reasoning"]
+        store = self.api.cke.crawl_store
+        first = store.create(configuration({"backend": "codex", "domains": old, "max_depth": 2}))
+        store.transition(first, "running")
+        store.transition(first, "budget_exhausted")
+        second = store.create(configuration({"backend": "codex", "domains": [n for _, n in DOMAINS], "max_depth": 2}),
+                              continuation=first)
+        session = store.session(second)
+        self.assertEqual(session["log"][0]["type"], "continued")
+        roots = sorted(t["root_id"] for t in session["frontier"] if t["parent_id"] is None)
+        self.assertEqual(roots, sorted(i for i, _ in DOMAINS))
+        self.assertEqual(sum(t["root_id"] == "basic-reasoning" and t["depth"] == 1 for t in session["frontier"]), 12)
 
     def test_removing_session_is_reversible_and_keeps_procedures(self):
         key = self.start(dict(self.config, max_depth=0))
@@ -175,7 +204,7 @@ class CrawlTest(unittest.TestCase):
                 self.assertEqual(data["configuration"]["backend"], "opencode")
                 self.assertEqual(data["configuration"]["model"], settings["model"])
                 self.assertEqual(data["configuration"]["max_calls"], 40)
-                self.assertEqual(len(data["configuration"]["domains"]), 7)
+                self.assertEqual(len(data["configuration"]["domains"]), len(DOMAINS))
                 self.assertEqual(data["model_preferences"]["codex"], "other-model")
                 self.assertEqual(data["model_preferences"]["opencode"], settings["model"])
             finally:
@@ -326,9 +355,9 @@ class CrawlTest(unittest.TestCase):
         status, tree = self.request("GET", "tree")
         self.assertEqual(status, 200)
         self.assertEqual(tree["procedure_count"], 3)
-        self.assertEqual(tree["topic_count"], 9)  # Seven roots and two discovered subtopics.
+        self.assertEqual(tree["topic_count"], len(DOMAINS) + 2)  # The roots and two discovered subtopics.
         self.assertEqual(tree["explored_count"], 3)
-        self.assertEqual(tree["unexplored_count"], 6)
+        self.assertEqual(tree["unexplored_count"], len(DOMAINS) - 1)
         self.assertEqual(tree["covered_count"], 0)
         root = next(node for node in tree["domains"] if node["id"] == "logic")
         self.assertEqual(root["topic_count"], 3)
@@ -368,11 +397,11 @@ class CrawlTest(unittest.TestCase):
         self.teacher.stop = True
         self.finish(self.start())
         tree = self.api.cke.repo.knowledge_tree()
-        self.assertEqual(tree["topic_count"], 7)
+        self.assertEqual(tree["topic_count"], len(DOMAINS))
         self.assertEqual(tree["covered_count"], 1)
         self.assertEqual(tree["topics_with_procedures"], 0)
         self.assertEqual(tree["explored_count"], 0)
-        self.assertEqual(tree["unexplored_count"], 6)
+        self.assertEqual(tree["unexplored_count"], len(DOMAINS) - 1)
         self.assertEqual(tree["procedure_count"], 0)
 
     def test_duplicate_procedures_are_skipped_without_losing_recursion(self):

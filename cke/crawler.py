@@ -10,7 +10,7 @@ import threading
 import time
 
 from . import models
-from .schema import DOMAINS
+from .schema import DOMAIN_DEPTH, DOMAINS, ELEMENTARY_DOMAINS
 
 ACTIVE = ("queued", "running", "pausing", "stopping")
 RESUMABLE = ("paused", "interrupted", "failed")
@@ -59,6 +59,11 @@ def configuration(value):
     if out["output_tokens"] >= out["context_tokens"]:
         raise ValueError("output_tokens must leave room for the prompt")
     return out
+
+
+def depth_limit(config, root_id):
+    """The deepest topic level a root may reach in this session."""
+    return min(config["max_depth"], DOMAIN_DEPTH.get(root_id, config["max_depth"]))
 
 
 def prompt_limit(config):
@@ -155,6 +160,11 @@ def extract_prompt(config, plan, context):
         "At the depth limit, subdomains must be empty. Empty recipes/subdomains are valid for a covered topic. "
         "Return only JSON matching this structure: " + models.dumps(example)
     )
+    if context.get("root_id") in ELEMENTARY_DOMAINS:
+        instruction += (" This domain holds the most basic reasoning moves, the kind you would teach a child: counting, "
+                        "ordering, tracking a state, splitting a task into steps, asking, checking. Keep each procedure "
+                        "elementary and general, never tied to one field. The worked example may be an abstract puzzle "
+                        "with people A, B and C, objects, letters, numbers, directions or dates instead of an everyday situation.")
     if "previous_attempt" in plan:
         instruction += " Read previous_attempt. Look for a materially different method in this topic. Return empty lists if it is covered."
     value = instruction + "\n\nChosen gap:\n" + models.dumps(plan) + "\n\nRelated knowledge:\n" + models.dumps(context)

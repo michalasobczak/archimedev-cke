@@ -79,7 +79,7 @@ class Controller:
             from .schema import DOMAINS
             fixed_domains = [name for _, name in DOMAINS]
             if "domains" in data and data["domains"] != fixed_domains:
-                raise ValueError("starting domains are fixed to the seven CKE domains")
+                raise ValueError("starting domains are fixed to the CKE domains")
             data["domains"] = fixed_domains
             # Freeze the resolved configured model so a resume cannot silently change it.
             if data.get("backend", "codex") != "ollama" and not data.get("model"):

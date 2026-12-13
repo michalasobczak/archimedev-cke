@@ -1,6 +1,6 @@
 # archimedev-cke — Cognitive Knowledge Engine
 
-CKE extracts cognitive procedures from a language model and distills them into a versioned library. It covers seven fixed starting domains:
+CKE extracts cognitive procedures from a language model and distills them into a versioned library. It covers eight fixed starting domains:
 
 1. Cognitive Science
 2. Decision Theory
@@ -9,6 +9,7 @@ CKE extracts cognitive procedures from a language model and distills them into a
 5. Heuristics
 6. Metacognition
 7. Problem-Solving Methodology
+8. Basic Reasoning (elementary moves such as counting, ordering and checking; twelve seeded topics, one level deep)
 
 This repository has only the extractor/distiller, taken from Archimedev. It does not include the chat application, conversation runs, lessons, agents, benchmarks or paired-trial experiments.
 
@@ -40,3 +41,4 @@ Each change is specified in [specs/](specs/) using the fixed CDD structure. What
 | [002](specs/002-standalone-cke-repository.md) | Standalone CKE repository | Delivered (v0.13.0, 2026-12-10); manual gate pending |
 | [003](specs/003-markdown-library-mirror.md) | Markdown library mirror | Delivered (2026-12-11); manual gate pending |
 | [004](specs/004-paired-reasoning-benchmark.md) | Paired reasoning benchmark (4B model with and without CKE) | In progress (2026-12-11) |
+| [005](specs/005-basic-reasoning-domain.md) | Basic Reasoning domain | Delivered (2026-12-13); live gate pending |

@@ -29,6 +29,8 @@ class DomainBalanceTest(unittest.TestCase):
         self.store = self.api.cke.crawl_store
         self.config = configuration({"backend": "codex", "domains": [name for _, name in DOMAINS],
                                      "max_depth": 0, "max_calls": 4, "recipes_per_node": 1})
+        # Reopening and catch-up order among the original seven roots (no empty eighth root).
+        self.seven = configuration(dict(self.config, domains=[n for i, n in DOMAINS if i != "basic-reasoning"]))
 
     def test_each_available_domain_gets_one_turn_per_round_across_rollovers(self):
         crawler = self.api.cke.crawler
@@ -40,17 +42,19 @@ class DomainBalanceTest(unittest.TestCase):
             session = self.store.session(key)
             self.assertEqual(session["state"], "budget_exhausted", session["error"])
             turns.extend(e["data"]["balance"] for e in session["log"] if e["type"] == "planned")
-            if len(turns) >= 14:
+            if len(turns) >= 2 * len(DOMAINS):
                 break
         self.assertGreaterEqual(len(turns), 14)
+        size = len(DOMAINS)
+        self.assertGreaterEqual(len(turns), 2 * size)
         for number in (1, 2):
-            group = turns[(number - 1) * 7:number * 7]
+            group = turns[(number - 1) * size:number * size]
             self.assertCountEqual([t["root_id"] for t in group], [root for root, _ in DOMAINS])
             self.assertEqual({t["round"] for t in group}, {number})
 
     def test_thin_done_domain_reopens_with_backoff_across_sessions(self):
         self.api.cke.repo.import_library(pilot.library())
-        key = self.store.create(self.config)
+        key = self.store.create(self.seven)
         self.store.transition(key, "running")
 
         def mark_root(domain, state):
@@ -64,7 +68,7 @@ class DomainBalanceTest(unittest.TestCase):
         mark_root("cognitive-science", "done")
         mark_root("decision-theory", "covered")
         self.assertTrue(reopen())
-        view = self.store.planning_view(key, self.config)
+        view = self.store.planning_view(key, self.seven)
         self.assertEqual(view["balance"], {"root_id": "cognitive-science", "round": 1, "saved": 0,
                                            "mode": "catch_up", "target": 1})
         self.assertEqual({t["root_id"] for t in view["pending_topics"]}, {"cognitive-science"})
@@ -72,7 +76,7 @@ class DomainBalanceTest(unittest.TestCase):
         mark_root("cognitive-science", "done")
         self.assertTrue(reopen())
         self.store.transition(key, "budget_exhausted")
-        key = self.store.create(self.config, continuation=key)
+        key = self.store.create(self.seven, continuation=key)
         self.store.transition(key, "running")
         mark_root("cognitive-science", "done")
         self.assertFalse(reopen())
@@ -82,14 +86,14 @@ class DomainBalanceTest(unittest.TestCase):
 
     def test_finished_populated_domain_stays_in_rotation_while_others_have_work(self):
         self.api.cke.repo.import_library(pilot.library())
-        key = self.store.create(self.config)
+        key = self.store.create(self.seven)
         self.store.transition(key, "running")
         with self.store.storage.transaction() as db:
             db.execute("UPDATE cke_frontier SET state='done' WHERE session_id=? AND root_id='logic'", (key,))
         self.assertTrue(self.store.reopen_domains(key, self.store.session(key)))
         session = self.store.session(key)
         self.assertEqual(session["counts"], {"queued": 7})
-        self.assertEqual(self.store.planning_view(key, self.config)["balance"]["root_id"], "cognitive-science")
+        self.assertEqual(self.store.planning_view(key, self.seven)["balance"]["root_id"], "cognitive-science")
 
     def test_visit_in_a_descendant_counts_at_each_fork(self):
         parents = {"r": None, "a": "r", "b": "r", "aa": "a", "ab": "a", "aaa": "aa", "bb": "b"}

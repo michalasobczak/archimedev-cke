@@ -6,7 +6,8 @@ import uuid
 from collections import Counter
 
 from . import balance, models, procedure_review
-from .crawler import normalize, prompt_limit, topic_id, extract_prompt
+from .crawler import depth_limit, normalize, prompt_limit, topic_id, extract_prompt
+from .schema import SEED_TOPICS
 
 
 class CrawlStore:
@@ -38,8 +39,10 @@ class CrawlStore:
             db.execute("INSERT INTO cke_sessions(id,config,state,created_at,updated_at) VALUES (?,?,'queued',?,?)",
                        (key, models.dumps(config), now, now))
             previous = self.session(continuation) if continuation else None
-            carry = previous and (previous["procedure_review"] or previous["topic_review"] or any(t["state"] == "queued" for t in previous["frontier"])) and all(
-                previous["config"][k] == config[k] for k in ("domains", "max_depth"))
+            # A continuation may add starting domains; it keeps the pending work of the old ones.
+            carry = previous and (previous["procedure_review"] or previous["topic_review"] or any(t["state"] == "queued" for t in previous["frontier"])) and (
+                previous["config"]["max_depth"] == config["max_depth"]
+                and {normalize(d) for d in previous["config"]["domains"]} <= {normalize(d) for d in config["domains"]})
             if carry:
                 ids = {t["id"]: uuid.uuid4().hex for t in previous["frontier"]}
                 for item in previous["frontier"]:
@@ -57,11 +60,15 @@ class CrawlStore:
                         db.execute("INSERT OR REPLACE INTO cke_settings VALUES (?,?)", (phase + ":" + key, models.dumps(review)))
                 self.event(db, key, "continued", {"previous_session": continuation, "pending_topics": previous["counts"].get("queued", 0)})
             roots = {normalize(r["name"]): r["id"] for r in db.execute("SELECT id,name FROM cke_domains WHERE parent_id IS NULL")}
-            for name in ([] if carry else config["domains"]):
+            carried = {normalize(d) for d in previous["config"]["domains"]} if carry else set()
+            for name in config["domains"]:
+                if normalize(name) in carried:
+                    continue
                 domain_id = roots.get(normalize(name)) or topic_id(name)
                 db.execute("INSERT OR IGNORE INTO cke_domains(id,parent_id,name) VALUES (?,NULL,?)", (domain_id, name))
                 db.execute("INSERT INTO cke_frontier(id,session_id,domain_id,root_id,parent_id,name,focus,depth) VALUES (?,?,?,?,NULL,?,?,0)",
                            (uuid.uuid4().hex, key, domain_id, domain_id, name, "Find missing transferable cognitive procedures in " + name))
+                self._seed_topics(db, key, domain_id, config)
             self.event(db, key, "queued", {"domains": config["domains"]})
             if automatic:
                 state = dict(self.auto_state(), mode="running", current=key, reason=None)
@@ -310,9 +317,9 @@ class CrawlStore:
         # Favor procedures sharing words with the selected topic before less related ones.
         terms = set(normalize(item["name"] + " " + item["focus"]).split())
         related.sort(key=lambda d: -len(terms & set(normalize(d["name"] + " " + d["purpose"]).split())))
-        value = {"topic_id": item["id"], "path": self.path(item), "depth": item["depth"],
+        value = {"topic_id": item["id"], "root_id": item["root_id"], "path": self.path(item), "depth": item["depth"],
                  "existing_topics": [], "existing_topics_total": 0, "omitted_topics": 0,
-                 "depth_limit": config["max_depth"], "existing_procedures": [], "related_total": len(related),
+                 "depth_limit": depth_limit(config, item["root_id"]), "existing_procedures": [], "related_total": len(related),
                  "omitted_related": len(related), "scope_note": "Avoid duplicates within supplied knowledge; novelty outside it is unconfirmed."}
         value["previous_error"] = (self.last_error(item["session_id"]) or "")[:500]
         extract_prompt(config, plan, value)  # The instructions and gap must fit even without procedures.
@@ -369,6 +376,17 @@ class CrawlStore:
         scope["source_operation"] = job["source_operation"]
         return scope
 
+    def _seed_topics(self, db, key, root_id, config):
+        """Queue the fixed starting topics of a root, reusing their canonical ids."""
+        if depth_limit(config, root_id) < 1:
+            return
+        for name, focus in SEED_TOPICS.get(root_id, ()):
+            canonical = topic_id(name, root_id)
+            db.execute("INSERT OR IGNORE INTO cke_domains(id,parent_id,name) VALUES (?,?,?)", (canonical, root_id, name))
+            db.execute("INSERT OR IGNORE INTO cke_settings VALUES (?,?)",
+                       ("topic_meta:" + canonical, models.dumps({"focus": focus, "aliases": []})))
+            self._queue_canonical_topic(db, key, canonical, config)
+
     def _queue_canonical_topic(self, db, key, domain_id, config):
         """Reuse the canonical ancestry; never move a shared topic to a new parent."""
         chain, current = [], domain_id
@@ -377,7 +395,7 @@ class CrawlStore:
             chain.append(dict(row))
             current = row["parent_id"]
         chain.reverse()
-        if len(chain) - 1 > config["max_depth"]:
+        if len(chain) - 1 > depth_limit(config, chain[0]["id"]):
             return
         parent = None
         for depth, domain in enumerate(chain):
@@ -541,7 +559,7 @@ class CrawlStore:
             if documents:
                 job = {"item_id": item["id"], "documents": documents, "plan": json.loads(session["plan"])}
                 db.execute("INSERT INTO cke_settings VALUES (?,?)", ("procedure_review:" + key, models.dumps(job)))
-            candidates = parsed["subdomains"] if item["depth"] < config["max_depth"] else []
+            candidates = parsed["subdomains"] if item["depth"] < depth_limit(config, item["root_id"]) else []
             if candidates:
                 job = {"item_id": item["id"], "source_operation": operation, "candidates": candidates, "offset": 0, "catalog_hash": None}
                 pending = db.execute("SELECT value FROM cke_settings WHERE key=?", ("topic_review:" + key,)).fetchone()

@@ -8,6 +8,8 @@ import subprocess
 import tempfile
 import unittest
 
+from cke.schema import DOMAINS
+
 from cke import config, library_md
 from cke.repository_sqlite import Repository
 from cke.storage import Storage
@@ -40,12 +42,12 @@ class MirrorTest(unittest.TestCase):
         result = library_md.export(self.repo, self.out)
         self.assertIn("epistemology/assumpti-check-consequential-assumptions.md", result["written"])
         self.assertIn("README.md", result["written"])
-        self.assertEqual(len(result["written"]), 3 + 7 + 1)
+        self.assertEqual(len(result["written"]), 3 + len(DOMAINS) + 1)
         text = self.read("epistemology/assumpti-check-consequential-assumptions.md")
         self.assertTrue(text.startswith("---\nid: cke-assumptions\nrevision: 1\ndomain: epistemology\n"))
         self.assertIn("# Check consequential assumptions", text)
         self.assertIn("## Steps\n1. Write down only the premises", text)
-        self.assertIn("3 procedures in 7 domains.", self.read("README.md"))
+        self.assertIn(f"3 procedures in {len(DOMAINS)} domains.", self.read("README.md"))
         self.assertIn("(assumpti-check-consequential-assumptions.md)", self.read("epistemology/README.md"))
 
     def test_export_is_deterministic_and_removes_stale_files(self):
@@ -59,7 +61,7 @@ class MirrorTest(unittest.TestCase):
 
     def test_mirror_reexports_only_after_library_changes(self):
         mirror = library_md.LibraryMirror(self.repo, self.out)
-        self.assertEqual(len(mirror.export_if_changed()["written"]), 11)
+        self.assertEqual(len(mirror.export_if_changed()["written"]), 3 + len(DOMAINS) + 1)
         self.assertIsNone(mirror.export_if_changed())
         self.repo.import_library(revise(self.document, "cke-counterexample", purpose="Find one failing case."))
         self.assertEqual(mirror.export_if_changed()["written"],

@@ -2,6 +2,17 @@
 
 What was actually delivered, by date. Intent and scope live in [specs/](specs/).
 
+## 2026-12-13 — Basic Reasoning domain (spec 005)
+
+- Eighth starting domain `basic-reasoning` with twelve seeded topics: counting and tracking, ordering and queues, breaking a problem into steps, asking for missing information, answering with a question, finding mistakes, comparing and grouping, if-then and true or false, directions and position, time and dates, estimating and sense checks, writing down what you know.
+- The domain is one level deep (`DOMAIN_DEPTH`), and its extraction prompt allows abstract worked examples (people A/B/C, objects, numbers, directions, dates).
+- A continuation session may add starting domains and keeps the pending work of the old ones.
+- Tests: 144 pass.
+
+## 2026-12-12 — Benchmark retries (spec 004)
+
+- `cke.bench` retries network failures with backoff (5 s doubling to 60 s) for up to `--retry-for` seconds (default 30 min) before recording an error.
+
 ## 2026-12-11 — Markdown library mirror (spec 003)
 
 - Every active procedure is written to `library/<domain>/<id8>-<slug>.md`, with a README index per domain (grouped by topic) and for the whole library. Output is deterministic; stale files are removed.

@@ -7,7 +7,32 @@ DOMAINS = (
     ("metacognition", "Metacognition"),
     ("decision-theory", "Decision Theory"),
     ("problem-solving", "Problem-Solving Methodology"),
+    ("basic-reasoning", "Basic Reasoning"),
 )
+
+# Domains kept shallow on purpose: their topics are seeded and must not split further.
+DOMAIN_DEPTH = {"basic-reasoning": 1}
+
+# Elementary domains allow abstract worked examples (people A/B/C, objects, letters, numbers).
+ELEMENTARY_DOMAINS = frozenset({"basic-reasoning"})
+
+# Topics queued under a root whenever a session starts it, as (name, focus).
+SEED_TOPICS = {
+    "basic-reasoning": (
+        ("Counting and tracking", "Count items one by one, keep a running tally, and check the total at the end."),
+        ("Ordering and queues", "Put things in order, find first, last and middle, and follow swaps and queue moves."),
+        ("Breaking a problem into steps", "Split a task into small steps, do one at a time, and check each before moving on."),
+        ("Asking for missing information", "Notice what is unknown, ask one clear question at a time, and check whether the answer changes the result."),
+        ("Answering with a question", "Reply with a clarifying question when a request is vague, to find what is really asked."),
+        ("Finding mistakes", "Check each step on its own, redo a result another way, and look for a counterexample."),
+        ("Comparing and grouping", "Find what is the same and what differs, sort items, and spot the one that does not fit."),
+        ("If-then and true or false", "Apply simple rules, negate a statement, chain two rules, and decide who tells the truth."),
+        ("Directions and position", "Track left and right after turns, steps forward and back, and whether you return to the start."),
+        ("Time and dates", "Work with yesterday and tomorrow, days between dates, and shifts by a week or a month."),
+        ("Estimating and sense checks", "Round numbers, compare with an estimate, and check that a result is plausible."),
+        ("Writing down what you know", "Note known facts, keep a small state table, and tick items off to avoid losing track."),
+    ),
+}
 
 SQL = """
 CREATE TABLE IF NOT EXISTS cke_domains (

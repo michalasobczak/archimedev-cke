@@ -2,6 +2,8 @@
 import json
 import unittest
 
+from cke.schema import DOMAINS
+
 from cke import models
 from cke.crawler import configuration, parse_response, prompt_limit
 from cke.topics import parse_review
@@ -86,13 +88,13 @@ class TopicIdentityTest(unittest.TestCase):
         self.assertEqual(paused["state"], "paused")
         self.assertEqual(paused["recipes_count"], 1)
         self.assertIsNotNone(paused["topic_review"])
-        self.assertEqual(len(self.api.cke.repo.domains()), 7)
+        self.assertEqual(len(self.api.cke.repo.domains()), len(DOMAINS))
         self.teacher.block_phase = None
         self.api.cke.crawler.resume(key)
         resumed = self.finish(key)
         self.assertEqual(resumed["state"], "completed", resumed["error"])
         self.assertEqual(resumed["recipes_count"], 2)
-        self.assertEqual(len(self.api.cke.repo.domains()), 8)
+        self.assertEqual(len(self.api.cke.repo.domains()), len(DOMAINS) + 1)
         self.assertEqual(sum(phase == "extract" for phase, _ in self.teacher.calls), 2)
 
     def test_quota_between_catalogue_pages_carries_review_before_any_insertion(self):
@@ -128,7 +130,7 @@ class TopicIdentityTest(unittest.TestCase):
             return answer
         self.teacher.complete = import_during_call
         session = self.start()
-        self.assertEqual(len(self.api.cke.repo.domains()), 8)  # Only the imported topic was added.
+        self.assertEqual(len(self.api.cke.repo.domains()), len(DOMAINS) + 1)  # Only the imported topic was added.
         reviews = [op for op in session["operations"] if op["phase"] == "topic_review"]
         self.assertTrue(any(op["result"].get("stale") for op in reviews))
         self.assertTrue(any(e["type"] == "topic_reviewed" and e["data"]["canonical_id"] == "concurrent-topic" for e in session["log"]))
@@ -146,7 +148,7 @@ class TopicIdentityTest(unittest.TestCase):
             return reply
         self.teacher.complete = answer
         session = self.start()
-        self.assertEqual(len(self.api.cke.repo.domains()), 8)
+        self.assertEqual(len(self.api.cke.repo.domains()), len(DOMAINS) + 1)
         self.assertEqual(sum(e["type"] == "format_error" for e in session["log"]), 1)
 
     def test_uncertain_or_invalid_identity_never_publishes_a_topic(self):
@@ -161,7 +163,7 @@ class TopicIdentityTest(unittest.TestCase):
         self.assertEqual(session["state"], "failed")
         self.assertIn("uncertain", session["error"])
         self.assertIsNotNone(session["topic_review"])
-        self.assertEqual(len(self.api.cke.repo.domains()), 7)
+        self.assertEqual(len(self.api.cke.repo.domains()), len(DOMAINS))
         with self.assertRaisesRegex(ValueError, "outside"):
             parse_review(json.dumps({"decision": "reuse", "topic_id": "invented-id", "reason": "same"}), {"existing_topics": []})
 
