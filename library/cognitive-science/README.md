@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 46 procedures
+[← Library](../README.md) · 48 procedures
 
 ## General
 
@@ -147,6 +147,13 @@
 |---|---|---|
 | [Mark a weak tag and check it](43c1d522-mark-a-weak-tag-and-check-it.md) | Stop a fact with an unclear source from looking sure. | candidate |
 | [Write a tag key at the top](ad1e40fa-write-a-tag-key-at-the-top.md) | Keep short tags clear in a longer note. | candidate |
+
+## Source tags when learning › Written tags for new facts › Fast tags in long notes
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Park unclear tags, sweep at breaks](cf808975-park-unclear-tags-sweep-at-breaks.md) | Keep writing when a source is unclear. | candidate |
+| [Tag by speaker block](c10fca9b-tag-by-speaker-block.md) | Save time when one speaker gives many facts. | candidate |
 
 ## Source tags when learning › Written tags for new facts › Tags for numbers and dates
 
