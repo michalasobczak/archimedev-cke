@@ -2,11 +2,11 @@
 
 # Procedure library
 
-241 procedures in 9 domains.
+258 procedures in 9 domains.
 
 | Domain | Procedures |
 |---|---|
-| [Basic Reasoning](basic-reasoning/README.md) | 17 |
+| [Basic Reasoning](basic-reasoning/README.md) | 34 |
 | [Cognitive Science](cognitive-science/README.md) | 25 |
 | [Decision Theory](decision-theory/README.md) | 34 |
 | [Epistemology](epistemology/README.md) | 26 |

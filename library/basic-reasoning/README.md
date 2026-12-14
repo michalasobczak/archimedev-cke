@@ -2,7 +2,34 @@
 
 # Basic Reasoning
 
-[← Library](../README.md) · 17 procedures
+[← Library](../README.md) · 34 procedures
+
+## Breaking a problem into steps
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Audit the plan against your work](4bf3ae82-audit-the-plan-against-your-work.md) | At the end, find skipped steps and test whether the answer still stands. | candidate |
+| [Cheap try before the big one](154bd6f2-cheap-try-before-the-big-one.md) | Answer a question with the smallest version of a step, and drop the big version when the answer is enough. | candidate |
+| [Cut steps nothing uses](67f95aa3-cut-steps-nothing-uses.md) | Make a plan shorter by removing steps whose result no later step needs. | candidate |
+| [Cut the stuck step in half](e7e91b60-cut-the-stuck-step-in-half.md) | Start moving again when one step of a plan feels too big. | candidate |
+| [Fix the order on the first item](031d6e66-fix-the-order-on-the-first-item.md) | Run the same steps over many items without deciding again each time. | candidate |
+| [Match output to next need](409eb122-match-output-to-next-need.md) | Catch a wrong step result before the next step uses it. | candidate |
+| [Merge steps with the same input](a079a5a2-merge-steps-with-the-same-input.md) | Shorten a long plan by joining steps that read the same thing, without hiding a check. | candidate |
+| [Order steps by what they need](a2a909ca-order-steps-by-what-they-need.md) | Put the steps of a messy task into an order that can really run. | candidate |
+| [Rebuild steps from what is left](0e30e485-rebuild-steps-from-what-is-left.md) | Take over a half-done task and work out which steps really ran and which are still missing. | candidate |
+| [Test a guess on a small case](1ad51772-test-a-guess-on-a-small-case.md) | Check a number you are guessing before you build a plan on it. | candidate |
+| [Write the finished shape first](5e1c7810-write-the-finished-shape-first.md) | Start at the step that moves closest to the finished answer, and stop when it appears. | candidate |
+
+## Counting and tracking
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [List hidden members first](a2b80254-list-hidden-members-first.md) | Count people or things in a described scene, including members the words imply. | candidate |
+| [Mark each item once](c15feb9a-mark-each-item-once.md) | Count a scattered set exactly, without losing an item or counting one twice. | candidate |
+| [Name the property, then count matches](342f0acc-name-the-property-then-count-matches.md) | Answer a two-part counting question by counting only the items that fit both parts. | candidate |
+| [Name the unit before you count](bdf68bde-name-the-unit-before-you-count.md) | Count the kind of thing the question asks for, not a similar kind. | candidate |
+| [One line per change](ca197ab7-one-line-per-change.md) | Keep a count right when items are added or removed during the count. | candidate |
+| [Tally each kind once](480d91af-tally-each-kind-once.md) | Find which item appears most, without scanning the set again. | candidate |
 
 ## Directions and position
 
