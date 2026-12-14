@@ -2,12 +2,15 @@
 
 # Teaching and Learning
 
-[← Library](../README.md) · 9 procedures
+[← Library](../README.md) · 12 procedures
 
 ## Choosing between methods
 
 | Procedure | Purpose | Status |
 |---|---|---|
+| [Mixed Set, Named Method](bec7306b-mixed-set-named-method.md) | Practise choosing a method, not only using one you already know. | candidate |
+| [Restate Before You Pick](abda9084-restate-before-you-pick.md) | Stop a keyword from pushing you to the wrong method. | candidate |
+| [Second Route Check](53f5ae0e-second-route-check.md) | Confirm an answer by a different route, and read a mismatch as a clue. | candidate |
 | [Two Hits Make a Rule](467ec5e2-two-hits-make-a-rule.md) | You can turn repeated cases into a short rule for picking a method. | candidate |
 
 ## Retrieval and spaced practice
