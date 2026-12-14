@@ -2,7 +2,13 @@
 
 # Teaching and Learning
 
-[← Library](../README.md) · 5 procedures
+[← Library](../README.md) · 9 procedures
+
+## Choosing between methods
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Two Hits Make a Rule](467ec5e2-two-hits-make-a-rule.md) | You can turn repeated cases into a short rule for picking a method. | candidate |
 
 ## Retrieval and spaced practice
 
@@ -11,5 +17,8 @@
 | [Make a Question From a Heading](ec4ad0c0-make-a-question-from-a-heading.md) | You can turn a heading into a recall question before you read, so you know what to look for. | candidate |
 | [One Error Line](3a1b4cc6-one-error-line.md) | Turn a wrong answer into a fix you can use again. | candidate |
 | [One Hour Left](417dc42d-one-hour-left.md) | Spend a short study block on the activity that helps most. | candidate |
+| [Predict Your Score First](559316d7-predict-your-score-first.md) | Check whether your self-test tells the truth about what you know. | candidate |
 | [Sort Confusing Pairs](63bc61bf-sort-confusing-pairs.md) | Tell apart two items that keep getting mixed up. | candidate |
 | [Sort Your Misses](bd167c99-sort-your-misses.md) | You can tell a blank from a near miss, and choose relearning or retesting for each one. | candidate |
+| [Step Down to Cued Recall](e53efb31-step-down-to-cued-recall.md) | Get moving again when a blank page gives you nothing. | candidate |
+| [Test Transfer in a New Setting](5e4879d2-test-transfer-in-a-new-setting.md) | Find out if you can use what you learned somewhere new, not only where you practised. | candidate |
