@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 25 procedures
+[← Library](../README.md) · 33 procedures
 
 ## General
 
@@ -11,14 +11,22 @@
 | [Ask a new person](aa908bc0-ask-a-new-person.md) | Check if a thing is still strong to a new person. | candidate |
 | [Ask a person without the label](afe4d077-ask-a-person-without-the-label.md) | Compare your view with someone who did not hear the label. | candidate |
 | [Check the memory's view](4b4d8bd6-check-the-memory-s-view.md) | Spot a told story by what you see and hear in the memory. | candidate |
+| [Compare the story with its own part](717fbbdb-compare-the-story-with-its-own-part.md) | Stop a detailed story from looking likelier than the plain group it sits inside. | candidate |
+| [Count before you judge how often](bfab79fa-count-before-you-judge-how-often.md) | Judge how often something happens by a count you wrote, not by how fast examples came. | candidate |
 | [Explain it step by step](8fbc8c22-explain-it-step-by-step.md) | Find out if you really understand how something works, or if it only feels familiar. | candidate |
 | [Find the first record](137ab03f-find-the-first-record.md) | Tell if a fact came from you or from someone else. | candidate |
+| [Fix the lines before you score](59716892-fix-the-lines-before-you-score.md) | Pick between options without letting the newest or loudest one win. | candidate |
+| [Group a long list into named chunks](055fb4ee-group-a-long-list-into-named-chunks.md) | Hold a long list in mind by working with 3 or 4 groups instead of many single items. | candidate |
 | [Listen for plan words in the memory](4af16d9f-listen-for-plan-words-in-the-memory.md) | Tell a memory of deciding from a memory of finishing. | candidate |
+| [Practise in the real setting](994271bf-practise-in-the-real-setting.md) | Make your recall work in the place and state where you will perform. | candidate |
 | [Predict before you look](e291ce7e-predict-before-you-look.md) | Test your understanding by guessing what will happen after a change, then checking. | candidate |
 | [Rate, explain, rate again](5f57ac0c-rate-explain-rate-again.md) | Catch when your confidence is higher than your real knowledge. | candidate |
+| [Read the case you set aside](33108085-read-the-case-you-set-aside.md) | Find out if a decision still stands when you look at the evidence you skipped. | candidate |
+| [Rewrite the offer in plain terms](424c1e4f-rewrite-the-offer-in-plain-terms.md) | Choose by what really changes, not by gain or loss words. | candidate |
 | [Step away, then return](71d8eb01-step-away-then-return.md) | Reset your senses to see if a thing still stands out. | candidate |
 | [Tag where it came from](4f429395-tag-where-it-came-from.md) | Keep told facts from feeling like things you saw. | candidate |
 | [Try the opposite label](e62433ba-try-the-opposite-label.md) | See if your view follows a label instead of the thing. | candidate |
+| [Write and read back each value](4cd87da7-write-and-read-back-each-value.md) | Keep numbers and names correct when a task hands them from one step to the next. | candidate |
 
 ## Attention and perception limits
 
