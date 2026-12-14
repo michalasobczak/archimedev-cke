@@ -2,7 +2,7 @@
 
 # Basic Reasoning
 
-[← Library](../README.md) · 6 procedures
+[← Library](../README.md) · 7 procedures
 
 ## Estimating and sense checks
 
@@ -10,6 +10,12 @@
 |---|---|---|
 | [Guess the size first](8a5c5ed4-guess-the-size-first.md) | Make a rough answer first, then catch a far-off total. | candidate |
 | [Set a low and high limit](7f585d72-set-a-low-and-high-limit.md) | Check if a total is possible with a low and high limit. | candidate |
+
+## If-then and true or false
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [One case that breaks a claim](1d8cf879-one-case-that-breaks-a-claim.md) | Test whether a conclusion must be true, by building one case where it fails. | candidate |
 
 ## Ordering and queues
 
