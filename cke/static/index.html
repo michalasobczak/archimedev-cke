@@ -236,7 +236,7 @@ try { var t = localStorage.getItem("archimedev.theme"); if (t === "light" || t =
         <section class="cke-card" id="crawl-configuration" data-crawl-panel="configuration" role="tabpanel" aria-labelledby="crawl-tab-configuration"><h3>Crawl configuration</h3>
           <form id="crawl-form">
             <div class="crawl-fields">
-              <label>Connection<select id="crawl-backend"><option value="codex">Codex</option><option value="claude">Claude</option><option value="opencode">OpenCode</option><option value="ollama">Ollama</option></select></label>
+              <label>Connection<select id="crawl-backend"><option value="codex">Codex</option><option value="claude">Claude</option><option value="opencode">OpenCode</option><option value="ollama">Ollama</option><option value="openai">OpenAI-compatible</option></select></label>
               <label>Model<input id="crawl-model" maxlength="200" placeholder="Configured default" autocomplete="off"></label>
             </div>
             <div id="crawl-domains-label">Starting domains</div>
@@ -538,9 +538,9 @@ function showCke(route) {
 }
 function crawlBackendHint() {
   const backend=$("crawl-backend").value;
-  $("crawl-model").required=backend === "ollama";
-  $("crawl-model").placeholder=backend === "ollama" ? "Installed Ollama model" : "Configured default";
-  $("crawl-model-hint").textContent=backend === "ollama" ? "Uses the local Ollama model." : "Uses your signed-in " + backend + " CLI.";
+  $("crawl-model").required=backend === "ollama" || backend === "openai";
+  $("crawl-model").placeholder=backend === "ollama" ? "Installed Ollama model" : backend === "openai" ? "Served model id" : "Configured default";
+  $("crawl-model-hint").textContent=backend === "ollama" ? "Uses the local Ollama model." : backend === "openai" ? "Uses the OpenAI-compatible server from config.json (openai.base_url)." : "Uses your signed-in " + backend + " CLI.";
 }
 async function loadCrawl() {
   const gen=++crawlPage.gen;
@@ -1095,7 +1095,7 @@ function saveCrawlConfiguration() {
   if(!crawlPage.ready) return Promise.resolve();
   clearTimeout(crawlPage.saveTimer);
   const value=currentCrawlConfiguration();
-  if(value.backend==="ollama" && !value.model) {$("crawl-config-status").textContent="Enter a model name to save.";return Promise.resolve();}
+  if((value.backend==="ollama" || value.backend==="openai") && !value.model) {$("crawl-config-status").textContent="Enter a model name to save.";return Promise.resolve();}
   crawlPage.preferences[value.backend]=value.model;
   const body={configuration:value,model_preferences:{...crawlPage.preferences}}, seq=++crawlPage.saveSeq;
   $("crawl-config-status").textContent="Saving…";

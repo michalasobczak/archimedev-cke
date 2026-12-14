@@ -41,4 +41,5 @@ Each change is specified in [specs/](specs/) using the fixed CDD structure. What
 | [002](specs/002-standalone-cke-repository.md) | Standalone CKE repository | Delivered (v0.13.0, 2026-12-10); manual gate pending |
 | [003](specs/003-markdown-library-mirror.md) | Markdown library mirror | Delivered (2026-12-11); manual gate pending |
 | [004](specs/004-paired-reasoning-benchmark.md) | Paired reasoning benchmark (4B model with and without CKE) | In progress (2026-12-11) |
-| [005](specs/005-basic-reasoning-domain.md) | Basic Reasoning domain | Delivered (2026-12-13); live gate pending |
+| [005](specs/005-basic-reasoning-domain.md) | Basic Reasoning domain | Delivered (2026-12-13) |
+| [006](specs/006-openai-compatible-teacher.md) | OpenAI-compatible teacher connection | Delivered (2026-12-14); live gate pending |

@@ -280,5 +280,7 @@ def make_server(api: Api, host: str, port: int) -> ThreadingHTTPServer:
 
 
 def configured_api(cfg: config.Config, **kwargs) -> Api:
+    if cfg.openai_base_url and not os.environ.get("CKE_OPENAI_BASE_URL"):
+        os.environ["CKE_OPENAI_BASE_URL"] = cfg.openai_base_url
     kwargs.setdefault("crawler_defaults", dict(cfg.supervisor_models))
     return Api(**kwargs)

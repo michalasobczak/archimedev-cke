@@ -12,6 +12,9 @@ import time
 from . import models
 from .schema import DOMAIN_DEPTH, DOMAINS, ELEMENTARY_DOMAINS
 
+BACKENDS = ("codex", "claude", "opencode", "ollama", "openai")
+# Backends without a signed-in CLI: the model must be named explicitly.
+LOCAL_BACKENDS = ("ollama", "openai")
 ACTIVE = ("queued", "running", "pausing", "stopping")
 RESUMABLE = ("paused", "interrupted", "failed")
 
@@ -33,8 +36,8 @@ def configuration(value):
     if unknown:
         raise ValueError("unknown crawl settings: " + ", ".join(sorted(unknown)))
     backend = value.get("backend", "codex")
-    if backend not in ("codex", "claude", "opencode", "ollama"):
-        raise ValueError("backend must be codex, claude, opencode or ollama")
+    if backend not in BACKENDS:
+        raise ValueError("backend must be codex, claude, opencode, ollama or openai")
     model = value.get("model")
     if model is not None and not isinstance(model, str):
         raise ValueError("model must be text")
@@ -43,6 +46,8 @@ def configuration(value):
         models.text(model, "model", 200)
     if backend == "ollama" and not model:
         raise ValueError("select an Ollama model")
+    if backend == "openai" and not model:
+        raise ValueError("select a model served by the OpenAI-compatible server")
     domains = value.get("domains", [name for _, name in DOMAINS])
     if not isinstance(domains, list) or not 1 <= len(domains) <= 20:
         raise ValueError("domains must contain 1–20 topic names")

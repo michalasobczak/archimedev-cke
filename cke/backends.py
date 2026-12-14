@@ -1453,6 +1453,86 @@ class OllamaExecutor:
 
 
 # --- backward compatibility (simple functions from v0.2.0) ------------------------------
+def openai_base_url() -> str:
+    """Base URL of an OpenAI-compatible server (llama.cpp, vLLM, LM Studio), e.g. http://host:8080/v1."""
+    return os.environ.get("CKE_OPENAI_BASE_URL", "").strip().rstrip("/")
+
+
+class OpenAICompatTeacher:
+    """Teacher via `POST {base}/chat/completions` of an OpenAI-compatible server.
+
+    No output cap is sent: reasoning models spend thousands of tokens thinking before the
+    JSON, and the call is bounded by the timeout instead. Reasoning stays on by default
+    because it is what lets a mid-size model catch wrong worked examples in review.
+    """
+
+    SYSTEM = "You extract cognitive procedures. Return the requested JSON in English."
+
+    def __init__(self, model: str, base_url: Optional[str] = None, timeout: float = 600, *, think: bool = True,
+                 temperature: float = 0.3):
+        self.model = model
+        self.base_url = (base_url or openai_base_url()).rstrip("/")
+        if not self.base_url:
+            raise BackendError("set the OpenAI-compatible server: data/config.json → openai.base_url "
+                               "(e.g. http://host:8080/v1) or CKE_OPENAI_BASE_URL")
+        self.timeout = timeout
+        self.think = think
+        self.temperature = temperature
+
+    def payload(self, prompt: str) -> Dict[str, object]:
+        return {"model": self.model, "temperature": self.temperature, "stream": False,
+                "messages": [{"role": "system", "content": self.SYSTEM}, {"role": "user", "content": prompt}],
+                "chat_template_kwargs": {"enable_thinking": self.think}}
+
+    def _post(self, prompt: str) -> dict:
+        headers = {"Content-Type": "application/json"}
+        key = os.environ.get("CKE_OPENAI_API_KEY", "").strip()
+        if key:
+            headers["Authorization"] = "Bearer " + key
+        req = urllib.request.Request(self.base_url + "/chat/completions", method="POST", headers=headers,
+                                     data=json.dumps(self.payload(prompt)).encode("utf-8"))
+        try:
+            with urllib.request.urlopen(req, timeout=self.timeout) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as error:
+            detail = error.read().decode("utf-8", "replace")[:300]
+            raise BackendError(f"{self.base_url} answered HTTP {error.code}: {detail}") from None
+        except (urllib.error.URLError, OSError) as error:
+            reason = getattr(error, "reason", error)
+            if isinstance(reason, socket.timeout) or isinstance(error, socket.timeout) or "timed out" in str(reason):
+                raise BackendError(f"`{self.model}` did not respond within {self.timeout:g} s") from None
+            raise BackendError(f"no connection to {self.base_url}: {reason}") from None
+
+    def complete(self, prompt: str, cancel: threading.Event) -> str:
+        box: Dict[str, object] = {}
+
+        def call():
+            try:
+                box["reply"] = self._post(prompt)
+            except Exception as error:  # noqa: BLE001 – re-raised in the caller's thread
+                box["error"] = error
+
+        worker = threading.Thread(target=call, name="cke-openai", daemon=True)
+        worker.start()
+        while worker.is_alive():
+            if cancel.wait(0.5):
+                raise Cancelled()
+            worker.join(0.5)
+        if "error" in box:
+            raise box["error"]  # type: ignore[misc]
+        try:
+            choice = box["reply"]["choices"][0]  # type: ignore[index]
+            content = choice["message"].get("content") or ""
+        except (KeyError, IndexError, TypeError):
+            raise BackendError("the OpenAI-compatible server returned no message") from None
+        if "</think>" in content:  # Templates that leave reasoning inline.
+            content = content.rsplit("</think>", 1)[1]
+        if not content.strip():
+            reason = choice.get("finish_reason")
+            raise BackendError(f"`{self.model}` returned an empty answer (finish_reason={reason})")
+        return content
+
+
 def call_supervisor(name: str, prompt: str, timeout: float = SUPERVISOR_TIMEOUT) -> str:
     return CliSupervisor(name, timeout=timeout).complete(prompt, threading.Event())
 

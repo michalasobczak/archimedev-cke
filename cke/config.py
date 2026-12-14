@@ -14,6 +14,10 @@ These defaults pre-fill the CKE connection/model choice.
 * ``library.git_interval_s`` – commit the mirror at most this often (``0`` = never commit),
 * ``library.push``           – push after committing (``false`` by default).
 
+* ``openai.base_url``        – OpenAI-compatible server for the ``openai`` crawl connection
+                               (llama.cpp, vLLM, LM Studio), e.g. ``http://host:8080/v1``. An API key,
+                               if needed, goes in the ``CKE_OPENAI_API_KEY`` environment variable.
+
 Other keys are ignored and logged.
 The file must not contain secrets.
 """
@@ -35,6 +39,7 @@ class Config:
     library_dir: Optional[str] = None
     library_git_interval_s: float = 0
     library_push: bool = False
+    openai_base_url: Optional[str] = None
     path: Optional[str] = None
     ignored: List[str] = field(default_factory=list)
 
@@ -45,6 +50,8 @@ class Config:
         if self.library_export and self.library_git_interval_s:
             parts.append(f"library: commit every {self.library_git_interval_s:g} s"
                          + (" and push" if self.library_push else ""))
+        if self.openai_base_url:
+            parts.append(f"openai: {self.openai_base_url}")
         if self.supervisor_models:
             parts.append("models: " + ", ".join(f"{k}={v}" for k, v in sorted(self.supervisor_models.items())))
         if self.ignored:
@@ -60,7 +67,10 @@ def parse(data: Any, path: Optional[str] = None) -> Config:
     cfg = Config(path=path)
     if not isinstance(data, dict):
         return cfg
-    cfg.ignored.extend(k for k in data if k not in ("supervisor", "library"))
+    cfg.ignored.extend(k for k in data if k not in ("supervisor", "library", "openai"))
+    openai = data.get("openai") if isinstance(data.get("openai"), dict) else {}
+    cfg.ignored.extend(f"openai.{k}" for k in openai if k != "base_url")
+    cfg.openai_base_url = _text(openai.get("base_url"))
     lib = data.get("library") if isinstance(data.get("library"), dict) else {}
     cfg.ignored.extend(f"library.{k}" for k in lib if k not in ("export", "dir", "git_interval_s", "push"))
     if lib.get("export") is False:

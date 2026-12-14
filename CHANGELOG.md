@@ -2,6 +2,12 @@
 
 What was actually delivered, by date. Intent and scope live in [specs/](specs/).
 
+## 2026-12-14 — OpenAI-compatible teacher connection (spec 006)
+
+- New crawl connection `openai` for llama.cpp, vLLM or LM Studio servers. The address goes in `data/config.json` → `openai.base_url`, and an optional key in `CKE_OPENAI_API_KEY`. Reasoning is on and output is not capped. Stop cancels within about 0.5 s.
+- The crawl moved from `opencode-go/deepseek-v4.1-flash` (monthly limit reached) to a local `qwen4-35b-a3b`. On stored prompts its review caught all three known-wrong worked examples. The MacBook's 3–4B models passed all of them.
+- Tests: 150 pass.
+
 ## 2026-12-13 — Basic Reasoning domain (spec 005)
 
 - Eighth starting domain `basic-reasoning` with twelve seeded topics: counting and tracking, ordering and queues, breaking a problem into steps, asking for missing information, answering with a question, finding mistakes, comparing and grouping, if-then and true or false, directions and position, time and dates, estimating and sense checks, writing down what you know.

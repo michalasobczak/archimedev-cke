@@ -8,7 +8,7 @@ from urllib.parse import parse_qs
 from . import cases, models
 from .repository_sqlite import Repository
 from .crawl_store import CrawlStore
-from .crawler import Crawler, ACTIVE, configuration
+from .crawler import BACKENDS, LOCAL_BACKENDS, Crawler, ACTIVE, configuration
 from .integration import teacher_factory as default_teacher_factory
 
 
@@ -82,7 +82,7 @@ class Controller:
                 raise ValueError("starting domains are fixed to the CKE domains")
             data["domains"] = fixed_domains
             # Freeze the resolved configured model so a resume cannot silently change it.
-            if data.get("backend", "codex") != "ollama" and not data.get("model"):
+            if data.get("backend", "codex") not in LOCAL_BACKENDS and not data.get("model"):
                 data["model"] = self.crawler_defaults.get(data.get("backend", "codex"))
             key = self.crawler.create(data)
             return response(202, {"id": key, "url": "/api/cke/sessions/" + key})
@@ -123,7 +123,7 @@ class Controller:
                 value = dict(value, domains=[name for _, name in DOMAINS])
                 saved = configuration(value)
                 preferences = data.get("model_preferences", {})
-                if not isinstance(preferences, dict) or set(preferences) - {"codex", "claude", "opencode", "ollama"}:
+                if not isinstance(preferences, dict) or set(preferences) - set(BACKENDS):
                     raise ValueError("invalid model preferences")
                 for model in preferences.values():
                     if model is not None:
@@ -135,7 +135,7 @@ class Controller:
                 backend = "claude" if "claude" in self.crawler_defaults else "codex"
                 saved = configuration({"backend": backend, "model": self.crawler_defaults.get(backend)})
             saved["domains"] = [name for _, name in DOMAINS]
-            return response(200, {"crawler": {"backends": ["codex", "claude", "opencode", "ollama"],
+            return response(200, {"crawler": {"backends": list(BACKENDS),
                                                "default_backend": "claude" if "claude" in self.crawler_defaults else "codex", "models": self.crawler_defaults,
                                                "starting_domains": [name for _, name in DOMAINS], "can_archive": True,
                                                "automatic": bool(self.autorun)},

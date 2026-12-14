@@ -6,6 +6,8 @@ from . import backends
 
 def teacher_factory(config, defaults=None):
     """Use the existing model adapters for both planning and extraction."""
+    if config["backend"] == "openai":
+        return backends.OpenAICompatTeacher(config["model"], timeout=config["timeout_s"])
     if config["backend"] != "ollama":
         adapter = backends.CliSupervisor(config["backend"], timeout=config["timeout_s"],
                                          model=config["model"] or (defaults or {}).get(config["backend"]))

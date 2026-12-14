@@ -4,7 +4,7 @@ from __future__ import annotations
 import threading
 import time
 
-from .crawler import ACTIVE, RESUMABLE, configuration
+from .crawler import ACTIVE, LOCAL_BACKENDS, RESUMABLE, configuration
 from .models import Conflict
 
 
@@ -96,7 +96,7 @@ class AutoCrawl:
             saved, _ = self.store.configuration()
             backend = "claude" if "claude" in self.defaults else "codex"
             config = configuration(saved or {"backend": backend, "model": self.defaults.get(backend)})
-            if not config["model"] and config["backend"] != "ollama":
+            if not config["model"] and config["backend"] not in LOCAL_BACKENDS:
                 config["model"] = self.defaults.get(config["backend"])
             current = self.store.session(state["current"]) if state["current"] else None
             if current is None:
