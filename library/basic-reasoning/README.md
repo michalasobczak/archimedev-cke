@@ -2,7 +2,7 @@
 
 # Basic Reasoning
 
-[← Library](../README.md) · 4 procedures
+[← Library](../README.md) · 6 procedures
 
 ## Estimating and sense checks
 
@@ -17,3 +17,10 @@
 |---|---|---|
 | [Find line places](f4dd4621-find-line-places.md) | Name first, last, and middle in a line. | candidate |
 | [Numbered line update](a1b3f644-numbered-line-update.md) | Keep places right when one person leaves or joins a line. | candidate |
+
+## Time and dates
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Count jumps over month ends](acfc9deb-count-jumps-over-month-ends.md) | Find days or nights between two dates. | candidate |
+| [Shift a date by weeks](8f29f104-shift-a-date-by-weeks.md) | Move a date by whole weeks and keep the weekday. | candidate |
