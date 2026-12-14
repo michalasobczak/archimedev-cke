@@ -2,7 +2,7 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 49 procedures
+[← Library](../README.md) · 34 procedures
 
 ## General
 
@@ -47,26 +47,12 @@
 | [List costs that follow you](6d0f4dea-list-costs-that-follow-you.md) | Find old payments that keep going after you leave early. | candidate |
 | [Price a lost benefit by use](14cba27a-price-a-lost-benefit-by-use.md) | Put a money value on a benefit you lose when you leave early. | candidate |
 
-## Exit terms in deals › Exit cost parts › Value of lost benefits
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Price a benefit by a copy you can buy alone](f8d20eb0-price-a-benefit-by-a-copy-you-can-buy-alone.md) | Set a money value on a lost benefit that has no price per use. | candidate |
-| [Set a top value by the main need](68e58e47-set-a-top-value-by-the-main-need.md) | Stop a lost benefit value from going too high by using a cheap option that meets the main need. | candidate |
-| [Split a benefit pack into priced parts](862960fb-split-a-benefit-pack-into-priced-parts.md) | Value a lost benefit that comes as a pack with no single price. | candidate |
-
 ## Exit terms in deals › Exit date effects
 
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Check which event sets the fee date](06fa1d06-check-which-event-sets-the-fee-date.md) | Find if a fee follows leave or notice. | candidate |
 | [Mark the fee change date](efde8b68-mark-the-fee-change-date.md) | Find the exact day a fee changes. | candidate |
-
-## Exit terms in deals › Exit date effects › Deposit change dates
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Map deposit parts to dates](e11b3fd0-map-deposit-parts-to-dates.md) | Find which deposit part changes on which date. | candidate |
 
 ## Exit terms in deals › Notice start rules
 
@@ -75,13 +61,6 @@
 | [Find what starts notice](ed41b837-find-what-starts-notice.md) | Find the event that starts a notice period. | candidate |
 | [Move notice start past a closed day](9bd73547-move-notice-start-past-a-closed-day.md) | Find the true start when notice arrives on a closed day. | candidate |
 | [Use the later start date](28e97eb8-use-the-later-start-date.md) | Avoid short notice when two start dates are possible. | candidate |
-
-## Exit terms in deals › Notice start rules › Counted arrival for notices
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Use a fixed wait to set receipt](99f0740f-use-a-fixed-wait-to-set-receipt.md) | Find the receipt date when the rule gives a fixed wait and no one signs. | candidate |
-| [Use the first delivery record](8f12f40d-use-the-first-delivery-record.md) | Set receipt from the first proof the item reached the address when no one signs. | candidate |
 
 ## Exit terms in deals › Notice timing
 
@@ -118,32 +97,3 @@
 |---|---|---|
 | [Check who can take your place](f6024fb5-check-who-can-take-your-place.md) | See if another person can take your booking. | candidate |
 | [Price the unlock offer](601dd51c-price-the-unlock-offer.md) | Check if a swap or credit beats canceling. | candidate |
-
-## Slow checks for one-way choices › Locked and changeable parts › Hidden swap and credit offers
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Ask for a swap menu](108f7361-ask-for-a-swap-menu.md) | Turn a flat no into named trades, credit (money to use later) or later dates. | candidate |
-| [Ask what would make a yes](4aaa808e-ask-what-would-make-a-yes.md) | Find the hidden rule that can turn a no into a yes. | candidate |
-
-## Slow checks for one-way choices › Locked and changeable parts › Name change and hand-over rules
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Count the fee for each new name](88979db7-count-the-fee-for-each-new-name.md) | Price a hand-over when more than one name must change. | candidate |
-| [Price each part of a mixed booking](34784816-price-each-part-of-a-mixed-booking.md) | See which parts of a booking are worth handing over. | candidate |
-
-## Slow checks for one-way choices › Locked and changeable parts › Name change and hand-over rules › Group hand-over
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Map shared items before a name change](23db72a4-map-shared-items-before-a-name-change.md) | Find group items that may cancel or move with one name. | candidate |
-| [Save a copy before a group change](93ca6f2d-save-a-copy-before-a-group-change.md) | Keep a way back if one name change harms the rest of the group. | candidate |
-
-## Slow checks for one-way choices › Locked and changeable parts › Name change and hand-over rules › Hand-over payment
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Bundle the fee into one price](e7391641-bundle-the-fee-into-one-price.md) | Settle the fee by adding it to a single hand-over price when the new person refuses a separate fee. | candidate |
-| [Recover the fee in set parts](ca3beb0b-recover-the-fee-in-set-parts.md) | Get back a fee you paid first by taking small agreed amounts from the new person's later payments. | candidate |
-| [Split the fee by gain](38e4a62f-split-the-fee-by-gain.md) | Set a fair share of the name-change fee when the new person says no to paying all of it. | candidate |

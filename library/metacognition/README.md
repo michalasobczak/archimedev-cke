@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 48 procedures
+[← Library](../README.md) · 31 procedures
 
 ## General
 
@@ -18,27 +18,6 @@
 | [Ask what must be ready first](a5b383f6-ask-what-must-be-ready-first.md) | Find a step that must come before a written step. | candidate |
 | [Line up one item for each step](811d2cda-line-up-one-item-for-each-step.md) | Find a skipped action by walking real items from step to step. | candidate |
 | [Tick each part against the steps](d19c41e0-tick-each-part-against-the-steps.md) | Find a missing step by checking that every part is used in the written order. | candidate |
-
-## Checking instructions before you start › Finding setup steps left out › Setup that needs a free tool or space
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Book the shared tool](86266d79-book-the-shared-tool.md) | Reserve a tool for step one. | candidate |
-| [Clear the shared space](3e26fff3-clear-the-shared-space.md) | Make a work area free. | candidate |
-| [Use the wait for other steps](e8662c05-use-the-wait-for-other-steps.md) | Do steps that need no shared item. | candidate |
-
-## Checking instructions before you start › Finding setup steps left out › Setup that needs another person or a yes
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Match the yes to the plan](c201ba4f-match-the-yes-to-the-plan.md) | Check that a yes covers the exact person, thing, place and time before you count it as ready. | candidate |
-| [Split the doer from the yes-giver](9d794ffb-split-the-doer-from-the-yes-giver.md) | Split one setup step into the worker and the person who must agree, so you ask both before the task. | candidate |
-
-## Checking instructions before you start › Finding setup steps left out › Setup that needs time
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Name the state before the main step](c765834e-name-the-state-before-the-main-step.md) | Find hidden waits by naming the state an item needs. | candidate |
 
 ## Checking numbers and tables you made
 
@@ -63,32 +42,12 @@
 | [Compare the two sides](1a26b6ac-compare-the-two-sides.md) | Find a missing or turned part by checking that matching sides look the same. | candidate |
 | [Match a leftover part to an empty place](569c4862-match-a-leftover-part-to-an-empty-place.md) | Decide if a leftover part was skipped or is an extra. | candidate |
 
-## Checking things you built or set up › Checking a build against its plan › Checking part counts
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Count empty slots in a full tray](0d3bd4e9-count-empty-slots-in-a-full-tray.md) | Check a part count by subtracting empty slots from a known full count. | candidate |
-| [Recount in tens before you search](83a25677-recount-in-tens-before-you-search.md) | Check a part count by counting the same pile again in groups of ten. | candidate |
-| [Use sealed packs as groups](0e0bd4f7-use-sealed-packs-as-groups.md) | Check a count by using sealed packs with printed counts as ready groups. | candidate |
-
-## Checking things you built or set up › Checking a build against its plan › What leftover parts mean
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Trace the last step that uses the part](291075ed-trace-the-last-step-that-uses-the-part.md) | Find a skipped step by checking the last plan steps that use a leftover part. | candidate |
-
 ## Checking things you built or set up › Seeing your own work with fresh eyes
 
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Ask two fresh people the same question](0ebebf54-ask-two-fresh-people-the-same-question.md) | Find likely faults when two fresh people notice the same odd part. | candidate |
 | [Group like parts with fresh eyes](2f4b3b70-group-like-parts-with-fresh-eyes.md) | Find shape faults from a fresh person's groups. | candidate |
-
-## Checking things you built or set up › Seeing your own work with fresh eyes › Getting a first look from a fresh person
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Let them look first](743bf501-let-them-look-first.md) | Get a fresh person's own view before you give yours. | candidate |
 
 ## Checking your grasp of an idea
 
@@ -111,14 +70,6 @@
 | [Have each person write their own line](7266c51f-have-each-person-write-their-own-line.md) | Make each person's part clear in a group promise. | candidate |
 | [Make one master list for the group promise](c51c0500-make-one-master-list-for-the-group-promise.md) | Give a group one master list (one full copy) of a promise, so all parts can be checked later. | candidate |
 | [Run a final check with the list](0bc818e2-run-a-final-check-with-the-list.md) | Let one person check every part of a group promise after the work ends. | candidate |
-
-## Keeping track of plans and promises › Promises made in a group › Whole-promise checks › Parts with two owners
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Count names per line](55f68d7e-count-names-per-line.md) | Find a task two people both claim. | candidate |
-| [Pick the earlier starter](05b83131-pick-the-earlier-starter.md) | Choose one owner from two names. | candidate |
-| [Swap the second name to a helper job](76106af0-swap-the-second-name-to-a-helper-job.md) | Remove a second name and give a clear other job. | candidate |
 
 ## Keeping track of plans and promises › Promises with no clear time
 
@@ -147,14 +98,6 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Match senses to your place](423bf52e-match-senses-to-your-place.md) | Test if sounds, smells, or touches could reach you there. | candidate |
-
-## Memory reliability checks › Memory viewpoint clues › Body clues in a memory
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Feel the object in your hand](0ac4886b-feel-the-object-in-your-hand.md) | Use hand grip to check if your own body did an action. | candidate |
-| [Find the foot that held you](9ca6a084-find-the-foot-that-held-you.md) | Use foot stance and balance to check if your own body did an action. | candidate |
-| [Match the effort to the load](fa5a2490-match-the-effort-to-the-load.md) | Use muscle effort to check if your own body did an action. | candidate |
 
 ## Memory reliability checks › Source labels for memory details
 

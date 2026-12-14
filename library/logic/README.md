@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 48 procedures
+[← Library](../README.md) · 26 procedures
 
 ## General
 
@@ -29,54 +29,12 @@
 | [Check the case fits the group](e5f2100c-check-the-case-fits-the-group.md) | Check if a broken case is inside the claim's group. | candidate |
 | [Check the case is real](f2daea4d-check-the-case-is-real.md) | Make sure a reported broken case really happened. | candidate |
 
-## Deciding what one broken case proves › Checking the case before it counts › Checking when the case happened
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Match the case date to the claim's time](c7ae1504-match-the-case-date-to-the-claim-s-time.md) | Decide if a case falls in the time a claim talks about. This stops an old or future case from counting as proof about now. | candidate |
-
-## Deciding what one broken case proves › Checking the case before it counts › Checking when the case happened › Holding future cases back
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Check a promise on its check date](6d617ea9-check-a-promise-on-its-check-date.md) | At the check date, decide if a promise became real evidence. | candidate |
-| [Hold plan words out of proof](0aa913d5-hold-plan-words-out-of-proof.md) | Stop a plan or promise from counting as proof now. | candidate |
-| [Set the check date after the first real case](7f9b043f-set-the-check-date-after-the-first-real-case.md) | Pick a later date to check a plan, after a real case can happen. | candidate |
-
-## Deciding what one broken case proves › Checking the case before it counts › Testing old cases for change
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Find big changes since the old case](f967601b-find-big-changes-since-the-old-case.md) | Find large shifts between an old case and today. See if the old case can still fit. | candidate |
-| [Match a big change to the claim](32671d2d-match-a-big-change-to-the-claim.md) | Check if a change since the old case touches the claim's key thing. | candidate |
-
 ## Deciding what one broken case proves › Finding why the case is different
 
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Name the special condition](8b1ef1b4-name-the-special-condition.md) | Find a clear difference that may explain why one case breaks a rule. | candidate |
 | [Test the condition with a pair](b36ae6b5-test-the-condition-with-a-pair.md) | Test if a named condition really causes the different result. | candidate |
-
-## Deciding what one broken case proves › Finding why the case is different › Looking for hidden conditions
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Take the suspect away](0f113928-take-the-suspect-away.md) | Check a suspected hidden cause by removing it and seeing if an odd case becomes normal. | candidate |
-
-## Deciding what one broken case proves › Finding why the case is different › Looking for hidden conditions › Picking what to remove
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Pick the change you can undo cleanly](935a4302-pick-the-change-you-can-undo-cleanly.md) | Choose the suspect to undo first when some changes are hard to put back exactly. | candidate |
-| [Test the one others need first](3397dff3-test-the-one-others-need-first.md) | Pick the first suspect to test when one thing must work for the others to matter. | candidate |
-| [Test the suspect that explains most signs](ba8bf7f1-test-the-suspect-that-explains-most-signs.md) | Pick the suspect that fits the most things that went wrong, so one test can explain them all. | candidate |
-
-## Deciding what one broken case proves › Finding why the case is different › Testing stuck suspects
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Compare a high and low setting](142333ed-compare-a-high-and-low-setting.md) | Test a suspect you cannot remove. Lower it, and see if the odd result falls with the setting. | candidate |
-| [Watch which change comes first](6c4cb218-watch-which-change-comes-first.md) | Test a suspect you cannot remove. Watch just before the odd result starts. See which sign changes first. | candidate |
 
 ## Planning a fair search for the case
 
@@ -94,47 +52,12 @@
 | [Set a top limit for each spot](01a4d042-set-a-top-limit-for-each-spot.md) | Stop a search from staying too long at one easy check spot. | candidate |
 | [Share checks by spot size](0b2f54b2-share-checks-by-spot-size.md) | Divide a small number of checks among spots that cover different amounts. | candidate |
 
-## Planning a fair search for the case › Picking search spots › Balancing likely and unlikely spots
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Pick the last place you would look](eb404aaa-pick-the-last-place-you-would-look.md) | Find one less-chance spot by using your usual search order. | candidate |
-| [Swap a twin for an odd spot](a8847228-swap-a-twin-for-an-odd-spot.md) | Make room for a less-chance spot by replacing a near copy (a twin). | candidate |
-
-## Planning a fair search for the case › Picking search spots › Replacing twins with odd spots
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Drop the weaker twin](e050b19c-drop-the-weaker-twin.md) | Pick which near copy to remove. | candidate |
-| [Test two spots for one reason](aa0944ea-test-two-spots-for-one-reason.md) | Spot near-copy search spots. | candidate |
-
-## Planning a fair search for the case › Picking search spots › Spotting near-copy spots
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Drop the spot that adds no new find](c151f930-drop-the-spot-that-adds-no-new-find.md) | Pick which of two spots to skip when one can hold all the other's kinds of things. | candidate |
-
 ## Planning a fair search for the case › Setting stop rules
 
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Set a stop point for a rough claim](bb4e6a38-set-a-stop-point-for-a-rough-claim.md) | End a 'most' or 'usually' check at a clear point. | candidate |
 | [Use a count limit and a time limit](8044f69a-use-a-count-limit-and-a-time-limit.md) | End slow checks at a clear point. | candidate |
-
-## Planning a fair search for the case › Setting stop rules › Joining a count limit with a time limit
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Share time across checks](f9cb723a-share-time-across-checks.md) | Keep a count-and-time stop fair when checks are slow. | candidate |
-| [Stop after two slow checks](03347b01-stop-after-two-slow-checks.md) | Use slow checks as a second stop. | candidate |
-| [Stop when time left is short](b5ab0f90-stop-when-time-left-is-short.md) | Avoid starting a check you cannot finish in time. | candidate |
-
-## Planning a fair search for the case › Setting stop rules › Setting stop points for rough words
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Let the best case set the stop](55845724-let-the-best-case-set-the-stop.md) | Find when later cases cannot save a rough claim. | candidate |
-| [Wait for a fair count before you stop](e4b65165-wait-for-a-fair-count-before-you-stop.md) | Keep a rough-word check from ending on too few cases. | candidate |
 
 ## Reasoning with if-then and all-some rules
 

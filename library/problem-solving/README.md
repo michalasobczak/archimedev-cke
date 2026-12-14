@@ -2,7 +2,7 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 52 procedures
+[← Library](../README.md) · 30 procedures
 
 ## General
 
@@ -44,27 +44,6 @@
 | [Group tool tasks](a4d1cf8c-group-tool-tasks.md) | Put all tasks that need the tool in one block after the wait. | candidate |
 | [Take tasks off the tool](18002d53-take-tasks-off-the-tool.md) | Cut tasks that need the busy tool by finding a safe other way. | candidate |
 
-## Ordering the parts of a plan › Working around shared waits › Fair turns for a tool
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Short job jump check](c772a782-short-job-jump-check.md) | Decide if a short job can go first. | candidate |
-
-## Ordering the parts of a plan › Working around shared waits › Ready work for the tool
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Build a start tray](5dcccbc8-build-a-start-tray.md) | Check and place all items the tool needs, so its run does not stop for a missing item. | candidate |
-| [Fill one load, hold the rest](a3f65b74-fill-one-load-hold-the-rest.md) | Cut a ready batch to one full tool load, so the first run starts full and no part waits inside. | candidate |
-| [Group items by one setting](2d4c898d-group-items-by-one-setting.md) | Prepare items that share one tool setting, so the tool starts at once. A setting is how the tool is fixed for a run. | candidate |
-
-## Ordering the parts of a plan › Working around shared waits › Wait changes
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Check and switch when free time is unsure](07486905-check-and-switch-when-free-time-is-unsure.md) | Act well when a shared tool may be free at more than one time. | candidate |
-| [Move tool work into early free time](73e8aea6-move-tool-work-into-early-free-time.md) | Use a shared tool when it frees early. A shared tool is a thing many people need, like a room. | candidate |
-
 ## Setting a measurable pass mark
 
 | Procedure | Purpose | Status |
@@ -81,26 +60,12 @@
 | [Scale a fault rate, then cap faults](dc4722be-scale-a-fault-rate-then-cap-faults.md) | Set a fair mark for big or small cases. A fault rate is the allowed bad share. | candidate |
 | [Use a full check for a tiny case](ac27ace5-use-a-full-check-for-a-tiny-case.md) | Set a mark when a case is too small for a fault rate. | candidate |
 
-## Setting a measurable pass mark › Fair pass marks for different cases › Tiny cases with a fault rate
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Test one more fault](00ca18ff-test-one-more-fault.md) | Decide when a tiny case cannot support a fault rate (allowed share of bad items). | candidate |
-
 ## Setting a measurable pass mark › Handling more than two bad results
 
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Lower the mark for small harms left](e20351cd-lower-the-mark-for-small-harms-left.md) | Set a first pass mark after several stop checks pass. Start high and take off points for small harms that remain. | candidate |
 | [Use one stop sign for shared harms](55452f33-use-one-stop-sign-for-shared-harms.md) | Cut a long list of bad results to fewer stop checks. Use one check when several bad results share one clear sign. | candidate |
-
-## Setting a measurable pass mark › Handling more than two bad results › Harms that change with the user
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Find the harm that swaps rank](a3afdb05-find-the-harm-that-swaps-rank.md) | Spot the bad result that changes place when the user changes. | candidate |
-| [Rank harms for one user](475ed401-rank-harms-for-one-user.md) | Put the worst harm for one user first. | candidate |
-| [Turn the new user's worst harm into a hard check](41bc789d-turn-the-new-user-s-worst-harm-into-a-hard-check.md) | Set a new hard check (a rule that must pass) when the user changes. | candidate |
 
 ## Setting a measurable pass mark › Pass marks from mixed sources
 
@@ -109,47 +74,17 @@
 | [Cap a loose rule with the user need](63c78fb7-cap-a-loose-rule-with-the-user-need.md) | Set a pass mark (lowest done result) when a rule or past case is looser than the user's real need. | candidate |
 | [Check a mixed pass mark on a past case](ad8db511-check-a-mixed-pass-mark-on-a-past-case.md) | Stop a past case from loosening a pass mark made from a rule and a user need. | candidate |
 
-## Setting a measurable pass mark › Pass marks from mixed sources › Past case as a warning
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Keep only old parts that still fit](015c5f77-keep-only-old-parts-that-still-fit.md) | Save useful parts of an old case while dropping its low result, so it cannot lower the pass mark. | candidate |
-| [Replace an old case with fresh results](ee2abc4d-replace-an-old-case-with-fresh-results.md) | Use a few current results in place of an old low case, so the pass mark rests on today. | candidate |
-
 ## Setting a measurable pass mark › Pass marks without a good sample
 
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Put a hard check before the score](3080abfc-put-a-hard-check-before-the-score.md) | Set a first mark when one wrong pass is too harmful to trade for a high score. A hard check is a rule that must pass before the score. | candidate |
 
-## Setting a measurable pass mark › Pass marks without a good sample › One mark for a group of cases
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Let the common case set the mark](e880a6ee-let-the-common-case-set-the-mark.md) | Set one first mark for many case types when no case is risky. Use the most common case. | candidate |
-| [Let the worst case set the mark](d4670260-let-the-worst-case-set-the-mark.md) | Set one first mark for many case types when a loose mark can cause big harm. | candidate |
-| [Test a shared mark on both ends](9ca6b0a8-test-a-shared-mark-on-both-ends.md) | Check one mark on the easiest and hardest case before use. | candidate |
-
 ## Setting a measurable pass mark › Trial pass marks from mixed numbers
 
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Middle trial mark](b9e4a076-middle-trial-mark.md) | Set a first trial mark from two different numbers. | candidate |
-
-## Setting a measurable pass mark › Trial pass marks from mixed numbers › First mark from three numbers
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Drop the far number, then split the pair](6a9f8ac5-drop-the-far-number-then-split-the-pair.md) | Set a first trial mark from three numbers when one sits far from the other two. | candidate |
-| [Use the middle of three numbers](941fb2db-use-the-middle-of-three-numbers.md) | Set a first trial mark from three numbers when none is clearly wrong. | candidate |
-
-## Setting a measurable pass mark › Trial pass marks from mixed numbers › First mark from three numbers › Break a tie when both gaps are equal
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Drop the high score](5779980d-drop-the-high-score.md) | Break an equal-gap tie toward caution when a bad case passing is worse. | candidate |
-| [Drop the middle score](9f76636e-drop-the-middle-score.md) | Pick the middle value when three scores have equal gaps and one must go. | candidate |
-| [Test a near-mark case](75463f95-test-a-near-mark-case.md) | Use one known near-mark case to choose between two equal-gap drops. | candidate |
 
 ## Testing a target before work
 
@@ -163,10 +98,3 @@
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Stop after two fixes fail](2c3ae1f9-stop-after-two-fixes-fail.md) | Run one small test after each fix. Stop when two fixes leave the same fault. | candidate |
-
-## Testing a target before work › When to stop a tiny test › Stop rules for a fixed date
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Pick the result with fewest serious faults](327e3830-pick-the-result-with-fewest-serious-faults.md) | Choose the best partial result under a deadline. Count serious faults first, then small faults. | candidate |
-| [Stop at the last safe hour](efaffcff-stop-at-the-last-safe-hour.md) | Find the latest time to stop tests and still send work by a fixed deadline. | candidate |

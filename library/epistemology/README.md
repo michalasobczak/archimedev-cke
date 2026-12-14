@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 49 procedures
+[← Library](../README.md) · 26 procedures
 
 ## General
 
@@ -28,28 +28,12 @@
 | [Compare sources by same-kind calls](36e59fb6-compare-sources-by-same-kind-calls.md) | Choose between two sources using their records on this claim kind. | candidate |
 | [Use a short same-kind record](ac9db84e-use-a-short-same-kind-record.md) | Keep trust low when few same-kind calls exist. | candidate |
 
-## Judging what other people tell you › Checking a source's record on this kind of claim › Grouping past calls by claim type
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Group calls by promised fact](0af435c3-group-calls-by-promised-fact.md) | Group past claims by the fact each promised. Keep trust marks apart. | candidate |
-| [Group calls by their test](61521332-group-calls-by-their-test.md) | Group past claims by the test that proves them. A shared subject is not enough. | candidate |
-| [Split mixed calls before grouping](2d7a5edc-split-mixed-calls-before-grouping.md) | Break a past claim into facts. Group each fact alone. | candidate |
-
 ## Judging what other people tell you › Job and link checks
 
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Find the record a role would touch](28c1e09b-find-the-record-a-role-would-touch.md) | Judge access by the papers or screens a job uses. | candidate |
 | [Match the job task to the exact fact](20f7744b-match-the-job-task-to-the-exact-fact.md) | Judge if a job lets a person know the exact fact. | candidate |
-
-## Judging what other people tell you › Job and link checks › Role access in time and place
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Add travel time to the shift end](0d98fa41-add-travel-time-to-the-shift-end.md) | Check if travel time blocks a claimed place after a shift. | candidate |
-| [Check the event place against the work site](d898527d-check-the-event-place-against-the-work-site.md) | Check if a person's site covers the claimed place. | candidate |
-| [Check the event time against the shift](4c79d45e-check-the-event-time-against-the-shift.md) | Check if a person's shift covers the claimed time. | candidate |
 
 ## Judging what other people tell you › Role duty and exact fact
 
@@ -79,28 +63,6 @@
 | [Cut the step for a weak source](d3de1e84-cut-the-step-for-a-weak-source.md) | Make a smaller move in how sure you are when a new fact comes from a source that often gets things wrong or cannot know the fact. | candidate |
 | [Set the step by the surprise gap](ffd54c3d-set-the-step-by-the-surprise-gap.md) | Choose how far one new fact moves how sure you are, by comparing how well the fact fits your old view and another view. | candidate |
 
-## Matching how sure you are to the evidence › Sizing one fact's push › Balancing surprise and source strength
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Cut the source step for a gain](16cfb679-cut-the-source-step-for-a-gain.md) | Make a smaller move when a weak source gains something if you believe a surprising claim. Name the gain, then cut the source step. | candidate |
-| [Move only on the part the source can see](016a66f1-move-only-on-the-part-the-source-can-see.md) | Keep a big surprising claim from moving you when a weak source could know only a small part. Split the claim and move only on the seen part. | candidate |
-
-## Matching how sure you are to the evidence › Sizing one fact's push › Sizing a move after a direct check
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Let your check beat a report](65e04ee8-let-your-check-beat-a-report.md) | Set the move when your own look and a report disagree. | candidate |
-| [Size the step by your check](a92e3936-size-the-step-by-your-check.md) | Set how far to move how sure you are after your own look. | candidate |
-
-## Matching how sure you are to the evidence › Sizing one fact's push › Sizing a move after a direct check › Old direct checks
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Look again after a change](6db021ee-look-again-after-a-change.md) | Refresh your own check when something happened that may change the fact. | candidate |
-| [Set a time limit for your look](fee06b56-set-a-time-limit-for-your-look.md) | Decide how long your own check stays strong, so an old look does not act fresh. | candidate |
-| [Trust slow parts, recheck fast parts](d3a042d9-trust-slow-parts-recheck-fast-parts.md) | Split an old look into parts and trust each part by how fast it changes. | candidate |
-
 ## Matching how sure you are to the evidence › Tool readings
 
 | Procedure | Purpose | Status |
@@ -108,36 +70,6 @@
 | [Check setup before you trust a reading](a4375a0b-check-setup-before-you-trust-a-reading.md) | See if a device was used as it needs, then fix it or discount the number. | candidate |
 | [Put a range around a rough reading](5e12ca60-put-a-range-around-a-rough-reading.md) | Turn a device number into a low and high value, then act only if both point the same way. | candidate |
 | [Test a device at a known point](10e5e212-test-a-device-at-a-known-point.md) | Find a device's error with a known thing, then correct its reading. | candidate |
-
-## Matching how sure you are to the evidence › Tool readings › Checking device setup and limits
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Aim the sensing part at the target](3fa5d4c8-aim-the-sensing-part-at-the-target.md) | Check that the part that feels or sees faces or touches the right thing. | candidate |
-| [Check the number against stated limits](9aa79116-check-the-number-against-stated-limits.md) | Check that a reading is inside the device's stated limits. | candidate |
-| [Wait for a steady ready state](49798f65-wait-for-a-steady-ready-state.md) | Check that power is on and the device has settled before use. | candidate |
-
-## Matching how sure you are to the evidence › Tool readings › Checking device setup and limits › Sensing part and target fit
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Match the view to the target](594ee2c3-match-the-view-to-the-target.md) | Stop a wide view from mixing the target with nearby things. | candidate |
-| [Test the path with a block](28cc5938-test-the-path-with-a-block.md) | See if the reading really comes through the open path. | candidate |
-
-## Matching how sure you are to the evidence › Tool readings › Handling rough device numbers
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Check if the range is too wide](8b965e4b-check-if-the-range-is-too-wide.md) | Decide if a rough reading can give the answer to the exactness you need. | candidate |
-| [Pick a small act safe at both ends](654b7791-pick-a-small-act-safe-at-both-ends.md) | When a range is too wide, find a small act safe for the low and high. | candidate |
-
-## Matching how sure you are to the evidence › Tool readings › Testing a device against a known value
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Check the tool gives steady readings](be1bb3bf-check-the-tool-gives-steady-readings.md) | Test if the same thing gives the same number before you compare points. | candidate |
-| [Compare errors at two known points](bb033747-compare-errors-at-two-known-points.md) | Find if a tool's error is flat or grows, then pick a fix. | candidate |
-| [Test a point in the middle](b500e30f-test-a-point-in-the-middle.md) | See if error grows in a straight line or jumps, so a simple correction is safe. | candidate |
 
 ## Matching how sure you are to the evidence › Updating a belief over many facts
 

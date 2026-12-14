@@ -2,7 +2,22 @@
 
 # Basic Reasoning
 
-[← Library](../README.md) · 7 procedures
+[← Library](../README.md) · 17 procedures
+
+## Directions and position
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Count steps between two spots](19223aae-count-steps-between-two-spots.md) | Give a step count between two spots without being off by one. | candidate |
+| [Keep two records: facing and place](7f3fd028-keep-two-records-facing-and-place.md) | Track facing and place side by side when turns and steps come mixed. | candidate |
+| [Left of a facing thing](18fa4580-left-of-a-facing-thing.md) | Find which side something is on when a facing object is named. | candidate |
+| [Mark one face and follow it](350ac301-mark-one-face-and-follow-it.md) | Find which face is on top, or which way an object faces, after turns. | candidate |
+| [Match the map to a landmark](7ebd3586-match-the-map-to-a-landmark.md) | Turn a map so its directions match the real world before you read them. | candidate |
+| [One row per moment](77aafbad-one-row-per-moment.md) | Compare two moving things only at the same moment, and find when they are level. | candidate |
+| [Plot each leg on a grid](d88346d8-plot-each-leg-on-a-grid.md) | Check whether a described path really reaches a target, and find the bad leg. | candidate |
+| [Read the axis order first](af333342-read-the-axis-order-first.md) | Find a seat or cell named by row and side without counting from the wrong end. | candidate |
+| [Turn first, then walk](62606a77-turn-first-then-walk.md) | Know which way you face after a route with turns and steps. | candidate |
+| [Undo a path](e4635cf7-undo-a-path.md) | Find the moves that bring you back to the spot you started from. | candidate |
 
 ## Estimating and sense checks
 

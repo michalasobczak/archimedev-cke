@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 49 procedures
+[← Library](../README.md) · 25 procedures
 
 ## General
 
@@ -56,96 +56,11 @@
 | [Name the group and speaker](7c980bba-name-the-group-and-speaker.md) | Label a group claim with its speaker. | candidate |
 | [Write the closest teller](047e3106-write-the-closest-teller.md) | Pick the person to name as source. | candidate |
 
-## Source tags when learning › Source labels with gaps › When to ask for a name
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Split cheap and costly steps](a370ff55-split-cheap-and-costly-steps.md) | Act on an unnamed warning without a big risk. | candidate |
-| [Use a public check before a name](a1ae6877-use-a-public-check-before-a-name.md) | Decide if a public record can confirm an unnamed claim. | candidate |
-
 ## Source tags when learning › Spoken source labels
 
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Ask for exact words](168117de-ask-for-exact-words.md) | Check if a told fact uses an earlier speaker's real words. | candidate |
-
-## Source tags when learning › Spoken source labels › Sight or sound checks
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Ask and mark saw or heard](6b74a562-ask-and-mark-saw-or-heard.md) | Find if a speaker saw an event or only heard about it. Record the answer in a short label. | candidate |
-
-## Source tags when learning › Spoken source labels › Sight or sound checks › Weak claim checks
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Ask for one sense detail](87110f90-ask-for-one-sense-detail.md) | Test a vague claim with one clear sight or sound detail, then check if the answer is specific. | candidate |
-
-## Source tags when learning › Spoken source labels › Spoken version checks
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Two speaker lines](f29eef10-two-speaker-lines.md) | Keep two spoken claims apart on one point. | candidate |
-
-## Source tags when learning › Spoken source labels › Spoken version checks › Split hold records
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Open conflict line](b396ab45-open-conflict-line.md) | Show that two separate records disagree, without mixing their facts. | candidate |
-
-## Source tags when learning › Spoken source labels › Spoken version checks › Split type checks
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Swap and restate](5bdb453e-swap-and-restate.md) | Check if each can say the other's point. | candidate |
-| [Word or fact test](f1ceb151-word-or-fact-test.md) | Sort a word fight from a fact fight. | candidate |
-
-## Source tags when learning › Written source labels › Labels for shared copies
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Mark what a photo leaves out](29f1ed23-mark-what-a-photo-leaves-out.md) | Show that a photo of a paper is not the whole paper. | candidate |
-| [Number each copy step](38666125-number-each-copy-step.md) | Number each copy so no later copy is called the original. | candidate |
-
-## Source tags when learning › Written source labels › Quoted claims in documents
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Split page claims from quotes](957a16e2-split-page-claims-from-quotes.md) | Separate a page's claims from borrowed words. | candidate |
-| [Use the verb before the quote](adf9c385-use-the-verb-before-the-quote.md) | Judge a page's claim by its quote verb. | candidate |
-
-## Source tags when learning › Written source labels › Quoted claims in documents › Reporting verbs and claim strength
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Lower a strong word without proof](63e1271d-lower-a-strong-word-without-proof.md) | Stop treating 'confirms' as fact without a shown check. | candidate |
-
-## Source tags when learning › Written source labels › Signer and writer roles
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [List the acts, then name each doer](4a1e5514-list-the-acts-then-name-each-doer.md) | Keep each act in a document with its own person, so a signature does not cover writing. | candidate |
-| [Read what the signature says](4bbe4a23-read-what-the-signature-says.md) | Find the claim a signature makes, so you give the signer only that claim. | candidate |
-
-## Source tags when learning › Written source labels › Signer and writer roles › Witness signature roles
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Test for a promise](f5493e76-test-for-a-promise.md) | A witness usually promises nothing in the deal. Check if a promise is tied to the third name. | candidate |
-
-## Source tags when learning › Written source labels › Signing for another person
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Check a signed-for line](85fcbefd-check-a-signed-for-line.md) | Decide if a signature made for another person is safe to use. | candidate |
-| [Set a three-part signature block](e4b2cdd2-set-a-three-part-signature-block.md) | Make a form that keeps signer, named person and permission apart. | candidate |
-| [Write hand, name and permission](be56bb32-write-hand-name-and-permission.md) | Record a signature made for another person. | candidate |
-
-## Source tags when learning › Written source labels › Stamp and seal roles
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Office on the mark](f2540fc9-office-on-the-mark.md) | Decide if a stamp shows an office act, not a person. | candidate |
 
 ## Source tags when learning › Written tags for new facts
 
@@ -153,17 +68,3 @@
 |---|---|---|
 | [Mark a weak tag and check it](43c1d522-mark-a-weak-tag-and-check-it.md) | Stop a fact with an unclear source from looking sure. | candidate |
 | [Write a tag key at the top](ad1e40fa-write-a-tag-key-at-the-top.md) | Keep short tags clear in a longer note. | candidate |
-
-## Source tags when learning › Written tags for new facts › Fast tags in long notes
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Park unclear tags, sweep at breaks](cf808975-park-unclear-tags-sweep-at-breaks.md) | Keep writing when a source is unclear. | candidate |
-| [Tag by speaker block](c10fca9b-tag-by-speaker-block.md) | Save time when one speaker gives many facts. | candidate |
-
-## Source tags when learning › Written tags for new facts › Tags for numbers and dates
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Keep both sources when a value changes](d2ea776b-keep-both-sources-when-a-value-changes.md) | Save the old and new number with their own sources when a price, time or date changes. | candidate |
-| [Tag a worked-out number](6e565401-tag-a-worked-out-number.md) | Stop a total or changed time from looking like a number you read or heard. | candidate |

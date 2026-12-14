@@ -2,4 +2,14 @@
 
 # Teaching and Learning
 
-[← Library](../README.md) · 0 procedures
+[← Library](../README.md) · 5 procedures
+
+## Retrieval and spaced practice
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Make a Question From a Heading](ec4ad0c0-make-a-question-from-a-heading.md) | You can turn a heading into a recall question before you read, so you know what to look for. | candidate |
+| [One Error Line](3a1b4cc6-one-error-line.md) | Turn a wrong answer into a fix you can use again. | candidate |
+| [One Hour Left](417dc42d-one-hour-left.md) | Spend a short study block on the activity that helps most. | candidate |
+| [Sort Confusing Pairs](63bc61bf-sort-confusing-pairs.md) | Tell apart two items that keep getting mixed up. | candidate |
+| [Sort Your Misses](bd167c99-sort-your-misses.md) | You can tell a blank from a near miss, and choose relearning or retesting for each one. | candidate |

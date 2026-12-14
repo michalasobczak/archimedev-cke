@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 48 procedures
+[← Library](../README.md) · 26 procedures
 
 ## General
 
@@ -31,35 +31,6 @@
 | [Count cases at each door](4b6250a6-count-cases-at-each-door.md) | Find cases that never reach the record. | candidate |
 | [Follow one case to the count](eb483138-follow-one-case-to-the-count.md) | Find where cases drop out before the rate count. | candidate |
 | [Match two separate lists](375f65d2-match-two-separate-lists.md) | Surface cases one list has but the main record lacks. | candidate |
-
-## Checking place fit › Checking case types › Checking type rules
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Find where a type changes](d4e7c5dd-find-where-a-type-changes.md) | See if two places change a case to another type at the same value. | candidate |
-| [Sort the same cases in both places](bcefeb4c-sort-the-same-cases-in-both-places.md) | Check if two places put the same cases in the same type, such as 'urgent' or 'normal'. | candidate |
-| [Write how each place picks a type](dafb1971-write-how-each-place-picks-a-type.md) | Compare the steps each place says it uses to pick a type. | candidate |
-
-## Checking place fit › Checking case types › Checking type rules › Checks without shared cases
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Compare cases by rank](b9f7069f-compare-cases-by-rank.md) | Compare type rules when two places use different scales. | candidate |
-| [Pair closest cases](0f144369-pair-closest-cases.md) | Compare type rules with no shared cases. | candidate |
-
-## Checking place fit › Checking case types › Checking type rules › Many-type checks
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Check every type pair once](14c49020-check-every-type-pair-once.md) | Make sure no pair of many type names is left untested. | candidate |
-| [Compare type counts side by side](fb45e3f2-compare-type-counts-side-by-side.md) | Spot hidden type mismatches across many types before testing cases. | candidate |
-
-## Checking place fit › Checking case types › Checking type rules › Two-clue type checks
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Check if the two clues move together](74f2a3b3-check-if-the-two-clues-move-together.md) | See if the clues are linked, so you cannot tell them apart. | candidate |
-| [Compare cases where the clues disagree](1d3add8d-compare-cases-where-the-clues-disagree.md) | Use cases where the two clues point to opposite types to see which clue wins. | candidate |
 
 ## Checking what strong memories hide
 
@@ -102,57 +73,9 @@
 | [Check same days in both places](65395e6b-check-same-days-in-both-places.md) | Make sure both places are measured over the same time and events. | candidate |
 | [Check the old gap is steady](49989ae7-check-the-old-gap-is-steady.md) | See if the usual gap between two places is steady enough to judge a change. | candidate |
 
-## Telling real change from normal ups and downs › Comparing change across places › Comparing places of different size
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Match the counting unit before you divide](4dd24ccf-match-the-counting-unit-before-you-divide.md) | Stop a rate from looking big because units differ. | candidate |
-| [Turn each gain into a percent of its start](283f8c5d-turn-each-gain-into-a-percent-of-its-start.md) | Compare change when places differ in size. | candidate |
-
-## Telling real change from normal ups and downs › Comparing change across places › Comparing places of different size › Picking a fair size number
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Remove double-counted people](c6f3d3cf-remove-double-counted-people.md) | Check the size number counts each person once. | candidate |
-| [Same period top and bottom](c35208ca-same-period-top-and-bottom.md) | Check the claim and size number use the same time. | candidate |
-
-## Telling real change from normal ups and downs › Comparing change across places › Comparing places of different size › Turning a rate gap into real cases
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Put rates on one base](07c34653-put-rates-on-one-base.md) | Make two rates use the same size before you subtract them. | candidate |
-| [Use the group the rate counts](ef61a7c0-use-the-group-the-rate-counts.md) | Stop using the whole town when the rate only counts a smaller group. | candidate |
-
 ## Telling real change from normal ups and downs › Picking a second signal
 
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Check the second move beats its usual range](3c135d2b-check-the-second-move-beats-its-usual-range.md) | Pick a second count whose expected move is bigger than its normal ups and downs. | candidate |
 | [Trace a second count to its own record](7a578774-trace-a-second-count-to-its-own-record.md) | Pick a second count that is not copied from the first. | candidate |
-
-## Telling real change from normal ups and downs › Picking a second signal › Fitting a second count to the claimed size
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Check the unit behind the claim](e5bb8a59-check-the-unit-behind-the-claim.md) | Check if the claim and the second count use the same unit or a stable link. | candidate |
-| [Drop counts with steps bigger than the claim](a113fd5f-drop-counts-with-steps-bigger-than-the-claim.md) | Find a second count that moves in big steps and cannot show a small change. | candidate |
-
-## Telling real change from normal ups and downs › Picking a second signal › Fitting a second count to the claimed size › Matching units before predicting
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Cross-check with two links](8e0dcca6-cross-check-with-two-links.md) | Check one count with two links. | candidate |
-| [Test link with past pairs](fbdd5f1f-test-link-with-past-pairs.md) | Check if the link between two counts is steady. | candidate |
-
-## Telling real change from normal ups and downs › Picking a second signal › Fitting a second count to the claimed size › Spotting counts that cannot move
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Find a count's top limit](ef753f46-find-a-count-s-top-limit.md) | Find the highest value a count can show. | candidate |
-| [Reject a rise past the top limit](3776439e-reject-a-rise-past-the-top-limit.md) | Drop a count that cannot reach a claimed new level. | candidate |
-
-## Telling real change from normal ups and downs › Picking a second signal › Fitting a second count to the claimed size › Turning claim words into a size band
-
-| Procedure | Purpose | Status |
-|---|---|---|
-| [Set the smallest and largest it could mean](22a69413-set-the-smallest-and-largest-it-could-mean.md) | Turn a loose size word into a low and high times change. | candidate |
