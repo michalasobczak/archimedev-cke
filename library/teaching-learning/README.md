@@ -2,16 +2,35 @@
 
 # Teaching and Learning
 
-[← Library](../README.md) · 12 procedures
+[← Library](../README.md) · 26 procedures
 
 ## Choosing between methods
 
 | Procedure | Purpose | Status |
 |---|---|---|
+| [Compare Your First Move](7d0156dd-compare-your-first-move.md) | Name the clue in a problem that forces one method, by comparing with a worked solution. | candidate |
+| [Label Before You Solve](ac69d7f7-label-before-you-solve.md) | Find out whether your weak point is choosing a method or doing the method. | candidate |
+| [Match the Ask First](f00e2018-match-the-ask-first.md) | Pick the right method family from what the question wants, before you open any formula. | candidate |
 | [Mixed Set, Named Method](bec7306b-mixed-set-named-method.md) | Practise choosing a method, not only using one you already know. | candidate |
 | [Restate Before You Pick](abda9084-restate-before-you-pick.md) | Stop a keyword from pushing you to the wrong method. | candidate |
 | [Second Route Check](53f5ae0e-second-route-check.md) | Confirm an answer by a different route, and read a mismatch as a clue. | candidate |
+| [Try a Tiny Version](50b3f1af-try-a-tiny-version.md) | Settle a hard method choice by testing it on a small case where the right method is easy to see. | candidate |
 | [Two Hits Make a Rule](467ec5e2-two-hits-make-a-rule.md) | You can turn repeated cases into a short rule for picking a method. | candidate |
+
+## Learning goals and prerequisites
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Ask Why Twice, Then Test Small](4e2b8089-ask-why-twice-then-test-small.md) | You can trace a vague prerequisite down to one piece you can test, without digging forever. | candidate |
+| [Check the Ask Before Blaming Skill](641f0d96-check-the-ask-before-blaming-skill.md) | You can tell a reading mistake apart from a missing skill after a task goes wrong. | candidate |
+| [Cut the Goal to One Step](00920c60-cut-the-goal-to-one-step.md) | You can fix a goal that is too big when a cold attempt fails at every step. | candidate |
+| [Keep the First Draft](2bf3f424-keep-the-first-draft.md) | You can keep a record of a failed attempt so the fix can be checked instead of guessed. | candidate |
+| [Last Good Move, First Bad Move](aeb63490-last-good-move-first-bad-move.md) | Name the exact gap in a failed attempt by finding the line where it broke. | candidate |
+| [Match the Drill to the Goal](9c1134eb-match-the-drill-to-the-goal.md) | You can pick a practice item that really tests the goal, so a good score means something. | candidate |
+| [One Hint Rule](5adde999-one-hint-rule.md) | Tell a missing cue apart from a missing skill when someone is stuck. | candidate |
+| [Pick the One Quality That Decides](b742315b-pick-the-one-quality-that-decides.md) | Score a first attempt on one quality only, so the result gives a clear pass or fail. | candidate |
+| [Score the Thing Made](e902a3a5-score-the-thing-made.md) | Judge an attempt by what it produced, so the score points at the gap and not at your effort. | candidate |
+| [Stranger Scores the Goal](10572b95-stranger-scores-the-goal.md) | You can find out whether a written goal is clear, by testing it on someone else. | candidate |
 
 ## Retrieval and spaced practice
 
