@@ -2,21 +2,29 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 30 procedures
+[← Library](../README.md) · 38 procedures
 
 ## General
 
 | Procedure | Purpose | Status |
 |---|---|---|
+| [Ask if the search could find it](4d844e3d-ask-if-the-search-could-find-it.md) | Decide what 'we found no sign' can really prove. | candidate |
 | [Ask what would prove it wrong](1c3a39c6-ask-what-would-prove-it-wrong.md) | Tell whether a claim can be tested at all. | candidate |
 | [Build the strong case first](8e78c330-build-the-strong-case-first.md) | Answer the best version of a view you dislike, not a weak one. | candidate |
+| [Chain the small chances](19feec37-chain-the-small-chances.md) | Judge a warning that stacks many small risks into one big risk. | candidate |
+| [Cut the loaded words out](df8b6bf6-cut-the-loaded-words-out.md) | Find the plain claim inside a claim pushed by strong feelings, and judge only that plain claim. | candidate |
 | [Find the hidden bridge](0938a69b-find-the-hidden-bridge.md) | Find the unstated belief that links the reasons to the conclusion, so you can test it. | candidate |
+| [Fix what each word covers](412d29ad-fix-what-each-word-covers.md) | Read a claim with every, some or none in one fixed meaning. | candidate |
 | [Flip the assumption test](7f8aaee3-flip-the-assumption-test.md) | Decide whether a possible hidden belief is really needed by the argument. | candidate |
 | [Make a vague claim easy to test](76fd9341-make-a-vague-claim-easy-to-test.md) | Turn a fuzzy claim into a clear test with a pass mark you set before you look. | candidate |
 | [Match the size of the claim](25c7b3b3-match-the-size-of-the-claim.md) | Check whether the conclusion claims more than the reasons can carry. | candidate |
 | [Pin the shifting word](eef8abbd-pin-the-shifting-word.md) | Catch a key word that changes meaning in the middle of an argument. | candidate |
+| [Put the proof on the right side](2380e2e2-put-the-proof-on-the-right-side.md) | Know who must bring evidence when two people disagree. | candidate |
+| [Sort word claims from world claims](02b261e6-sort-word-claims-from-world-claims.md) | Decide if a claim needs a test in the world or only a check of word meaning. | candidate |
 | [Swap the round reason](d8bffa40-swap-the-round-reason.md) | Spot a reason that only repeats the conclusion, and put a real reason in its place. | candidate |
 | [Test the hardest case first](9a990f2b-test-the-hardest-case-first.md) | Pick the case most likely to break a claim and test it before the easy cases. | candidate |
+| [Test the whole on its own](ecad9dec-test-the-whole-on-its-own.md) | Stop a good part from proving that the whole is good. | candidate |
+| [Test two claims together](83f9d4e9-test-two-claims-together.md) | Find out if two claims can both be true at the same time. | candidate |
 
 ## Deciding what one broken case proves
 

@@ -2,19 +2,25 @@
 
 # Heuristics
 
-[← Library](../README.md) · 26 procedures
+[← Library](../README.md) · 32 procedures
 
 ## General
 
 | Procedure | Purpose | Status |
 |---|---|---|
+| [Ask for a link before a streak](9888d126-ask-for-a-link-before-a-streak.md) | Keep your chance estimate steady when a run looks like a pattern. | candidate |
+| [Ask if the gain must come from someone](a1b69008-ask-if-the-gain-must-come-from-someone.md) | Stop assuming that one side's gain is another side's loss. | candidate |
+| [Ask what the number really tracks](6d86247b-ask-what-the-number-really-tracks.md) | Catch a target that can rise while the real thing stays the same or gets worse. | candidate |
 | [Check if the crowd knows or just copies](051523af-check-if-the-crowd-knows-or-just-copies.md) | Decide if 'follow the crowd' is a good guide in this place. | candidate |
 | [Check results before and after an extreme](78e2154f-check-results-before-and-after-an-extreme.md) | Decide if a special result marks a real change. | candidate |
 | [Check why you recognise the name](a8b4f8ae-check-why-you-recognise-the-name.md) | Decide if 'pick the one you know' points to good quality here, or only to fame. | candidate |
 | [Compare an extreme with the usual level](b14bdf07-compare-an-extreme-with-the-usual-level.md) | Spot when a very good or bad result is mostly chance. | candidate |
 | [Compare where the rule worked with where you are](d74b1819-compare-where-the-rule-worked-with-where-you-are.md) | Find out if a rule of thumb from one place still works in a new place. | candidate |
 | [Divide cases by chances to see them](7a8a7be8-divide-cases-by-chances-to-see-them.md) | Compare seen cases with the number of chances to see them. | candidate |
+| [Find the count behind a rate](30ce052f-find-the-count-behind-a-rate.md) | Judge if a quoted rate is real or just noise. | candidate |
 | [Forecast the next result near the usual level](88f45af5-forecast-the-next-result-near-the-usual-level.md) | Avoid expecting a special result to repeat. | candidate |
+| [Name the easy question you answered](22eb7fd0-name-the-easy-question-you-answered.md) | Stop a quick, easy answer from taking the place of the hard question. | candidate |
+| [Price the next step alone](017dafbe-price-the-next-step-alone.md) | Decide whether to add more effort by looking only at the next unit of work. | candidate |
 | [Remove repeats before you count examples](844c7f6d-remove-repeats-before-you-count-examples.md) | Stop repeated tellings of one event from feeling like many events. | candidate |
 
 ## Checking place fit
