@@ -2,22 +2,29 @@
 
 # Epistemology
 
-[← Library](../README.md) · 32 procedures
+[← Library](../README.md) · 39 procedures
 
 ## General
 
 | Procedure | Purpose | Status |
 |---|---|---|
+| [Ask what changed since](3b873b00-ask-what-changed-since.md) | Use an old fact safely by naming what could have changed it. | candidate |
 | [Check if the source could know](d8775977-check-if-the-source-could-know.md) | Decide whose claim to trust by asking how each person could have learned the fact, not by how sure or nice they seem. | candidate |
 | [Check the source's earlier words](94869bd2-check-the-source-s-earlier-words.md) | Catch a source changing a story with no reason. | candidate |
 | [Check what the source gains](b1bfab91-check-what-the-source-gains.md) | Notice when a source gains or loses from what you believe, and raise your level of checking when they do. | candidate |
+| [Count the cases left out](4162262d-count-the-cases-left-out.md) | Judge how much a chosen example proves. | candidate |
+| [Cut numbers taken under watch](c19dc730-cut-numbers-taken-under-watch.md) | Discount a number that rose while people knew they were being measured. | candidate |
+| [Judge the claim after the speaker](9d30a523-judge-the-claim-after-the-speaker.md) | Keep testing a claim on its own evidence when the speaker lost trust. | candidate |
 | [Keep one fact from flipping a strong belief](18b43a26-keep-one-fact-from-flipping-a-strong-belief.md) | Stop one fact from erasing a belief you had good reason to hold. | candidate |
 | [Order events before a cause](ac18715f-order-events-before-a-cause.md) | Drop a cause that starts after the thing it is meant to explain. | candidate |
 | [Split seen from concluded](f8ae87ce-split-seen-from-concluded.md) | Tell what a report actually saw from what it guessed, so you trust the seen part and check the guess. | candidate |
+| [Swap the speaker's side](35b221d6-swap-the-speaker-s-side.md) | Catch a claim you accept fast because it backs your side. | candidate |
+| [Test the arrow both ways](0e0e8204-test-the-arrow-both-ways.md) | Hold a cause claim until one direction fits better. | candidate |
 | [Trace a claim to its first source](426a8faf-trace-a-claim-to-its-first-source.md) | Find out if a passed-on claim really comes from someone who saw it, and spot details that changed along the way. | candidate |
 | [Treat your own reason as a report](1ad5f24e-treat-your-own-reason-as-a-report.md) | Check why you did or skipped something instead of trusting the first reason. | candidate |
 | [Weigh evidence by fake cost](60ef2f89-weigh-evidence-by-fake-cost.md) | Give cheap-to-copy evidence low weight until a hard check confirms it. | candidate |
 | [Weigh your gain beside the evidence](a433a9fa-weigh-your-gain-beside-the-evidence.md) | Stop a belief from being held up by what believing it saves you. | candidate |
+| [Widen a group number for one case](47f4cee0-widen-a-group-number-for-one-case.md) | Use an average for one case without pretending it fits exactly. | candidate |
 
 ## First record search
 

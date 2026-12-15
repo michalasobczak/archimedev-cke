@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 39 procedures
+[← Library](../README.md) · 40 procedures
 
 ## General
 
@@ -19,6 +19,7 @@
 | [Check why you recognise the name](a8b4f8ae-check-why-you-recognise-the-name.md) | Decide if 'pick the one you know' points to good quality here, or only to fame. | candidate |
 | [Compare an extreme with the usual level](b14bdf07-compare-an-extreme-with-the-usual-level.md) | Spot when a very good or bad result is mostly chance. | candidate |
 | [Compare where the rule worked with where you are](d74b1819-compare-where-the-rule-worked-with-where-you-are.md) | Find out if a rule of thumb from one place still works in a new place. | candidate |
+| [Count the people who agree](58237c13-count-the-people-who-agree.md) | Stop treating your own view as everyone's view. | candidate |
 | [Divide cases by chances to see them](7a8a7be8-divide-cases-by-chances-to-see-them.md) | Compare seen cases with the number of chances to see them. | candidate |
 | [Find the count behind a rate](30ce052f-find-the-count-behind-a-rate.md) | Judge if a quoted rate is real or just noise. | candidate |
 | [Find the share from the biggest few](9a5cd91f-find-the-share-from-the-biggest-few.md) | See if a quoted average is carried by a few big cases. | candidate |
