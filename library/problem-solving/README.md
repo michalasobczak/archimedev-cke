@@ -2,16 +2,22 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 30 procedures
+[← Library](../README.md) · 36 procedures
 
 ## General
 
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Ask what the result must let someone do](5efa126b-ask-what-the-result-must-let-someone-do.md) | Turn a vague complaint into a clear result you can check. | candidate |
+| [Check the answer against hard limits](d3a928ed-check-the-answer-against-hard-limits.md) | Catch a wrong answer before you use it. | candidate |
 | [Copy a target from a good past case](ee823562-copy-a-target-from-a-good-past-case.md) | Turn 'worse' into a clear level by comparing with a good case. | candidate |
+| [Find the one limit that caps you](fa79f48f-find-the-one-limit-that-caps-you.md) | Find which single limit sets the result, and put effort only there. | candidate |
+| [Guess one side of a loop](2b7f1c86-guess-one-side-of-a-loop.md) | Move ahead when two steps each need the other's answer. | candidate |
+| [Guess the size before you compute](34484e1b-guess-the-size-before-you-compute.md) | Catch a big slip early by comparing an exact answer with a rough size. | candidate |
+| [Put every number in one unit](39e9b57f-put-every-number-in-one-unit.md) | Combine numbers safely when they use different units. | candidate |
 | [Split a group in half to find the bad item](2bf59e5b-split-a-group-in-half-to-find-the-bad-item.md) | Find which item in a mixed group causes a problem, when items are not in a line. | candidate |
 | [Test the middle of a chain](4cd6ba36-test-the-middle-of-a-chain.md) | Find the broken part in a line of connected parts with few tests. | candidate |
+| [Undo one change at a time](1c107977-undo-one-change-at-a-time.md) | Keep only the change that really caused the gain. | candidate |
 | [Write the test before you fix](5f3200ef-write-the-test-before-you-fix.md) | Check that a target can be judged before you try a fix. | candidate |
 
 ## Breaking a big problem into smaller ones
