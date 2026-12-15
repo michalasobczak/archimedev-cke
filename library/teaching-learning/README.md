@@ -2,7 +2,19 @@
 
 # Teaching and Learning
 
-[← Library](../README.md) · 26 procedures
+[← Library](../README.md) · 33 procedures
+
+## Building concepts from examples
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Add One Near Miss](b8de3291-add-one-near-miss.md) | You can find the edge of a concept by adding one case that almost fits and naming the feature it lacks. | candidate |
+| [One Test Question, Two Slots](5c6f788e-one-test-question-two-slots.md) | Tell apart two ideas that keep merging, with a question that must give two different answers. | candidate |
+| [Sort Before You Compute](91d396f4-sort-before-you-compute.md) | You can group cases by what a concept means before you touch its formula, and you can tell when you are only matching symbols. | candidate |
+| [Swap the Shared Surface](557a3b3a-swap-the-shared-surface.md) | You can tell which shared look of your examples does not matter. | candidate |
+| [Three Examples Plus a Border](48a5ccaa-three-examples-plus-a-border.md) | You can show you own a concept, not only its words. | candidate |
+| [Try a Case From Another Setting](de23ad00-try-a-case-from-another-setting.md) | Find out if your definition is too narrow, by testing it on a case from a place you never used. | candidate |
+| [Watch the First Check](ecbf66dd-watch-the-first-check.md) | You can find a learner's working definition by watching which feature they check first, then teach from that feature. | candidate |
 
 ## Choosing between methods
 
