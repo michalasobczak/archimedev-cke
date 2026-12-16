@@ -2,7 +2,7 @@
 
 # Metacognition
 
-[← Library](../README.md) · 40 procedures
+[← Library](../README.md) · 45 procedures
 
 ## General
 
@@ -11,14 +11,19 @@
 | [Act out the first step](a1821fa2-act-out-the-first-step.md) | Find the first step you cannot do with the things you have. | candidate |
 | [Ask the question others need first](e243b73d-ask-the-question-others-need-first.md) | Put sub-questions in an order so the one that decides the others gets answered first. | candidate |
 | [Check a summary for lost rules](4d0639a2-check-a-summary-for-lost-rules.md) | Trust your own summary by finding the limits it dropped. | candidate |
+| [Check old notes first](d9039f32-check-old-notes-first.md) | Reuse an answer you already found instead of doing the work again. | candidate |
 | [Choose memorize or write down now](c6b65aff-choose-memorize-or-write-down-now.md) | Decide at once how a detail will still be there after today. | candidate |
 | [Clear one unknown term before more](789152de-clear-one-unknown-term-before-more.md) | Keep study honest by fixing words you cannot explain before adding new ones. | candidate |
 | [List ideas before judging](0c5b4684-list-ideas-before-judging.md) | Keep good options alive by making ideas first and picking later. | candidate |
 | [Mark what you cannot picture](13234da6-mark-what-you-cannot-picture.md) | Find unclear lines by trying to picture each action. | candidate |
 | [Match the answer to the question asked](60552c6f-match-the-answer-to-the-question-asked.md) | Catch an answer that solves a nearby question instead of the one asked. | candidate |
 | [Name the blocker first](ebe1cafa-name-the-blocker-first.md) | Find out if you are stuck on work or on a choice, then clear that one. | candidate |
+| [Name the job of each step](0d550d3c-name-the-job-of-each-step.md) | Judge whether a step you did not write is worth doing. | candidate |
+| [Re-check the goal after a method change](44feeba8-re-check-the-goal-after-a-method-change.md) | Keep a new method tied to the same goal you started with. | candidate |
+| [Scale the plan with your last time](17b1b965-scale-the-plan-with-your-last-time.md) | Give a task a time that matches your real speed, not your hope. | candidate |
 | [Stop and switch after a set time](60158e22-stop-and-switch-after-a-set-time.md) | Leave a stuck task in time, instead of pushing the same way for hours. | candidate |
 | [Stop at the asked precision](68e26cc4-stop-at-the-asked-precision.md) | Give the exactness the task needs and no more. | candidate |
+| [Write the next small step before you stop](e40fc52d-write-the-next-small-step-before-you-stop.md) | Restart work fast after an interruption instead of reading everything again. | candidate |
 
 ## Checking instructions before you start
 

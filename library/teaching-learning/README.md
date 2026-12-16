@@ -2,7 +2,7 @@
 
 # Teaching and Learning
 
-[← Library](../README.md) · 47 procedures
+[← Library](../README.md) · 49 procedures
 
 ## Building concepts from examples
 
@@ -33,11 +33,13 @@
 
 | Procedure | Purpose | Status |
 |---|---|---|
+| [Change One Thing, Compare](20678fa6-change-one-thing-compare.md) | You can show which parts of a method stay and which change, by demoing a second case that differs in one feature. | candidate |
 | [Cut the Cues to a Short Card](ba461814-cut-the-cues-to-a-short-card.md) | Turn the cues you say out loud into a small card the learner uses alone, with no dead lines. | candidate |
 | [Hand Over the Talking](bc6014e0-hand-over-the-talking.md) | Let the learner explain each move while you stay quiet, and fix only wrong reasons. | candidate |
 | [Leave One Step Blank](783bcbd6-leave-one-step-blank.md) | You can hand one decision to the learner and see if they pick the right check with no help. | candidate |
 | [Mark Where the Load Jumps](5e4116c4-mark-where-the-load-jumps.md) | Find the step in a demo where the work suddenly gets hard, and change only that step. | candidate |
 | [Plan the Fade Before You Start](09204905-plan-the-fade-before-you-start.md) | You can set in advance how much help drops away, so handing over does not depend on mood. | candidate |
+| [Restart Where They Ask](9b7d4fb8-restart-where-they-ask.md) | You can pick the right restart point for a re-demo, by starting at the step the learner doubts first. | candidate |
 | [Say the Cue Before the Move](be1f41ab-say-the-cue-before-the-move.md) | You can show why each choice in a demo happens, by naming the signal in the material first. | candidate |
 | [Wait One Retry After a Wrong Move](0ab014fc-wait-one-retry-after-a-wrong-move.md) | Tell a one-off slip from a real gap by giving one retry before you help. | candidate |
 | [Write the Solo Task First](92c4e081-write-the-solo-task-first.md) | You can fix what the learner must do alone before you demo, and cut the demo to fit it. | candidate |
