@@ -2,20 +2,33 @@
 
 # Decision Theory
 
-[← Library](../README.md) · 34 procedures
+[← Library](../README.md) · 47 procedures
 
 ## General
 
 | Procedure | Purpose | Status |
 |---|---|---|
 | [Add an exit before a one-way choice](1a02dd5f-add-an-exit-before-a-one-way-choice.md) | Make a one-way choice safer by adding a way out. | candidate |
+| [Add the costs it forces](c54de2d1-add-the-costs-it-forces.md) | Compare choices by the total they pull you into, not by the price on the tag. | candidate |
+| [Add your share to the shared pool](6a4cbfc9-add-your-share-to-the-shared-pool.md) | Decide when your own use eats into a shared supply, price or line. | candidate |
 | [Ask if new facts could change your choice](f867f2b2-ask-if-new-facts-could-change-your-choice.md) | Stop gathering information when more facts would not change what you do. | candidate |
 | [Ask the fresh-start question](06e2dad9-ask-the-fresh-start-question.md) | Decide to continue by asking if you would start today. | candidate |
+| [Ask the friend question](448d0873-ask-the-friend-question.md) | Break your own pull by giving the advice you would give someone else. | candidate |
 | [Check if one bad result can ruin you](0c8a2bfe-check-if-one-bad-result-can-ruin-you.md) | Stop a low average cost from hiding a loss you cannot survive. | candidate |
 | [Check if your reason looks back](40be0f90-check-if-your-reason-looks-back.md) | Find and drop a past-cost reason, then decide by future facts. | candidate |
+| [Cut the option another option beats](8de4428a-cut-the-option-another-option-beats.md) | Shrink a choice list fast by removing options that lose to another option on every point, so you only weigh real rivals. | candidate |
+| [List the approvers first](8f714337-list-the-approvers-first.md) | Pick an option that survives the people who must say yes. | candidate |
 | [Look first, then leap](d16954b7-look-first-then-leap.md) | Choose well when options come one at a time and you must say yes or no at once, with no way back. | candidate |
+| [Mark the repeat deal](42d7e77e-mark-the-repeat-deal.md) | Judge a deal by its price now and by what you will owe the same person later. | candidate |
+| [Mark who pays the loss](ed96aa08-mark-who-pays-the-loss.md) | See which costs truly land on you, and set a limit when someone else pays. | candidate |
+| [Name what your pick tells others](3ca37a67-name-what-your-pick-tells-others.md) | Weigh the message your choice sends to people watching, not only the gain it gives you. | candidate |
+| [Price the wait](f9ade31b-price-the-wait.md) | Decide whether to wait for a better answer or act now, using one cost number. | candidate |
+| [Score each option before you compare](0ca2d76f-score-each-option-before-you-compare.md) | Judge each option by its own facts, so the other options on the page do not move your mind. | candidate |
 | [Set a stop rule before you search](19e0f3e3-set-a-stop-rule-before-you-search.md) | Decide in advance when an option is good enough and when to stop looking, so you neither search forever nor choose too fast. | candidate |
+| [Set the price cap first](8fa2bcef-set-the-price-cap-first.md) | Fix the most you will pay before you see any real offer, so the price cannot move you. | candidate |
+| [Shrink later pay to today](a1e4cf73-shrink-later-pay-to-today.md) | Compare offers that pay at different times. | candidate |
 | [Sort choices by cost to undo](610c5589-sort-choices-by-cost-to-undo.md) | Choose fast when undo is easy. Choose slow when it is not. | candidate |
+| [Subtract the cost of collecting](ab06944b-subtract-the-cost-of-collecting.md) | Keep an offer only if the gain still wins after the cost of getting it. | candidate |
 | [Weigh undo cost with wrong cost](734496bc-weigh-undo-cost-with-wrong-cost.md) | Set how much time a choice needs by two costs. | candidate |
 
 ## Comparing options with many features
