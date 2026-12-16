@@ -2,7 +2,7 @@
 
 # Epistemology
 
-[← Library](../README.md) · 39 procedures
+[← Library](../README.md) · 45 procedures
 
 ## General
 
@@ -12,11 +12,17 @@
 | [Check if the source could know](d8775977-check-if-the-source-could-know.md) | Decide whose claim to trust by asking how each person could have learned the fact, not by how sure or nice they seem. | candidate |
 | [Check the source's earlier words](94869bd2-check-the-source-s-earlier-words.md) | Catch a source changing a story with no reason. | candidate |
 | [Check what the source gains](b1bfab91-check-what-the-source-gains.md) | Notice when a source gains or loses from what you believe, and raise your level of checking when they do. | candidate |
+| [Check where the analogy breaks](36c16721-check-where-the-analogy-breaks.md) | Stop a comparison from carrying a conclusion it cannot support. | candidate |
 | [Count the cases left out](4162262d-count-the-cases-left-out.md) | Judge how much a chosen example proves. | candidate |
+| [Count what the filter missed](525c6ca1-count-what-the-filter-missed.md) | Treat a filtered count as a floor, not a total, and see if the missing cases change your decision. | candidate |
 | [Cut numbers taken under watch](c19dc730-cut-numbers-taken-under-watch.md) | Discount a number that rose while people knew they were being measured. | candidate |
 | [Judge the claim after the speaker](9d30a523-judge-the-claim-after-the-speaker.md) | Keep testing a claim on its own evidence when the speaker lost trust. | candidate |
 | [Keep one fact from flipping a strong belief](18b43a26-keep-one-fact-from-flipping-a-strong-belief.md) | Stop one fact from erasing a belief you had good reason to hold. | candidate |
+| [List what a question assumes](78f6720f-list-what-a-question-assumes.md) | Answer a question without swallowing a doubtful assumption inside it. | candidate |
+| [Match the field to the claim](09af045d-match-the-field-to-the-claim.md) | Cut the weight of an opinion when the speaker's training does not cover the claim or its method. | candidate |
 | [Order events before a cause](ac18715f-order-events-before-a-cause.md) | Drop a cause that starts after the thing it is meant to explain. | candidate |
+| [Set a re-check date before a fact dies](346f3fde-set-a-re-check-date-before-a-fact-dies.md) | Use a fact that can expire, and stop using it on time instead of after it dies. | candidate |
+| [Sort a figure into fact or hope](e4253591-sort-a-figure-into-fact-or-hope.md) | Tell a measured number from a target, forecast or wish, so only the measured one counts as data. | candidate |
 | [Split seen from concluded](f8ae87ce-split-seen-from-concluded.md) | Tell what a report actually saw from what it guessed, so you trust the seen part and check the guess. | candidate |
 | [Swap the speaker's side](35b221d6-swap-the-speaker-s-side.md) | Catch a claim you accept fast because it backs your side. | candidate |
 | [Test the arrow both ways](0e0e8204-test-the-arrow-both-ways.md) | Hold a cause claim until one direction fits better. | candidate |

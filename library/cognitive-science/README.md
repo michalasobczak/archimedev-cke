@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 33 procedures
+[← Library](../README.md) · 35 procedures
 
 ## General
 
@@ -17,9 +17,11 @@
 | [Find the first record](137ab03f-find-the-first-record.md) | Tell if a fact came from you or from someone else. | candidate |
 | [Fix the lines before you score](59716892-fix-the-lines-before-you-score.md) | Pick between options without letting the newest or loudest one win. | candidate |
 | [Group a long list into named chunks](055fb4ee-group-a-long-list-into-named-chunks.md) | Hold a long list in mind by working with 3 or 4 groups instead of many single items. | candidate |
+| [List three causes before testing](58aba8a8-list-three-causes-before-testing.md) | Find the real cause of one puzzling fact without chasing the first idea that comes. | candidate |
 | [Listen for plan words in the memory](4af16d9f-listen-for-plan-words-in-the-memory.md) | Tell a memory of deciding from a memory of finishing. | candidate |
 | [Practise in the real setting](994271bf-practise-in-the-real-setting.md) | Make your recall work in the place and state where you will perform. | candidate |
 | [Predict before you look](e291ce7e-predict-before-you-look.md) | Test your understanding by guessing what will happen after a change, then checking. | candidate |
+| [Price the empty box](3d00d787-price-the-empty-box.md) | Treat doing nothing as a real choice and compare it with the others. | candidate |
 | [Rate, explain, rate again](5f57ac0c-rate-explain-rate-again.md) | Catch when your confidence is higher than your real knowledge. | candidate |
 | [Read the case you set aside](33108085-read-the-case-you-set-aside.md) | Find out if a decision still stands when you look at the evidence you skipped. | candidate |
 | [Rewrite the offer in plain terms](424c1e4f-rewrite-the-offer-in-plain-terms.md) | Choose by what really changes, not by gain or loss words. | candidate |
