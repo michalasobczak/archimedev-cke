@@ -2,7 +2,20 @@
 
 # Basic Reasoning
 
-[← Library](../README.md) · 34 procedures
+[← Library](../README.md) · 42 procedures
+
+## Asking for missing information
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Ask for a low and a high](8a31a515-ask-for-a-low-and-a-high.md) | Make a plan when the number you need is unknown. | candidate |
+| [Ask the blocking one](80960aa3-ask-the-blocking-one.md) | Send one question at a time when several facts are unknown. | candidate |
+| [Ask the limit, not the item](8bc0cfe5-ask-the-limit-not-the-item.md) | Get a usable answer when the thing you want has no name. | candidate |
+| [Ask the rule once, then sort](2022dbae-ask-the-rule-once-then-sort.md) | Sort many items with one question instead of many questions. | candidate |
+| [Ask what done looks like](951ec0f2-ask-what-done-looks-like.md) | Stop work at the right moment when the target is vague. | candidate |
+| [Ask what was already tried](c1235078-ask-what-was-already-tried.md) | Start a plan after the last failed try instead of repeating it. | candidate |
+| [Assume a value, ask yes or no](82147393-assume-a-value-ask-yes-or-no.md) | Fill a missing fact with one short question instead of a long one. | candidate |
+| [Check the given list first](7aad105f-check-the-given-list-first.md) | Find which facts are really missing before you ask anyone. | candidate |
 
 ## Breaking a problem into steps
 
