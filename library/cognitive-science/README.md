@@ -2,7 +2,7 @@
 
 # Cognitive Science
 
-[← Library](../README.md) · 35 procedures
+[← Library](../README.md) · 42 procedures
 
 ## General
 
@@ -10,21 +10,28 @@
 |---|---|---|
 | [Ask a new person](aa908bc0-ask-a-new-person.md) | Check if a thing is still strong to a new person. | candidate |
 | [Ask a person without the label](afe4d077-ask-a-person-without-the-label.md) | Compare your view with someone who did not hear the label. | candidate |
+| [Block the cue that starts the slip](074b7964-block-the-cue-that-starts-the-slip.md) | Stop one habit by putting a wall in the way at the moment that starts it. A wall means anything that adds time or work. | candidate |
 | [Check the memory's view](4b4d8bd6-check-the-memory-s-view.md) | Spot a told story by what you see and hear in the memory. | candidate |
+| [Close other tasks before deep work](cdf2eb7b-close-other-tasks-before-deep-work.md) | Hold one hard task in mind by closing the other tasks first. | candidate |
 | [Compare the story with its own part](717fbbdb-compare-the-story-with-its-own-part.md) | Stop a detailed story from looking likelier than the plain group it sits inside. | candidate |
 | [Count before you judge how often](bfab79fa-count-before-you-judge-how-often.md) | Judge how often something happens by a count you wrote, not by how fast examples came. | candidate |
 | [Explain it step by step](8fbc8c22-explain-it-step-by-step.md) | Find out if you really understand how something works, or if it only feels familiar. | candidate |
 | [Find the first record](137ab03f-find-the-first-record.md) | Tell if a fact came from you or from someone else. | candidate |
 | [Fix the lines before you score](59716892-fix-the-lines-before-you-score.md) | Pick between options without letting the newest or loudest one win. | candidate |
 | [Group a long list into named chunks](055fb4ee-group-a-long-list-into-named-chunks.md) | Hold a long list in mind by working with 3 or 4 groups instead of many single items. | candidate |
+| [Hang list items on a walk route](fc94e8ca-hang-list-items-on-a-walk-route.md) | Recall a short list in the right order. | candidate |
 | [List three causes before testing](58aba8a8-list-three-causes-before-testing.md) | Find the real cause of one puzzling fact without chasing the first idea that comes. | candidate |
 | [Listen for plan words in the memory](4af16d9f-listen-for-plan-words-in-the-memory.md) | Tell a memory of deciding from a memory of finishing. | candidate |
+| [Name the feeling, then test the fit](e305e41b-name-the-feeling-then-test-the-fit.md) | Keep a strong feeling from making the choice for you. | candidate |
+| [Pin a missed task to a slot](774b191f-pin-a-missed-task-to-a-slot.md) | Make a task you keep missing happen by giving it one fixed day, time and place. | candidate |
 | [Practise in the real setting](994271bf-practise-in-the-real-setting.md) | Make your recall work in the place and state where you will perform. | candidate |
 | [Predict before you look](e291ce7e-predict-before-you-look.md) | Test your understanding by guessing what will happen after a change, then checking. | candidate |
 | [Price the empty box](3d00d787-price-the-empty-box.md) | Treat doing nothing as a real choice and compare it with the others. | candidate |
 | [Rate, explain, rate again](5f57ac0c-rate-explain-rate-again.md) | Catch when your confidence is higher than your real knowledge. | candidate |
 | [Read the case you set aside](33108085-read-the-case-you-set-aside.md) | Find out if a decision still stands when you look at the evidence you skipped. | candidate |
+| [Read the label on the picture](182b4834-read-the-label-on-the-picture.md) | Join a word and its picture in one look, so the link does not break. | candidate |
 | [Rewrite the offer in plain terms](424c1e4f-rewrite-the-offer-in-plain-terms.md) | Choose by what really changes, not by gain or loss words. | candidate |
+| [Say the rule before each item](8c834348-say-the-rule-before-each-item.md) | Stop running an old rule after the task has changed. | candidate |
 | [Step away, then return](71d8eb01-step-away-then-return.md) | Reset your senses to see if a thing still stands out. | candidate |
 | [Tag where it came from](4f429395-tag-where-it-came-from.md) | Keep told facts from feeling like things you saw. | candidate |
 | [Try the opposite label](e62433ba-try-the-opposite-label.md) | See if your view follows a label instead of the thing. | candidate |
