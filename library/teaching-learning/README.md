@@ -2,7 +2,7 @@
 
 # Teaching and Learning
 
-[← Library](../README.md) · 33 procedures
+[← Library](../README.md) · 39 procedures
 
 ## Building concepts from examples
 
@@ -28,6 +28,17 @@
 | [Second Route Check](53f5ae0e-second-route-check.md) | Confirm an answer by a different route, and read a mismatch as a clue. | candidate |
 | [Try a Tiny Version](50b3f1af-try-a-tiny-version.md) | Settle a hard method choice by testing it on a small case where the right method is easy to see. | candidate |
 | [Two Hits Make a Rule](467ec5e2-two-hits-make-a-rule.md) | You can turn repeated cases into a short rule for picking a method. | candidate |
+
+## Explaining and teaching back
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Ask for a Wrong Version](4cd70b10-ask-for-a-wrong-version.md) | You can tell memorised wording from real understanding, by asking for a rule that looks right but is wrong. | candidate |
+| [Name the Check, Then Run It](5c253132-name-the-check-then-run-it.md) | You can answer a challenge you do not know by naming one check, running it, and reporting the answer or its limit. | candidate |
+| [Name the Task It Unlocks](1c191a60-name-the-task-it-unlocks.md) | You can say what a concept lets someone do that they could not do before, and drop it when no task fits. | candidate |
+| [Restart at the First Missing Definition](9f4336e4-restart-at-the-first-missing-definition.md) | You can fix a lost listener by finding the word you used before you explained it, and restarting there. | candidate |
+| [Run the Step You Cannot Explain](4ec9ad82-run-the-step-you-cannot-explain.md) | You can tell a wording gap from a skill gap when a step will not make sense. | candidate |
+| [Two Wrong Answers First](b837bc89-two-wrong-answers-first.md) | You can find the error a learner still holds, instead of adding more explanation. | candidate |
 
 ## Learning goals and prerequisites
 
