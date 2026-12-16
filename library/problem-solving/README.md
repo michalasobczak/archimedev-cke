@@ -2,13 +2,15 @@
 
 # Problem-Solving Methodology
 
-[← Library](../README.md) · 39 procedures
+[← Library](../README.md) · 49 procedures
 
 ## General
 
 | Procedure | Purpose | Status |
 |---|---|---|
+| [Ask if another answer also fits](7cb7e3e0-ask-if-another-answer-also-fits.md) | Find out whether your answer is the only one, or whether more answers fit every rule. | candidate |
 | [Ask what the result must let someone do](5efa126b-ask-what-the-result-must-let-someone-do.md) | Turn a vague complaint into a clear result you can check. | candidate |
+| [Check a split for gaps and overlaps](f8b5737d-check-a-split-for-gaps-and-overlaps.md) | Know that a task split covers the whole job, with nothing missing and nothing done twice. | candidate |
 | [Check the answer against hard limits](d3a928ed-check-the-answer-against-hard-limits.md) | Catch a wrong answer before you use it. | candidate |
 | [Copy a target from a good past case](ee823562-copy-a-target-from-a-good-past-case.md) | Turn 'worse' into a clear level by comparing with a good case. | candidate |
 | [Count each item once](3cd79f1c-count-each-item-once.md) | Give a fair total when groups share items, so no item is counted twice. | candidate |
@@ -16,11 +18,19 @@
 | [Guess one side of a loop](2b7f1c86-guess-one-side-of-a-loop.md) | Move ahead when two steps each need the other's answer. | candidate |
 | [Guess the size before you compute](34484e1b-guess-the-size-before-you-compute.md) | Catch a big slip early by comparing an exact answer with a rough size. | candidate |
 | [List readers before you change a shared part](a9b300a1-list-readers-before-you-change-a-shared-part.md) | Stop a change to one shared part from breaking other work that reads it. | candidate |
+| [Match the answer's detail to the inputs](0e1f311a-match-the-answer-s-detail-to-the-inputs.md) | Report a computed number with no more detail than the starting numbers support. | candidate |
 | [Match the block, not the topic](973659f2-match-the-block-not-the-topic.md) | Reuse a past fix by finding a past case with the same blocking cause. | candidate |
+| [Measure before you improve](967cfa88-measure-before-you-improve.md) | Tell if a change really helped, by comparing it with the old way measured the same way. | candidate |
+| [Name the gap and make one move](ff25024d-name-the-gap-and-make-one-move.md) | Start moving again when you are stuck in the middle of a task. | candidate |
 | [Put every number in one unit](39e9b57f-put-every-number-in-one-unit.md) | Combine numbers safely when they use different units. | candidate |
 | [Split a group in half to find the bad item](2bf59e5b-split-a-group-in-half-to-find-the-bad-item.md) | Find which item in a mixed group causes a problem, when items are not in a line. | candidate |
+| [Split what you control](964b5ab1-split-what-you-control.md) | Plan only on things you can change, and stop spending steps on things you cannot. | candidate |
+| [Test the choice across a range](6cd552b0-test-the-choice-across-a-range.md) | Pick a safer option when two scores are close, instead of trusting one number. | candidate |
 | [Test the middle of a chain](4cd6ba36-test-the-middle-of-a-chain.md) | Find the broken part in a line of connected parts with few tests. | candidate |
+| [Test the shakiest condition first](e523d4e4-test-the-shakiest-condition-first.md) | Stop a plan from resting on something you have not confirmed. | candidate |
+| [Turn word rules into math signs](08962f4b-turn-word-rules-into-math-signs.md) | Change a spoken rule like 'at least twice' into a math sign, solve it, and say the answer back in words. | candidate |
 | [Undo one change at a time](1c107977-undo-one-change-at-a-time.md) | Keep only the change that really caused the gain. | candidate |
+| [Use only the numbers the question needs](78c3f2a3-use-only-the-numbers-the-question-needs.md) | Pick the given numbers that the asked amount really depends on, and set the rest aside. | candidate |
 | [Write the test before you fix](5f3200ef-write-the-test-before-you-fix.md) | Check that a target can be judged before you try a fix. | candidate |
 
 ## Breaking a big problem into smaller ones

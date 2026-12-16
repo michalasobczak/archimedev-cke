@@ -2,7 +2,7 @@
 
 # Formal and Informal Logic
 
-[← Library](../README.md) · 42 procedures
+[← Library](../README.md) · 45 procedures
 
 ## General
 
@@ -12,6 +12,7 @@
 | [Ask what would prove it wrong](1c3a39c6-ask-what-would-prove-it-wrong.md) | Tell whether a claim can be tested at all. | candidate |
 | [Build the strong case first](8e78c330-build-the-strong-case-first.md) | Answer the best version of a view you dislike, not a weak one. | candidate |
 | [Chain the small chances](19feec37-chain-the-small-chances.md) | Judge a warning that stacks many small risks into one big risk. | candidate |
+| [Check a definition for a loop](224310f2-check-a-definition-for-a-loop.md) | Spot a definition that gives nothing, because it hands the word back. | candidate |
 | [Count the rescues of one claim](42ee7b50-count-the-rescues-of-one-claim.md) | Stop patching a claim that keeps escaping tests with new words. | candidate |
 | [Cut the loaded words out](df8b6bf6-cut-the-loaded-words-out.md) | Find the plain claim inside a claim pushed by strong feelings, and judge only that plain claim. | candidate |
 | [Find the hidden bridge](0938a69b-find-the-hidden-bridge.md) | Find the unstated belief that links the reasons to the conclusion, so you can test it. | candidate |
@@ -22,12 +23,14 @@
 | [Pin the shifting word](eef8abbd-pin-the-shifting-word.md) | Catch a key word that changes meaning in the middle of an argument. | candidate |
 | [Point at the line it supports](ae494fac-point-at-the-line-it-supports.md) | Find the one sentence a passage is pushing, and stop if no sentence is pushed. | candidate |
 | [Put the proof on the right side](2380e2e2-put-the-proof-on-the-right-side.md) | Know who must bring evidence when two people disagree. | candidate |
+| [Say it and see if it breaks](2ebda778-say-it-and-see-if-it-breaks.md) | Drop a wide claim that undercuts itself when you say or do it. | candidate |
 | [Sort 'cannot' from 'probably will not'](5c5660c7-sort-cannot-from-probably-will-not.md) | Give hard blocks and soft chances their proper weight in a ranking. | candidate |
 | [Sort word claims from world claims](02b261e6-sort-word-claims-from-world-claims.md) | Decide if a claim needs a test in the world or only a check of word meaning. | candidate |
 | [Swap the round reason](d8bffa40-swap-the-round-reason.md) | Spot a reason that only repeats the conclusion, and put a real reason in its place. | candidate |
 | [Test the hardest case first](9a990f2b-test-the-hardest-case-first.md) | Pick the case most likely to break a claim and test it before the easy cases. | candidate |
 | [Test the whole on its own](ecad9dec-test-the-whole-on-its-own.md) | Stop a good part from proving that the whole is good. | candidate |
 | [Test two claims together](83f9d4e9-test-two-claims-together.md) | Find out if two claims can both be true at the same time. | candidate |
+| [Use one test for both sides](05d54114-use-one-test-for-both-sides.md) | Judge a dispute with the same test on both sides. | candidate |
 | [Write the exact opposite](7f978a34-write-the-exact-opposite.md) | Know what a claim really denies, so one clear case can test it. | candidate |
 
 ## Deciding what one broken case proves
