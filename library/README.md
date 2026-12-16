@@ -2,7 +2,7 @@
 
 # Procedure library
 
-389 procedures in 9 domains.
+397 procedures in 9 domains.
 
 | Domain | Procedures |
 |---|---|
@@ -14,4 +14,4 @@
 | [Heuristics](heuristics/README.md) | 40 |
 | [Metacognition](metacognition/README.md) | 40 |
 | [Problem-Solving Methodology](problem-solving/README.md) | 49 |
-| [Teaching and Learning](teaching-learning/README.md) | 39 |
+| [Teaching and Learning](teaching-learning/README.md) | 47 |

@@ -2,7 +2,7 @@
 
 # Teaching and Learning
 
-[← Library](../README.md) · 39 procedures
+[← Library](../README.md) · 47 procedures
 
 ## Building concepts from examples
 
@@ -28,6 +28,19 @@
 | [Second Route Check](53f5ae0e-second-route-check.md) | Confirm an answer by a different route, and read a mismatch as a clue. | candidate |
 | [Try a Tiny Version](50b3f1af-try-a-tiny-version.md) | Settle a hard method choice by testing it on a small case where the right method is easy to see. | candidate |
 | [Two Hits Make a Rule](467ec5e2-two-hits-make-a-rule.md) | You can turn repeated cases into a short rule for picking a method. | candidate |
+
+## Demonstration and guided practice
+
+| Procedure | Purpose | Status |
+|---|---|---|
+| [Cut the Cues to a Short Card](ba461814-cut-the-cues-to-a-short-card.md) | Turn the cues you say out loud into a small card the learner uses alone, with no dead lines. | candidate |
+| [Hand Over the Talking](bc6014e0-hand-over-the-talking.md) | Let the learner explain each move while you stay quiet, and fix only wrong reasons. | candidate |
+| [Leave One Step Blank](783bcbd6-leave-one-step-blank.md) | You can hand one decision to the learner and see if they pick the right check with no help. | candidate |
+| [Mark Where the Load Jumps](5e4116c4-mark-where-the-load-jumps.md) | Find the step in a demo where the work suddenly gets hard, and change only that step. | candidate |
+| [Plan the Fade Before You Start](09204905-plan-the-fade-before-you-start.md) | You can set in advance how much help drops away, so handing over does not depend on mood. | candidate |
+| [Say the Cue Before the Move](be1f41ab-say-the-cue-before-the-move.md) | You can show why each choice in a demo happens, by naming the signal in the material first. | candidate |
+| [Wait One Retry After a Wrong Move](0ab014fc-wait-one-retry-after-a-wrong-move.md) | Tell a one-off slip from a real gap by giving one retry before you help. | candidate |
+| [Write the Solo Task First](92c4e081-write-the-solo-task-first.md) | You can fix what the learner must do alone before you demo, and cut the demo to fit it. | candidate |
 
 ## Explaining and teaching back
 
