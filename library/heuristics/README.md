@@ -2,7 +2,7 @@
 
 # Heuristics
 
-[← Library](../README.md) · 40 procedures
+[← Library](../README.md) · 52 procedures
 
 ## General
 
@@ -16,19 +16,31 @@
 | [Check if the crowd knows or just copies](051523af-check-if-the-crowd-knows-or-just-copies.md) | Decide if 'follow the crowd' is a good guide in this place. | candidate |
 | [Check if the field can teach](e6831c35-check-if-the-field-can-teach.md) | Decide if a fast expert call can be trusted, or if you should count instead. | candidate |
 | [Check results before and after an extreme](78e2154f-check-results-before-and-after-an-extreme.md) | Decide if a special result marks a real change. | candidate |
+| [Check the terms, not the hurry](4cdb79b0-check-the-terms-not-the-hurry.md) | Decide on real offer terms when pressure pushes you to act now. | candidate |
 | [Check why you recognise the name](a8b4f8ae-check-why-you-recognise-the-name.md) | Decide if 'pick the one you know' points to good quality here, or only to fame. | candidate |
 | [Compare an extreme with the usual level](b14bdf07-compare-an-extreme-with-the-usual-level.md) | Spot when a very good or bad result is mostly chance. | candidate |
 | [Compare where the rule worked with where you are](d74b1819-compare-where-the-rule-worked-with-where-you-are.md) | Find out if a rule of thumb from one place still works in a new place. | candidate |
 | [Count the people who agree](58237c13-count-the-people-who-agree.md) | Stop treating your own view as everyone's view. | candidate |
+| [Count the repeats first](b7938ac8-count-the-repeats-first.md) | Catch a claim that a small change keeps growing when the total cannot fit. | candidate |
+| [Count the tries behind the win](ce0775c1-count-the-tries-behind-the-win.md) | Judge a striking hit against every try, not the one shown. | candidate |
 | [Divide cases by chances to see them](7a8a7be8-divide-cases-by-chances-to-see-them.md) | Compare seen cases with the number of chances to see them. | candidate |
+| [Find the act behind the word](12705c82-find-the-act-behind-the-word.md) | Stop a vague noun from standing in for a cause you never checked. | candidate |
 | [Find the count behind a rate](30ce052f-find-the-count-behind-a-rate.md) | Judge if a quoted rate is real or just noise. | candidate |
 | [Find the share from the biggest few](9a5cd91f-find-the-share-from-the-biggest-few.md) | See if a quoted average is carried by a few big cases. | candidate |
 | [Forecast the next result near the usual level](88f45af5-forecast-the-next-result-near-the-usual-level.md) | Avoid expecting a special result to repeat. | candidate |
 | [Merge the money pools](c37bc3db-merge-the-money-pools.md) | Stop a money label from changing your choice. | candidate |
 | [Name the easy question you answered](22eb7fd0-name-the-easy-question-you-answered.md) | Stop a quick, easy answer from taking the place of the hard question. | candidate |
+| [Name the situation before the trait](ea106dab-name-the-situation-before-the-trait.md) | Explain an act by what the setting forced, before blaming a habit. | candidate |
+| [Pick the trend shape from a longer case](8b187967-pick-the-trend-shape-from-a-longer-case.md) | Decide whether a rising trend will keep rising, flatten, or turn down. | candidate |
 | [Price the next step alone](017dafbe-price-the-next-step-alone.md) | Decide whether to add more effort by looking only at the next unit of work. | candidate |
+| [Put the story and the count in one unit](bf0c29de-put-the-story-and-the-count-in-one-unit.md) | Stop one vivid case from outweighing a large count. | candidate |
 | [Remove repeats before you count examples](844c7f6d-remove-repeats-before-you-count-examples.md) | Stop repeated tellings of one event from feeling like many events. | candidate |
+| [Rewrite a percent rise as real cases](8f978484-rewrite-a-percent-rise-as-real-cases.md) | See how big a percent rise is in real cases. | candidate |
+| [Run the list in reverse](c32af93e-run-the-list-in-reverse.md) | Stop the order you met items from setting your ranking. | candidate |
+| [Score each trait apart](d4b43a08-score-each-trait-apart.md) | Stop one strong trait from lifting or sinking every other trait. | candidate |
 | [Split the total into parts](b241855f-split-the-total-into-parts.md) | See if a total moved because parts moved or because the mix moved. | candidate |
+| [Widen the odds until they blur](ea6570c9-widen-the-odds-until-they-blur.md) | Decide when you cannot name the chance of a gain. | candidate |
+| [Write only the seen](1c079458-write-only-the-seen.md) | Act on what others could really observe, not on feelings you never showed. | candidate |
 | [Write the guess before the news](b11e6414-write-the-guess-before-the-news.md) | Keep an honest record of what you believed, so memory cannot rewrite it. | candidate |
 
 ## Checking place fit
